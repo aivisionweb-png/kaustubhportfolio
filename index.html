@@ -144,6 +144,25 @@ a,button{color:inherit}a{text-decoration:none}button{border:0;background:none;fo
 .digital-name{font-size:clamp(50px,6.5vw,100px);line-height:.75;letter-spacing:-.09em;font-weight:800;text-transform:uppercase;max-width:600px}
 .digital-top{display:flex;justify-content:space-between;opacity:.65}.digital-bottom{display:flex;justify-content:space-between;align-items:end;gap:15px;font:500 10px "DM Mono";text-transform:uppercase;letter-spacing:.1em}
 .digital-arrow{font-size:36px;transition:.45s var(--ease)}.digital-card:hover .digital-arrow{transform:translate(8px,-8px)}
+/* featured digital system */
+.digital-card{min-height:390px}
+.digital-card .digital-name{position:relative;z-index:2}
+.digital-card .digital-stamp{position:absolute;right:28px;top:50%;transform:translateY(-50%) rotate(-90deg);opacity:.45;z-index:2}
+.digital-card.is-static{cursor:default}
+.digital-card.is-static:hover{transform:none}
+.digital-card.is-static .digital-arrow{transform:none}
+.digital-nova{background:linear-gradient(135deg,#0b111b,#102f38)!important;color:#f4efe7}
+.digital-casa{background:linear-gradient(135deg,#efe7da,#c8b39b)!important;color:#171715}
+.digital-noire{background:linear-gradient(135deg,#080808,#242424)!important;color:#f4efe7}
+.digital-forma{background:linear-gradient(135deg,#e9e2d7,#b8aa96)!important;color:#171715}
+.digital-savoro{background:linear-gradient(135deg,#17100c,#7b321d)!important;color:#f4efe7}
+.digital-event{background:linear-gradient(135deg,#08171b,#0aa8b8)!important;color:#071013}
+.digital-radhe{background:linear-gradient(135deg,#111318,#252a36)!important;color:#f4efe7}
+.digital-commerce{background:linear-gradient(135deg,#0b111b,#123b42)!important;color:#f4efe7}
+.digital-krict{background:linear-gradient(135deg,#11110f,#686b57)!important;color:#eee9df}
+.digital-nova:after,.digital-casa:after,.digital-noire:after,.digital-forma:after,.digital-savoro:after,.digital-event:after,.digital-radhe:after,.digital-commerce:after,.digital-krict:after{content:"";position:absolute;inset:14%;border:1px solid currentColor;border-radius:999px;opacity:.13;transform:rotate(-18deg);transition:1s var(--ease)}
+.digital-card:hover:after{transform:rotate(8deg) scale(1.08)}
+@media(max-width:700px){.digital-card .digital-stamp{right:18px}.digital-card{min-height:320px}}
 /* statement */
 .statement{overflow:hidden;background:var(--ink2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .statement-inner{padding-top:clamp(110px,16vw,220px);padding-bottom:clamp(110px,16vw,220px)}
@@ -395,10 +414,15 @@ a,button{color:inherit}a{text-decoration:none}button{border:0;background:none;fo
  ];
 
  const digital=[
-  {name:"NOVA",type:"Identity / Art direction",url:"https://nova-gilt-psi.vercel.app/"},
-  {name:"CASA MIRA",type:"Hospitality / branding",url:"https://casa-mira-inky.vercel.app/"},
-  {name:"NOIRÉ",type:"Luxury / art direction",url:"https://noire-five-blond.vercel.app/"},
-  {name:"FORMA",type:"Identity / digital",url:"https://forma-ochre-nine.vercel.app/"}
+  {name:"NOVA",type:"Identity / Art direction",url:"https://nova-gilt-psi.vercel.app/",theme:"nova"},
+  {name:"CASA MIRA",type:"Hospitality / branding",url:"https://casa-mira-inky.vercel.app/",theme:"casa"},
+  {name:"NOIRÉ",type:"Luxury / art direction",url:"https://noire-five-blond.vercel.app/",theme:"noire"},
+  {name:"FORMA",type:"Identity / digital",url:"https://forma-ochre-nine.vercel.app/",theme:"forma"},
+  {name:"SAVORO",type:"Food / brand experience",url:"https://savoro-puce.vercel.app/",theme:"savoro"},
+  {name:"EVENTBUDGET",type:"Product / web",url:"https://eventbudget-sooty.vercel.app/",theme:"event"},
+  {name:"RADHE ARENA",type:"Sports / digital",url:"https://radhearena.vercel.app/",theme:"radhe"},
+  {name:"COMMERCE X",type:"Education / product",url:"",theme:"commerce"},
+  {name:"KRICT THRAFTS",type:"Fashion / e-commerce",url:"https://github.com/aivisionweb-png/krict-thrafts..com",theme:"krict"}
  ];
 
  $("#workGrid").innerHTML=projects.map((p,i)=>`
@@ -415,10 +439,11 @@ a,button{color:inherit}a{text-decoration:none}button{border:0;background:none;fo
  </a>`).join("");
 
  $("#digitalGrid").innerHTML=digital.map((p,i)=>`
- <a class="digital-card reveal" href="${p.url}" target="_blank" rel="noopener" data-hover>
-  <div class="digital-top mono"><span>0${i+1} / DIGITAL</span><span>↗</span></div>
+ <a class="digital-card reveal digital-${p.theme||"default"} ${p.url?"":"is-static"}" href="${p.url||"#"}" ${p.url?'target="_blank" rel="noopener"':""} data-hover>
+  <div class="digital-top mono"><span>0${String(i+1).padStart(2,"0")} / DIGITAL</span><span>${p.url?"↗":"CASE"}</span></div>
   <div class="digital-name">${p.name}</div>
-  <div class="digital-bottom"><span>${p.type}</span><span class="digital-arrow">↗</span></div>
+  <div class="digital-bottom"><span>${p.type}</span><span class="digital-arrow">${p.url?"↗":"—"}</span></div>
+  <div class="digital-stamp mono">${p.url?"LIVE / OPEN":"FEATURED / CASE STUDY"}</div>
  </a>`).join("");
 
  let archive=[],active="ALL",loaded=false;
