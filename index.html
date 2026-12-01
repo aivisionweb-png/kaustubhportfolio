@@ -593,6 +593,40 @@ main{display:flex!important;flex-direction:column!important}
  .digital-card{min-height:280px!important}
 }
 </style>
+<style id="ks-no-black-green">
+/* FINAL PALETTE: warm paper / charcoal / terracotta — no black or neon green */
+:root{
+ --ink:#2b2723;
+ --paper:#f1ece3;
+ --paper2:#e4dbcf;
+ --white:#faf7f0;
+ --muted:#756d64;
+ --line:rgba(43,39,35,.19);
+ --accent:#a5523f;
+}
+html,body{background:var(--paper)!important;color:var(--ink)!important}
+.marquee{background:var(--ink)!important;color:var(--paper)!important}
+.digital{background:var(--paper2)!important}
+.digital-grid{background:var(--paper2)!important;border-color:var(--line)!important}
+.digital-card,.digital-card:nth-child(2),.digital-card:nth-child(3),.digital-card:nth-child(4),
+.digital-nova,.digital-casa,.digital-noire,.digital-forma,.digital-savoro,.digital-event,.digital-radhe,.digital-commerce,.digital-krict{
+ background:var(--paper)!important;color:var(--ink)!important
+}
+.digital-card:nth-child(3n){background:#e9e1d6!important}
+.digital-card:nth-child(4n){background:#d9c7b8!important}
+.statement{background:var(--paper2)!important;color:var(--ink)!important;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.statement .outline{-webkit-text-stroke:1px var(--ink)!important;color:transparent!important}
+.statement .italic{color:var(--accent)!important}
+.playground{background:var(--paper2)!important;border:1px solid var(--line)!important}
+.playground-word{color:var(--ink)!important}.playground-word span{color:var(--accent)!important}
+.contact{background:var(--accent)!important;color:var(--paper)!important}
+.contact-title,.email,.action{color:var(--paper)!important}
+.contact-title em{color:#f0c9b8!important}
+.email,.action{border-color:rgba(241,236,227,.55)!important}
+.action:hover{background:var(--paper)!important;color:var(--accent)!important}
+.process-card:hover{background:var(--ink)!important;color:var(--paper)!important}
+.nav-pill{background:rgba(241,236,227,.92)!important}
+</style>
 </head>
 <body>
 <div class="progress" id="progress"></div>
