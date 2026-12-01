@@ -627,6 +627,36 @@ html,body{background:var(--paper)!important;color:var(--ink)!important}
 .process-card:hover{background:var(--ink)!important;color:var(--paper)!important}
 .nav-pill{background:rgba(241,236,227,.92)!important}
 </style>
+<style id="ks-mobile-cinema-v4">
+@media(max-width:700px){
+  body{overflow-x:hidden}
+  .hero{min-height:100svh}
+  .ks-mfx{opacity:0;transform:translate3d(0,90px,0) scale(.93);filter:blur(12px);transition:opacity .95s cubic-bezier(.16,1,.3,1),transform 1.05s cubic-bezier(.16,1,.3,1),filter 1s ease;will-change:transform,opacity,filter}
+  .ks-mfx.ks-min{opacity:1;transform:none;filter:none}
+  .ks-mfx:nth-child(2n){transform:translate3d(22px,70px,0) scale(.94)}
+  .ks-mfx:nth-child(2n).ks-min{transform:none}
+  .ks-mimg{overflow:hidden;transform:translateZ(0)}
+  .ks-mimg .visual,.ks-mimg .archive-visual{transform:scale(1.12);transition:transform 1.5s cubic-bezier(.16,1,.3,1)}
+  .ks-mimg.ks-min .visual,.ks-mimg.ks-min .archive-visual{transform:scale(1)}
+  .hero-title .row span{opacity:0;transform:translateY(125%) rotate(2deg);transition:opacity .65s ease,transform 1s cubic-bezier(.16,1,.3,1)}
+  .hero-title .row.ks-min span{opacity:1;transform:none}
+  .hero-title .row:nth-child(2) span{transition-delay:.1s}
+  .hero-title .row:nth-child(3) span{transition-delay:.2s}
+  .digital-card{transform-origin:center bottom;will-change:transform}
+  .digital-card.ks-min{animation:ksCardLand .8s cubic-bezier(.16,1,.3,1) both}
+  @keyframes ksCardLand{from{opacity:0;transform:translateY(65px) rotateX(12deg) scale(.92)}to{opacity:1;transform:none}}
+  .section-title{transition:letter-spacing 1s cubic-bezier(.16,1,.3,1)}
+  .ks-min .section-title{letter-spacing:-.09em}
+  .statement-line{transform:translateX(-25px);opacity:.2;transition:transform 1.1s cubic-bezier(.16,1,.3,1),opacity 1.1s ease}
+  .ks-min .statement-line{transform:none;opacity:1}
+  .project .visual{will-change:transform}
+  .project.ks-min .visual{animation:ksProjectIn 1s cubic-bezier(.16,1,.3,1) both}
+  @keyframes ksProjectIn{from{transform:scale(.92) translateY(35px);opacity:.35}to{transform:none;opacity:1}}
+  .process-card,.skill,.archive-card{transition:transform .9s cubic-bezier(.16,1,.3,1),opacity .9s ease}
+  .ks-parallax{transform:translate3d(0,var(--ks-py,0px),0);will-change:transform}
+  .marquee-track{animation-duration:14s!important}
+}
+</style>
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -662,7 +692,7 @@ html,body{background:var(--paper)!important;color:var(--ink)!important}
 
 <div class="command-strip wrap"><span class="mono">SCROLL / EXPLORE</span><span class="command-line"></span><span class="mono" id="clock">00:00:00</span><span class="mono">AHM / IN</span></div>
 <section class="section wrap" id="work">
- <div class="section-head reveal"><div class="label mono">01 / SELECTED WORK</div><h2 class="section-title">Designed to be <em>remembered.</em></h2></div>
+ <div class="section-head reveal"><div class="label mono">01 / SELECTED WORK</div><h2 class="section-title">Selected <em>work.</em></h2></div>
  <div class="work-grid" id="workGrid"></div>
 </section>
 
@@ -984,6 +1014,18 @@ pb.addEventListener("pointerleave",()=>{po.style.left="50%";po.style.top="50%"})
  const seen=sessionStorage.getItem("ks_intro_seen");
  if(seen){curtain.remove();return}
  setTimeout(()=>{curtain.style.clipPath="inset(0 0 100% 0)";sessionStorage.setItem("ks_intro_seen","1");setTimeout(()=>curtain.remove(),1250)},900);
+})();
+</script>
+<script id="ks-mobile-cinema-v4-js">
+(()=>{if(!matchMedia("(max-width:700px)").matches)return;
+const selectors=".digital-card,.project,.process-card,.skill,.archive-card,.statement-line,.about-copy,.fact-list,.chips,.playground,.contact-title,.email";
+const els=[...document.querySelectorAll(selectors)];
+els.forEach((el,i)=>{el.classList.add("ks-mfx");el.style.transitionDelay=Math.min((i%7)*65,360)+"ms";if(el.querySelector(".visual,.archive-visual"))el.classList.add("ks-mimg")});
+document.querySelectorAll(".hero-title .row").forEach((el,i)=>{el.classList.add("ks-mfx");el.style.transitionDelay=i*100+"ms"});
+const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("ks-min");io.unobserve(e.target)}}),{threshold:.08,rootMargin:"0px 0px -9% 0px"});
+document.querySelectorAll(".ks-mfx").forEach(e=>io.observe(e));
+const par=[...document.querySelectorAll(".hero,.visual,.archive-visual,.playground")];let raf=0;
+addEventListener("scroll",()=>{if(raf)return;raf=requestAnimationFrame(()=>{par.forEach(el=>{const r=el.getBoundingClientRect(),p=(innerHeight/2-(r.top+r.height/2))/innerHeight;el.style.setProperty("--ks-py",Math.max(-20,Math.min(20,p*20))+"px");el.classList.add("ks-parallax")});raf=0})},{passive:true});
 })();
 </script>
 </body>
