@@ -657,6 +657,9 @@ html,body{background:var(--paper)!important;color:var(--ink)!important}
   .marquee-track{animation-duration:14s!important}
 }
 </style>
+<style id="ks-remove-selected">
+#work,#archive{display:none!important}
+</style>
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -665,7 +668,7 @@ html,body{background:var(--paper)!important;color:var(--ink)!important}
 <header class="nav">
  <a href="#top" class="logo"><span class="logo-box">KS</span><span>KAUSTUBH / DESIGN</span></a>
  <nav class="nav-pill">
-  <a href="#work">Work</a><a href="#digital">Digital</a><a href="#about">About</a><a href="#contact">Contact</a>
+  <a href="#digital">Digital</a><a href="#about">About</a><a href="#contact">Contact</a>
   <button class="theme-toggle magnetic" id="theme">Light</button><button class="nav-menu" id="menu">Menu +</button>
  </nav>
 </header>
@@ -683,7 +686,7 @@ html,body{background:var(--paper)!important;color:var(--ink)!important}
   </h1>
   <div class="hero-foot">
    <p class="hero-copy">I build <b>identities, campaigns and digital experiences</b> for brands that need to look impossible to ignore. Strategy first. Distinctive by design.</p>
-   <div class="hero-cta"><span class="avail mono">AVAILABLE FOR SELECT PROJECTS</span><a class="round-cta" href="#work">ENTER<br>SELECTED<br>WORK ↓</a></div>
+   <div class="hero-cta"><span class="avail mono">AVAILABLE FOR SELECT PROJECTS</span><a class="round-cta" href="#digital">VIEW<br>DIGITAL<br>WORK ↓</a></div>
   </div>
  </div>
 </section>
@@ -691,10 +694,7 @@ html,body{background:var(--paper)!important;color:var(--ink)!important}
 <div class="marquee"><div class="marquee-track">IDENTITY <i>✳</i> ART DIRECTION <i>✳</i> GRAPHIC DESIGN <i>✳</i> DIGITAL <i>✳</i> PACKAGING <i>✳</i> IDENTITY <i>✳</i> ART DIRECTION <i>✳</i> GRAPHIC DESIGN <i>✳</i> DIGITAL <i>✳</i> PACKAGING <i>✳</i></div></div>
 
 <div class="command-strip wrap"><span class="mono">SCROLL / EXPLORE</span><span class="command-line"></span><span class="mono" id="clock">00:00:00</span><span class="mono">AHM / IN</span></div>
-<section class="section wrap" id="work">
- <div class="section-head reveal"><div class="label mono">01 / SELECTED WORK</div><h2 class="section-title">Selected <em>work.</em></h2></div>
- <div class="work-grid" id="workGrid"></div>
-</section>
+
 
 <section class="section digital" id="digital">
  <div class="wrap">
@@ -756,10 +756,7 @@ html,body{background:var(--paper)!important;color:var(--ink)!important}
  </div>
 </section>
 
-<section class="section wrap" id="archive">
- <div class="archive-head reveal"><div><div class="label mono">05 / ARCHIVE</div><h2 class="section-title" style="margin-top:18px">The rest of the <em>story.</em></h2></div><button class="archive-toggle" id="archiveToggle">Open archive ↓</button></div>
- <div id="archivePanel" hidden><div class="filters" id="filters"></div><div class="archive-grid" id="archiveGrid"></div></div>
-</section>
+
 
 <section class="section contact" id="contact">
  <div class="wrap contact-inner">
