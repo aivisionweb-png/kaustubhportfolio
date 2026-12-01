@@ -828,7 +828,24 @@ body{overflow-x:hidden}
    });
  }
 })();
-</script><style id="ks-dream-portfolio">
+</script><style id="ks-real-work-previews">
+#digital .digital-card{min-height:520px!important;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+#digital .site-preview{position:absolute;inset:0 0 auto 0;height:58%;overflow:hidden;background:#111;z-index:0;border-bottom:1px solid currentColor}
+#digital .site-preview iframe{width:100%;height:100%;border:0;display:block;transform:scale(.72);transform-origin:top left;width:138.9%;height:138.9%;pointer-events:none;background:#fff}
+#digital .site-preview-shade{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 55%,currentColor 100%);opacity:.18;pointer-events:none}
+#digital .site-preview-label{position:absolute;top:16px;left:16px;padding:7px 9px;border:1px solid currentColor;background:rgba(0,0,0,.35);backdrop-filter:blur(8px);z-index:2}
+#digital .site-preview-empty{display:grid;place-items:center;opacity:.5}
+#digital .digital-top{position:relative;z-index:4;margin-top:0}
+#digital .digital-name{position:relative;z-index:4;margin-top:auto;text-shadow:0 2px 18px rgba(0,0,0,.22)}
+#digital .digital-bottom,#digital .digital-stamp{position:relative;z-index:4}
+#digital .digital-card:after{z-index:3!important}
+@media(max-width:700px){
+ #digital .digital-card{min-height:430px!important}
+ #digital .site-preview{height:54%}
+ #digital .site-preview iframe{transform:scale(.58);width:172.5%;height:172.5%}
+}
+</style>
+<style id="ks-dream-portfolio">
 /* DREAM PORTFOLIO — web designer / creative developer art direction */
 :root{
  --dream-bg:#F4EFE6;--dream-ink:#121A2A;--dream-blue:#3157FF;--dream-coral:#E7664D;
@@ -1096,13 +1113,14 @@ cards.forEach(card=>card.addEventListener("pointermove",e=>{
   <div class="project-meta"><div><div class="project-num mono">0${i+1}</div><div class="project-name">${p.title}</div></div><div class="project-cat mono">${p.label}</div></div>
  </a>`).join("");
 
- $("#digitalGrid").innerHTML=digital.map((p,i)=>`
- <a class="digital-card reveal digital-${p.theme||"default"} ${p.url?"":"is-static"}" href="${p.url||"#"}" ${p.url?'target="_blank" rel="noopener"':""} data-hover>
-  <div class="digital-top mono"><span>0${String(i+1).padStart(2,"0")} / DIGITAL</span><span>${p.url?"↗":"CASE"}</span></div>
-  <div class="digital-name">${p.name}</div>
-  <div class="digital-bottom"><span>${p.type}</span><span class="digital-arrow">${p.url?"↗":"—"}</span></div>
-  <div class="digital-stamp mono">${p.url?"LIVE / OPEN":"FEATURED / CASE STUDY"}</div>
- </a>`).join("");
+ $("#digitalGrid").innerHTML=digital.map((p,i)=>\`
+ <a class="digital-card reveal digital-\${p.theme||"default"} \${p.url?"":"is-static"}" href="\${p.url||"#"}" \${p.url?'target="_blank" rel="noopener"':""} data-hover>
+  \${p.url?\`<div class="site-preview" aria-hidden="true"><iframe src="\${p.url}" loading="lazy" tabindex="-1" title="\${p.name} website preview"></iframe><div class="site-preview-shade"></div><div class="site-preview-label mono">LIVE PREVIEW</div></div>\`:\`<div class="site-preview site-preview-empty"><span class="mono">CASE STUDY / COMING SOON</span></div>\`}
+  <div class="digital-top mono"><span>0\${String(i+1).padStart(2,"0")} / DIGITAL</span><span>\${p.url?"↗":"CASE"}</span></div>
+  <div class="digital-name">\${p.name}</div>
+  <div class="digital-bottom"><span>\${p.type}</span><span class="digital-arrow">\${p.url?"↗":"—"}</span></div>
+  <div class="digital-stamp mono">\${p.url?"LIVE / OPEN":"FEATURED / CASE STUDY"}</div>
+ </a>\`).join("");
 
  let archive=[],active="ALL",loaded=false;
  async function loadArchive(){
