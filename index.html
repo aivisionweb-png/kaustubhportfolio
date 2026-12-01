@@ -828,6 +828,101 @@ body{overflow-x:hidden}
    });
  }
 })();
+</script><style id="ks-dream-portfolio">
+/* DREAM PORTFOLIO — web designer / creative developer art direction */
+:root{
+ --dream-bg:#F4EFE6;--dream-ink:#121A2A;--dream-blue:#3157FF;--dream-coral:#E7664D;
+ --dream-soft:#DCE3FF;--dream-line:rgba(18,26,42,.16);
+}
+html,body{background:var(--dream-bg)!important;color:var(--dream-ink)!important}
+body:before{opacity:.018!important}
+.nav{padding-top:22px!important}
+.logo-box{border-radius:6px!important;border-color:var(--dream-ink)!important}
+.nav-pill{background:rgba(244,239,230,.78)!important;border-color:var(--dream-line)!important;box-shadow:0 10px 40px rgba(18,26,42,.06)!important}
+.nav-pill a:hover,.nav-menu:hover{background:var(--dream-ink)!important;color:var(--dream-bg)!important}
+.hero{min-height:100svh!important;background:var(--dream-bg)!important;padding-top:145px!important}
+.hero-grid{background-image:linear-gradient(rgba(18,26,42,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(18,26,42,.055) 1px,transparent 1px)!important;background-size:6.25vw 6.25vw!important}
+.hero-title{font-size:clamp(72px,15.5vw,245px)!important;color:var(--dream-ink)!important;letter-spacing:-.12em!important}
+.hero-title .teal{color:var(--dream-blue)!important}
+.hero-title .outline{-webkit-text-stroke:1.5px var(--dream-ink)!important}
+.hero-top,.command-strip{color:#6e7280!important}
+.hero-copy{color:#50586a!important}
+.hero-copy b{color:var(--dream-ink)!important}
+.round-cta{border-radius:50%!important;border-color:var(--dream-ink)!important;color:var(--dream-ink)!important}
+.round-cta:hover{background:var(--dream-blue)!important;color:white!important;border-color:var(--dream-blue)!important}
+.marquee{background:var(--dream-ink)!important;color:var(--dream-bg)!important;border-color:var(--dream-ink)!important}
+.marquee-track{animation-duration:28s!important}
+.section{background:var(--dream-bg)!important}
+.section-head{border-top:1px solid var(--dream-line)!important;padding-top:16px!important}
+.label,.project-num{color:var(--dream-blue)!important}
+.section-title{color:var(--dream-ink)!important}
+.section-title em{color:var(--dream-coral)!important}
+.digital{background:var(--dream-bg)!important}
+.digital-grid{gap:2px!important;background:var(--dream-ink)!important;border:0!important}
+.digital-card{
+ min-height:460px!important;padding:34px!important;border:0!important;
+ border-radius:0!important;box-shadow:none!important;
+}
+.digital-card:nth-child(1){background:var(--dream-ink)!important;color:var(--dream-bg)!important}
+.digital-card:nth-child(2){background:var(--dream-blue)!important;color:white!important}
+.digital-card:nth-child(3){background:var(--dream-coral)!important;color:white!important}
+.digital-card:nth-child(4){background:var(--dream-soft)!important;color:var(--dream-ink)!important}
+.digital-card:nth-child(5){background:#E9E1D6!important;color:var(--dream-ink)!important}
+.digital-card:nth-child(6){background:#1B2030!important;color:var(--dream-bg)!important}
+.digital-card:nth-child(7){background:#C9D4FF!important;color:var(--dream-ink)!important}
+.digital-card:nth-child(8){background:#E7B8AA!important;color:var(--dream-ink)!important}
+.digital-card:nth-child(9){background:#2C3853!important;color:var(--dream-bg)!important}
+.digital-name{font-size:clamp(48px,7.4vw,118px)!important}
+.digital-card .digital-stamp{font-size:9px!important;letter-spacing:.16em!important}
+.statement{background:var(--dream-blue)!important;color:white!important;border:0!important}
+.statement .outline{-webkit-text-stroke:1.5px white!important}
+.statement .italic{color:#FFD2C8!important}
+.about-grid{align-items:start}
+.about-copy{font-size:clamp(24px,3.2vw,48px)!important;line-height:1.08!important;letter-spacing:-.055em!important}
+.fact{padding:18px 0!important}
+.fact b{font-size:16px!important}
+.chip{border-color:var(--dream-line)!important}
+.skills{border-color:var(--dream-line)!important}
+.skill{border-color:var(--dream-line)!important}
+.skill:hover{background:rgba(49,87,255,.07)!important;color:var(--dream-blue)!important}
+.playground{background:var(--dream-ink)!important;border:0!important;min-height:620px!important}
+.playground-word{font-size:clamp(80px,15vw,230px)!important}
+.process{background:var(--dream-bg)!important;color:var(--dream-ink)!important}
+.process-grid{background:var(--dream-ink)!important}
+.process-card{background:var(--dream-bg)!important}
+.process-card:hover{background:var(--dream-coral)!important;color:white!important}
+.contact{background:var(--dream-ink)!important;color:var(--dream-bg)!important}
+.contact-title{font-size:clamp(70px,13vw,200px)!important}
+.contact-title em{color:var(--dream-coral)!important}
+.email{color:var(--dream-bg)!important}
+.footer{background:var(--dream-bg)!important;color:var(--dream-ink)!important;border-color:var(--dream-line)!important}
+#work,#archive{display:none!important}
+/* project cards: calm until interaction, cinematic when entered */
+#digital .digital-card{opacity:0!important;transform:translateY(80px) scale(.96) rotateX(8deg)!important;filter:blur(8px)!important}
+#digital .digital-card.ks-site-in{opacity:1!important;transform:none!important;filter:none!important}
+#digital .digital-card.ks-site-in:hover{transform:translateY(-16px) scale(1.018) rotateX(2deg)!important;box-shadow:0 34px 90px rgba(18,26,42,.22)!important}
+@media(max-width:700px){
+ .hero{padding-top:115px!important}
+ .hero-title{font-size:clamp(62px,17.5vw,115px)!important}
+ .digital-grid{gap:10px!important;background:transparent!important}
+ .digital-card{min-height:330px!important;padding:24px!important}
+ .digital-card.ks-site-in{transform:none!important}
+ .digital-card.ks-site-in:active{transform:scale(.975)!important}
+ .about-copy{font-size:clamp(28px,8vw,48px)!important}
+ .playground{min-height:470px!important}
+}
+</style><script id="ks-dream-motion">
+(()=>{const cards=[...document.querySelectorAll("#digital .digital-card")];if(!cards.length)return;
+const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("ks-site-in");io.unobserve(e.target)}}),{threshold:.14,rootMargin:"0px 0px -7% 0px"});
+cards.forEach((c,i)=>{c.style.transitionDelay=Math.min(i*80,520)+"ms";io.observe(c)});
+if(!reduce&&matchMedia("(min-width:701px)").matches){
+cards.forEach(card=>card.addEventListener("pointermove",e=>{
+ const r=card.getBoundingClientRect(),x=e.clientX-r.left-r.width/2,y=e.clientY-r.top-r.height/2;
+ card.style.setProperty("--mx",x.toFixed(0)+"px");card.style.setProperty("--my",y.toFixed(0)+"px");
+}));
+}
+})();
 </script></head>
 <body>
 <div class="progress" id="progress"></div>
@@ -846,14 +941,14 @@ body{overflow-x:hidden}
 <section class="hero">
  <div class="hero-bg"><div class="hero-grid"></div><div class="hero-orb" id="orb"></div><div class="hero-ring"></div></div>
  <div class="hero-content">
-  <div class="hero-top mono"><span>AHMEDABAD — INDIA</span><span>VISUAL DESIGN / ART DIRECTION</span><span>© 2026</span></div>
+  <div class="hero-top mono"><span>AHMEDABAD — INDIA</span><span>WEB DESIGN / CREATIVE DEVELOPMENT</span><span>© 2026</span></div>
   <h1 class="hero-title">
    <span class="row"><span>KAUSTUBH</span></span>
    <span class="row"><span class="teal">SHUKLA</span></span>
    <span class="row"><span class="outline">MAKES NOISE.</span></span>
   </h1>
   <div class="hero-foot">
-   <p class="hero-copy">I build <b>identities, campaigns and digital experiences</b> for brands that need to look impossible to ignore. Strategy first. Distinctive by design.</p>
+   <p class="hero-copy">I design <b>digital experiences, interfaces and visual systems</b> that feel like brands — not templates. Design first. Code when it matters.</p>
    <div class="hero-cta"><span class="avail mono">AVAILABLE FOR SELECT PROJECTS</span><a class="round-cta" href="#digital">VIEW<br>DIGITAL<br>WORK ↓</a></div>
   </div>
  </div>
@@ -866,7 +961,7 @@ body{overflow-x:hidden}
 
 <section class="section digital" id="digital">
  <div class="wrap">
-  <div class="section-head reveal"><div class="label mono">02 / DIGITAL</div><h2 class="section-title">Screens with <em>character.</em></h2></div>
+  <div class="section-head reveal"><div class="label mono">02 / DIGITAL</div><h2 class="section-title">Digital work with <em>character.</em></h2></div>
   <div class="digital-grid" id="digitalGrid"></div>
  </div>
 </section>
@@ -882,7 +977,7 @@ body{overflow-x:hidden}
 <section class="section wrap" id="about">
  <div class="section-head reveal"><div class="label mono">03 / ABOUT</div><h2 class="section-title">Visual systems, <em>not just visuals.</em></h2></div>
  <div class="about-grid">
-  <div class="about-copy reveal">I’m <strong>Kaustubh Shukla</strong>, an independent graphic designer from Ahmedabad. I work across identity, campaign design, packaging, social systems and digital experiences — turning loose ideas into <strong>recognisable visual worlds.</strong></div>
+  <div class="about-copy reveal">I’m <strong>Kaustubh Shukla</strong>, a web designer and creative developer from Ahmedabad. I combine <strong>visual design, interaction and code</strong> to turn ideas into digital experiences people remember.</div>
   <div class="reveal">
    <div class="fact-list">
     <div class="fact"><span>Based</span><b>Ahmedabad, India</b></div>
