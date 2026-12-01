@@ -721,6 +721,37 @@ body{overflow-x:hidden}
   .ks-progress{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:left;transform:scaleX(0);background:var(--ks-blue);z-index:9999;pointer-events:none}
 }
 </style>
+<style id="ks-motion-v7">
+/* NEXT MOTION LAYER — editorial, tactile, high-energy */
+.ks-cursor{position:fixed;width:18px;height:18px;border:1px solid #3157FF;border-radius:50%;pointer-events:none;z-index:10000;transform:translate(-50%,-50%);mix-blend-mode:multiply;transition:width .25s,height .25s,background .25s,border-color .25s;display:none}
+.ks-cursor.ks-hot{width:58px;height:58px;background:#E7664D;border-color:#E7664D}
+.ks-reveal-word{display:inline-block;overflow:hidden;vertical-align:bottom}
+.ks-reveal-word span{display:inline-block;transform:translateY(115%);transition:transform 1s cubic-bezier(.16,1,.3,1)}
+.ks-reveal-word.ks-on span{transform:none}
+.ks-marquee-float{animation:ksFloat2 9s ease-in-out infinite}
+@keyframes ksFloat2{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-8px) rotate(.35deg)}}
+.ks-magnetic{transition:transform .45s cubic-bezier(.16,1,.3,1)}
+.ks-glow-line{position:relative}
+.ks-glow-line:after{content:"";position:absolute;left:0;bottom:-7px;width:100%;height:1px;background:#3157FF;transform:scaleX(0);transform-origin:left;transition:transform .8s cubic-bezier(.16,1,.3,1)}
+.ks-glow-line:hover:after{transform:scaleX(1)}
+@media(min-width:701px){
+.ks-cursor{display:block}
+.digital-card,.process-card,.skill,.action,.email{will-change:transform}
+.digital-card{transition:transform .7s cubic-bezier(.16,1,.3,1),box-shadow .7s ease}
+.digital-card.ks-tilt{box-shadow:0 35px 90px rgba(18,26,42,.22)}
+.hero-title{will-change:transform}
+}
+@media(max-width:700px){
+.ks-touch-ring{position:fixed;width:42px;height:42px;border:1px solid #3157FF;border-radius:50%;pointer-events:none;z-index:9998;opacity:0;transform:translate(-50%,-50%) scale(.5);transition:opacity .25s,transform .55s cubic-bezier(.16,1,.3,1)}
+.ks-touch-ring.ks-ping{opacity:1;transform:translate(-50%,-50%) scale(1.5)}
+.ks-snap{scroll-margin-top:10vh}
+.digital-card{border-radius:2px}
+.digital-card:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.18) 48%,transparent 62%);transform:translateX(-120%);pointer-events:none}
+.digital-card.ks-show:after{animation:ksGlide 1.3s .2s cubic-bezier(.16,1,.3,1) both}
+@keyframes ksGlide{to{transform:translateX(120%)}}
+.hero-copy,.about-copy,.playground-word,.contact-title{will-change:transform}
+}
+</style>
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -1097,6 +1128,38 @@ if(mobile){
  const progress=document.createElement("div");progress.className="ks-progress";document.body.appendChild(progress);
  let raf=0;addEventListener("scroll",()=>{if(raf)return;raf=requestAnimationFrame(()=>{const max=document.documentElement.scrollHeight-innerHeight;progress.style.transform="scaleX("+(max?scrollY/max:0)+")";document.querySelectorAll(".hero,.digital-card,.statement,.playground").forEach(el=>{const r=el.getBoundingClientRect(),p=(innerHeight/2-(r.top+r.height/2))/innerHeight;el.style.setProperty("--ks-shift",Math.max(-24,Math.min(24,p*24))+"px");el.classList.add("ks-par")});raf=0})},{passive:true});
 }
+})();
+</script>
+<script id="ks-motion-v7-js">
+(()=>{const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;if(reduce)return;
+const mobile=matchMedia("(max-width:700px)").matches;
+if(!mobile){
+ const cur=document.createElement("div");cur.className="ks-cursor";document.body.appendChild(cur);
+ let mx=0,my=0,cx=0,cy=0;addEventListener("pointermove",e=>{mx=e.clientX;my=e.clientY});
+ const tick=()=>{cx+=(mx-cx)*.18;cy+=(my-cy)*.18;cur.style.left=cx+"px";cur.style.top=cy+"px";requestAnimationFrame(tick)};tick();
+ document.querySelectorAll("a,button,.digital-card,.process-card,.skill").forEach(el=>{
+   el.addEventListener("mouseenter",()=>cur.classList.add("ks-hot"));
+   el.addEventListener("mouseleave",()=>cur.classList.remove("ks-hot"));
+ });
+ document.querySelectorAll(".digital-card,.process-card,.skill").forEach(el=>{
+   el.addEventListener("pointermove",e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform="perspective(900px) rotateX("+(-y*5)+"deg) rotateY("+(x*6)+"deg) translateY(-8px)";el.classList.add("ks-tilt")});
+   el.addEventListener("pointerleave",()=>{el.style.transform="";el.classList.remove("ks-tilt")});
+ });
+ document.querySelectorAll(".action,.email").forEach(el=>el.classList.add("ks-magnetic"));
+ addEventListener("pointermove",e=>document.querySelectorAll(".ks-magnetic").forEach(el=>{const r=el.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2),d=Math.hypot(dx,dy);if(d<120)el.style.transform="translate("+(dx*.12)+"px,"+(dy*.12)+"px)";else el.style.transform="" }));
+}
+if(mobile){
+ const ring=document.createElement("div");ring.className="ks-touch-ring";document.body.appendChild(ring);
+ addEventListener("touchstart",e=>{const t=e.touches[0];ring.style.left=t.clientX+"px";ring.style.top=t.clientY+"px";ring.classList.remove("ks-ping");void ring.offsetWidth;ring.classList.add("ks-ping")},{passive:true});
+ document.querySelectorAll(".digital-card,.process-card,.skill,.contact-title,.playground").forEach(el=>el.classList.add("ks-snap"));
+}
+document.querySelectorAll(".hero-title,.section-title,.statement-line,.contact-title").forEach(el=>{
+ const walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);const nodes=[];while(walker.nextNode())if(walker.currentNode.nodeValue.trim())nodes.push(walker.currentNode);
+ nodes.forEach(n=>{const frag=document.createDocumentFragment();n.nodeValue.trim().split(/(\s+)/).forEach(part=>{if(!part.trim()){frag.appendChild(document.createTextNode(part));return}const w=document.createElement("span");w.className="ks-reveal-word";w.innerHTML="<span>"+part+"</span>";frag.appendChild(w)});n.parentNode.replaceChild(frag,n)});
+});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("ks-on");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".ks-reveal-word").forEach((e,i)=>{e.style.transitionDelay=Math.min(i*35,500)+"ms";io.observe(e)});
+document.querySelectorAll(".marquee,.playground-word").forEach(e=>e.classList.add("ks-marquee-float"));
 })();
 </script>
 </body>
