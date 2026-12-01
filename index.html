@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>KAUSTUBH SHUKLA — Visual Designer</title>
-<meta name="description" content="Kaustubh Shukla — visual designer and art director from Ahmedabad. Identity, campaigns, packaging and digital experiences.">
+<title>KAUSTUBH SHUKLA — Designer / Art Director</title>
+<meta name="description" content="Kaustubh Shukla — designer and art director from Ahmedabad. Identity, campaigns, digital products and visual systems.">
 <meta name="theme-color" content="#08080a">
-<meta property="og:title" content="KAUSTUBH SHUKLA — Visual Designer">
+<meta property="og:title" content="KAUSTUBH SHUKLA — Designer / Art Director">
 <meta property="og:description" content="Independent visual designer — identity, campaigns, packaging and digital experiences.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -294,7 +294,105 @@ a,button{color:inherit}a{text-decoration:none}button{border:0;background:none;fo
 .light-mode{--ink:#f4efe7;--ink2:#e9e2d7;--paper:#08080a;--muted:#69636a;--line:rgba(8,8,10,.16);background:var(--ink);color:var(--paper)}
 .light-mode .nav-pill{background:rgba(244,239,231,.72)}.light-mode .visual{border-color:rgba(8,8,10,.13)}.light-mode .process{background:#e3dcd1}.light-mode .digital-card{background:#f4efe7}
 @media(max-width:700px){.command-results{grid-template-columns:1fr}.skills{grid-template-columns:1fr}}
-</style>
+<style id="ks-redesign-v2">
+/* === KAUSTUBH PORTFOLIO / EDITORIAL REBUILD === */
+:root{
+ --ink:#070908;--ink2:#0d110f;--paper:#f0eee6;--muted:#777f79;
+ --teal:#78f5df;--acid:#d9ff5a;--orange:#ff7048;--violet:#a58bff;
+ --line:rgba(240,238,230,.12);--pad:clamp(20px,4.5vw,76px);
+}
+html{background:var(--ink);scroll-behavior:smooth}
+body{background:var(--ink);color:var(--paper)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:89;opacity:.04;background-image:radial-gradient(circle at 20% 20%,#fff 0 1px,transparent 1px);background-size:4px 4px}
+.nav{padding:16px var(--pad);mix-blend-mode:normal}
+.nav:after{content:"";position:absolute;left:var(--pad);right:var(--pad);bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent)}
+.logo{font-size:14px;letter-spacing:-.08em}.logo-box{width:34px;height:34px;border-color:rgba(240,238,230,.3)}
+.nav-pill{background:rgba(7,9,8,.78);border-color:rgba(240,238,230,.18);box-shadow:0 15px 50px rgba(0,0,0,.2)}
+.hero{min-height:100svh;padding:118px var(--pad) 32px}
+.hero:after{content:"KS / 2026";position:absolute;right:var(--pad);top:50%;writing-mode:vertical-rl;color:#59615d;font:500 9px "DM Mono";letter-spacing:.18em}
+.hero-bg{background:radial-gradient(circle at 73% 34%,rgba(120,245,223,.13),transparent 22%),radial-gradient(circle at 12% 76%,rgba(217,255,90,.06),transparent 25%)}
+.hero-grid{background-size:5vw 5vw;opacity:.65}
+.hero-orb{width:min(44vw,650px);right:-8vw;top:10vh;background:radial-gradient(circle at 40% 35%,rgba(120,245,223,.45),rgba(120,245,223,.05) 38%,transparent 68%)}
+.hero-ring{width:30vw;right:17vw;top:22vh;border-color:rgba(120,245,223,.14)}
+.hero-top{border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:28px}
+.hero-title{font-size:clamp(76px,14.5vw,225px);line-height:.69;letter-spacing:-.115em}
+.hero-title .teal{color:var(--acid);padding-left:10vw}
+.hero-title .outline{-webkit-text-stroke:1px rgba(240,238,230,.75)}
+.hero-foot{grid-template-columns:minmax(0,1fr) auto;max-width:1220px}
+.hero-copy{font-size:clamp(15px,1.25vw,18px);max-width:620px}
+.round-cta{width:128px;height:128px;border-color:rgba(120,245,223,.35);box-shadow:inset 0 0 35px rgba(120,245,223,.04)}
+.round-cta:hover{background:var(--acid);border-color:var(--acid)}
+.command-strip{font-size:9px}
+.marquee{background:var(--acid);color:#0a0c09;border-color:#0a0c09}
+.marquee-track{animation-duration:18s}
+.section{padding:clamp(90px,12vw,170px) 0}
+.section-head{grid-template-columns:minmax(120px,.6fr) 2.4fr;align-items:start}
+.section-title{font-size:clamp(52px,8.1vw,138px);line-height:.76}
+.section-title em{color:var(--teal)}
+.work-grid{gap:clamp(70px,10vw,150px) 24px}
+.project{filter:none}
+.visual{border-color:rgba(240,238,230,.18);box-shadow:0 30px 90px rgba(0,0,0,.25)}
+.visual:after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 20%,rgba(255,255,255,.09) 48%,transparent 55%);transform:translateX(-130%);transition:transform 1s var(--ease);pointer-events:none;z-index:6}
+.project:hover .visual:after{transform:translateX(130%)}
+.visual .vword{font-size:clamp(44px,7vw,112px);text-shadow:0 15px 45px rgba(0,0,0,.28)}
+.open-arrow{width:66px;height:66px;background:var(--acid);font-weight:700}
+.digital{background:var(--paper);color:#0a0c0a}
+.digital .section-head{color:#0a0c0a}
+.digital-grid{grid-template-columns:repeat(12,1fr);gap:2px;background:#0a0c0a;border:0}
+.digital-card{min-height:430px;padding:32px;grid-column:span 4;border:0;transform-style:preserve-3d}
+.digital-card:nth-child(1),.digital-card:nth-child(6){grid-column:span 8}
+.digital-card:nth-child(2),.digital-card:nth-child(7){grid-column:span 4}
+.digital-card:nth-child(3),.digital-card:nth-child(4),.digital-card:nth-child(5),.digital-card:nth-child(8),.digital-card:nth-child(9){grid-column:span 4}
+.digital-card:hover{transform:translateY(-14px) scale(1.012) rotateX(2deg)}
+.digital-name{font-size:clamp(46px,6.2vw,96px)}
+.digital-card:before{animation-duration:5s}
+.statement{background:#050706}
+.statement-line{font-size:clamp(48px,10vw,165px)}
+.statement-line .outline{-webkit-text-stroke:1px var(--acid)}
+.about-grid{gap:70px}
+.fact b{color:var(--paper)}
+.skills{border-top:1px solid var(--line)}
+.skill{padding:28px 0;border-bottom:1px solid var(--line);transition:.5s var(--ease)}
+.skill:hover{padding-left:20px;background:linear-gradient(90deg,rgba(120,245,223,.07),transparent);color:var(--acid)}
+.skill-name{font-size:clamp(38px,5vw,76px);letter-spacing:-.07em}
+.playground{border:1px solid rgba(240,238,230,.2);background:radial-gradient(circle at 50% 50%,#18231f,#080a09 50%);min-height:560px;overflow:hidden}
+.playground-word{font-size:clamp(80px,14vw,220px);line-height:.7;letter-spacing:-.12em}
+.playground-orb{width:220px;height:220px;background:radial-gradient(circle,#d9ff5a,rgba(120,245,223,.2) 38%,transparent 70%);mix-blend-mode:screen;filter:blur(2px)}
+.process{background:#f0eee6;color:#0a0c0a}
+.process .label{color:#00a88f}
+.process-grid{gap:1px;background:#0a0c0a}
+.process-card{background:#f0eee6;min-height:370px;transition:.55s var(--ease)}
+.process-card:hover{background:var(--acid);transform:translateY(-8px)}
+.process-title{font-size:clamp(42px,5vw,75px);letter-spacing:-.08em}
+.archive-toggle,.filter{border-color:rgba(240,238,230,.25);background:rgba(240,238,230,.03)}
+.archive-toggle:hover,.filter:hover,.filter.active{background:var(--acid);color:#0a0c0a;border-color:var(--acid)}
+.archive-grid{gap:14px}
+.archive-card{transition:.55s var(--ease)}
+.archive-card:hover{transform:translateY(-9px) rotate(-.5deg)}
+.contact{background:linear-gradient(135deg,#0d1714,#07100e)}
+.contact-title{font-size:clamp(62px,11vw,170px);letter-spacing:-.11em}
+.contact-title em{color:var(--acid)}
+.email{color:var(--teal);font-size:clamp(18px,2.4vw,30px)}
+.action{transition:.4s var(--ease)}
+.action:hover{background:var(--acid);color:#0a0c0a;transform:translateY(-4px)}
+.footer{background:#050706;border-top-color:var(--line)}
+/* cinematic section transitions */
+.reveal{will-change:transform,opacity,filter}
+@media(max-width:900px){
+ .digital-grid{grid-template-columns:1fr}
+ .digital-card,.digital-card:nth-child(n){grid-column:auto;min-height:330px}
+ .hero:after{display:none}
+}
+@media(max-width:650px){
+ .hero-title{font-size:clamp(58px,17vw,100px)}
+ .hero-title .teal{padding-left:4vw}
+ .hero-foot{grid-template-columns:1fr}
+ .hero-cta{justify-content:space-between}
+ .round-cta{width:92px;height:92px}
+ .digital-card{min-height:280px;padding:22px}
+ .playground{min-height:420px}
+}
+</style></style>
 </head>
 <body>
 <div class="progress" id="progress"></div>
