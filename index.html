@@ -393,6 +393,65 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:89;opa
  .playground{min-height:420px}
 }
 </style></style>
+<style id="ks-portfolio-editorial-final">
+/* FINAL ART-DIRECTION PASS — restrained editorial portfolio, no AI-slop motion */
+:root{
+  --ink:#0a0a09;
+  --ink2:#11110f;
+  --paper:#f0ece3;
+  --muted:#8f8b82;
+  --line:rgba(240,236,227,.16);
+  --teal:#b9d8d1;
+  --red:#9b4d3c;
+}
+body{background:var(--ink);color:var(--paper)}
+.noise{opacity:.018}
+.progress{background:var(--paper);box-shadow:none}
+.hero-grid{background-image:linear-gradient(rgba(240,236,227,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(240,236,227,.035) 1px,transparent 1px);background-size:9vw 9vw}
+.hero-orb,.hero-ring{display:none}
+.hero-title{font-family:Manrope,Arial,sans-serif;font-weight:700;letter-spacing:-.095em}
+.hero-title .teal{color:var(--paper)}
+.hero-title .outline{-webkit-text-stroke:1px rgba(240,236,227,.8)}
+.command-line{background:var(--line)}
+.command-line:after{background:var(--paper);box-shadow:none;animation:none}
+.marquee{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.marquee-track{animation-duration:38s}
+.section-title{font-weight:700;letter-spacing:-.085em}
+.section-title em{color:#aaa59b}
+.visual,.archive-visual{background:#121210!important;border-color:var(--line)}
+.visual .vgrid{background-image:linear-gradient(rgba(240,236,227,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(240,236,227,.045) 1px,transparent 1px)}
+.visual .shape{transition:transform .7s ease,opacity .5s ease}
+.visual.one .shape.a,.visual.one .shape.b,.visual.two .shape.a,.visual.two .shape.c,.visual.three .shape.a,.visual.three .shape.b,.visual.four .shape.a,.visual.four .shape.b,.visual.five .shape.a,.visual.five .shape.c{box-shadow:none}
+.project:hover .shape.a,.project:hover .shape.b,.project:hover .shape.c{transform:none}
+.open-arrow{border-radius:0;background:var(--paper);color:var(--ink);opacity:0;transform:translateY(8px)}
+.project:hover .open-arrow{opacity:1;transform:none}
+.digital{background:var(--paper);color:var(--ink)}
+.digital-grid{grid-template-columns:repeat(2,1fr);background:#0a0a09}
+.digital-card,.digital-card:nth-child(2),.digital-card:nth-child(3),.digital-card:nth-child(4),
+.digital-nova,.digital-casa,.digital-noire,.digital-forma,.digital-savoro,.digital-event,.digital-radhe,.digital-commerce,.digital-krict{
+  background:#f0ece3!important;color:#11110f!important;
+}
+.digital-card:nth-child(4n+2){background:#11110f!important;color:#f0ece3!important}
+.digital-card:nth-child(4n+3){background:#d8ded8!important;color:#11110f!important}
+.digital-card:nth-child(4n){background:#e3d4c9!important;color:#11110f!important}
+.digital-card{min-height:360px;transform:none!important;filter:none!important;animation:none!important;perspective:none;will-change:auto}
+.digital-card:before,.digital-card:after{display:none!important}
+.digital-card .digital-name{animation:none!important;transform:none!important;transition:none}
+.digital-card .digital-top,.digital-card .digital-bottom,.digital-card .digital-stamp{transform:none!important}
+.digital-card:hover{transform:none!important;filter:none!important}
+.digital-card:hover .digital-arrow{transform:translate(5px,-5px)}
+.statement{background:#11110f}
+.contact{background:var(--paper);color:var(--ink)}
+.contact:before{opacity:.035}
+.process-card:hover{transform:none;background:var(--paper);color:var(--ink)}
+.process-card:hover .process-no{color:var(--red)}
+.reveal,.digital-card.reveal{opacity:1!important;transform:none!important;filter:none!important;animation:none!important}
+@media(max-width:700px){
+  .digital-grid{grid-template-columns:1fr}
+  .digital-card{min-height:300px}
+  .hero{padding-top:105px}
+}
+</style>
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -549,13 +608,13 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:89;opa
 
  const digital=[
   {name:"NOVA",type:"Identity / Art direction",url:"https://nova-gilt-psi.vercel.app/",theme:"nova"},
+  {name:"EVENTBUDGET",type:"Product / web",url:"https://eventbudget-sooty.vercel.app/",theme:"event"},
+  {name:"RADHE ARENA",type:"Sports / digital",url:"https://radhearena.vercel.app/",theme:"radhe"},
+  {name:"COMMERCE X",type:"Education / product",url:"",theme:"commerce"},
   {name:"CASA MIRA",type:"Hospitality / branding",url:"https://casa-mira-inky.vercel.app/",theme:"casa"},
   {name:"NOIRÉ",type:"Luxury / art direction",url:"https://noire-five-blond.vercel.app/",theme:"noire"},
   {name:"FORMA",type:"Identity / digital",url:"https://forma-ochre-nine.vercel.app/",theme:"forma"},
   {name:"SAVORO",type:"Food / brand experience",url:"https://savoro-puce.vercel.app/",theme:"savoro"},
-  {name:"EVENTBUDGET",type:"Product / web",url:"https://eventbudget-sooty.vercel.app/",theme:"event"},
-  {name:"RADHE ARENA",type:"Sports / digital",url:"https://radhearena.vercel.app/",theme:"radhe"},
-  {name:"COMMERCE X",type:"Education / product",url:"",theme:"commerce"},
   {name:"KRICT THRAFTS",type:"Fashion / e-commerce",url:"https://github.com/aivisionweb-png/krict-thrafts..com",theme:"krict"}
  ];
 
