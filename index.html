@@ -163,6 +163,42 @@ a,button{color:inherit}a{text-decoration:none}button{border:0;background:none;fo
 .digital-nova:after,.digital-casa:after,.digital-noire:after,.digital-forma:after,.digital-savoro:after,.digital-event:after,.digital-radhe:after,.digital-commerce:after,.digital-krict:after{content:"";position:absolute;inset:14%;border:1px solid currentColor;border-radius:999px;opacity:.13;transform:rotate(-18deg);transition:1s var(--ease)}
 .digital-card:hover:after{transform:rotate(8deg) scale(1.08)}
 @media(max-width:700px){.digital-card .digital-stamp{right:18px}.digital-card{min-height:320px}}
+/* portfolio motion engine */
+.digital-card{will-change:transform,filter;transform-style:preserve-3d;perspective:1200px;overflow:hidden}
+.digital-card:before{content:"";position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent 0 72%,rgba(255,255,255,.16) 78%,transparent 84%);animation:portfolioSpin 7s linear infinite;z-index:0;pointer-events:none}
+.digital-card:after{z-index:1!important}
+.digital-card>*{position:relative;z-index:3}
+.digital-card .digital-name{transition:transform .7s var(--ease),letter-spacing .7s var(--ease)}
+.digital-card .digital-top,.digital-card .digital-bottom,.digital-card .digital-stamp{transition:transform .7s var(--ease),opacity .5s var(--ease)}
+.digital-card:hover{transform:translateY(-12px) rotateX(3deg) rotateY(-3deg) scale(1.015);filter:saturate(1.18)}
+.digital-card:hover .digital-name{transform:translate3d(10px,-5px,35px);letter-spacing:-.105em}
+.digital-card:hover .digital-top{transform:translate3d(4px,2px,22px)}
+.digital-card:hover .digital-bottom{transform:translate3d(8px,-3px,28px)}
+.digital-card:hover .digital-stamp{transform:translateY(-50%) rotate(-90deg) translateZ(35px);opacity:.8}
+.digital-card:hover:before{animation-duration:2.2s}
+.digital-card:nth-child(2n) {transition-delay:.02s}
+.digital-card:nth-child(3n) {transition-delay:.04s}
+.digital-card .digital-name{animation:portfolioFloat 5s ease-in-out infinite}
+.digital-card:nth-child(2) .digital-name{animation-delay:-1s}
+.digital-card:nth-child(3) .digital-name{animation-delay:-2s}
+.digital-card:nth-child(4) .digital-name{animation-delay:-3s}
+.digital-card:nth-child(5) .digital-name{animation-delay:-4s}
+.digital-card:nth-child(6) .digital-name{animation-delay:-1.5s}
+.digital-card:nth-child(7) .digital-name{animation-delay:-2.5s}
+.digital-card:nth-child(8) .digital-name{animation-delay:-3.5s}
+.digital-card:nth-child(9) .digital-name{animation-delay:-4.5s}
+@keyframes portfolioSpin{to{transform:rotate(360deg)}}
+@keyframes portfolioFloat{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-5px) rotate(-1deg)}}
+@keyframes portfolioReveal{from{opacity:0;transform:translateY(55px) scale(.94) rotateX(8deg);filter:blur(12px)}to{opacity:1;transform:none;filter:none}}
+.digital-card.reveal{animation:portfolioReveal .95s var(--ease) both}
+.digital-card.reveal.show{animation:portfolioReveal .95s var(--ease) both}
+@media(max-width:700px){
+ .digital-card:hover{transform:translateY(-7px) scale(1.01)}
+ .digital-card .digital-name{animation-duration:6s}
+}
+@media(prefers-reduced-motion:reduce){
+ .digital-card,.digital-card:before,.digital-card .digital-name{animation:none!important;transition:none!important}
+}
 /* statement */
 .statement{overflow:hidden;background:var(--ink2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .statement-inner{padding-top:clamp(110px,16vw,220px);padding-bottom:clamp(110px,16vw,220px)}
