@@ -23,7 +23,8 @@ button,a{font:inherit;color:inherit}.stage{position:fixed;inset:0;background:#0d
 .chapter{display:flex;align-items:center;gap:13px;text-transform:uppercase;font-size:12px;font-weight:600;letter-spacing:.28em;margin-bottom:14px}.chapter i{display:block;width:28px;height:1px;background:#fff}
 .headline{font-size:clamp(44px,6.1vw,104px);line-height:.98;letter-spacing:-.035em;font-weight:700;margin:0}.headline span{display:block}
 .meta{margin-top:17px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.72}
-.cards{position:absolute;right:4.2vw;bottom:5.4vh;display:flex;gap:16px;pointer-events:auto}
+.cards{position:absolute;right:4.2vw;bottom:5.4vh;display:flex;gap:16px;pointer-events:auto;opacity:.72;transition:opacity .35s}.cards .card{transform:scale(.92)}
+.projectPop{position:absolute;right:4.2vw;top:50%;transform:translateY(-50%) translateX(70px) scale(.88);width:min(360px,34vw);background:rgba(10,16,27,.72);border:1px solid rgba(255,255,255,.2);border-radius:24px;padding:10px;backdrop-filter:blur(18px);box-shadow:0 30px 90px rgba(0,0,0,.4);opacity:0;pointer-events:none;transition:opacity .35s,transform .55s cubic-bezier(.2,.8,.2,1);z-index:6}.projectPop.show{opacity:1;transform:translateY(-50%) translateX(0) scale(1)}.projectPop img{display:block;width:100%;height:190px;object-fit:cover;border-radius:17px}.popInfo{padding:14px 10px 10px;display:flex;align-items:end;justify-content:space-between;gap:14px}.popKicker{font-size:9px;letter-spacing:.24em;opacity:.55;text-transform:uppercase}.popTitle{font-size:27px;font-weight:600;letter-spacing:-.03em;margin-top:5px}.popLine{font-size:11px;opacity:.65;margin-top:3px}.popVisit{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:9px 13px;text-decoration:none;font-size:10px;letter-spacing:.12em;white-space:nowrap;transition:.25s}.popVisit:hover{background:#fff;color:#101722}.projectCount{position:absolute;right:4.2vw;top:42%;font-size:10px;letter-spacing:.22em;opacity:.55;z-index:7;transition:opacity .3s}
 .card{width:290px;min-height:132px;background:#fff;color:#121418;border-radius:20px;padding:13px;box-shadow:0 20px 50px -18px rgba(0,0,0,.45);display:grid;grid-template-columns:96px 1fr;gap:13px;position:relative;cursor:pointer;transition:transform .35s}
 .card:hover{transform:translateY(-4px)}.thumb{width:96px;height:74px;border-radius:13px;object-fit:cover;background:#ddd}
 .cardBody{padding-top:2px}.eyebrow{font-size:10px;font-weight:600;letter-spacing:.22em;color:#9aa1ad}.card h3{font-size:15px;margin:5px 0 2px;font-weight:600}.card p{font-size:11px;color:#6b7280;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -35,7 +36,8 @@ button,a{font:inherit;color:inherit}.stage{position:fixed;inset:0;background:#0d
 .loader{position:fixed;inset:0;background:#0d1420;z-index:50;display:grid;place-items:center;transition:opacity 1s}.loader.done{opacity:0;pointer-events:none}.loaderInner{text-align:center}.loaderBrand{font-family:Marcellus,serif;font-size:40px;letter-spacing:.18em}.bar{width:160px;height:1px;background:rgba(255,255,255,.18);margin:22px auto 0;position:relative}.bar i{display:block;height:100%;width:0;background:#fff;transition:width .3s}.loader small{display:block;margin-top:14px;font-size:9px;letter-spacing:.25em;opacity:.55}
 .toast{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%) scale(.96);background:rgba(13,20,32,.88);border:1px solid rgba(255,255,255,.2);padding:18px 22px;border-radius:16px;z-index:30;opacity:0;pointer-events:none;transition:.35s;backdrop-filter:blur(16px)}.toast.show{opacity:1;transform:translate(-50%,-50%) scale(1)}
 @media(max-width:980px){.nav{padding-left:24px;padding-right:24px}.nav .left,.nav .right{gap:18px}.height{display:none}.heroCopy{max-width:80vw}.cards{right:24px}}
-@media(max-width:760px){.nav{padding:20px}.nav .left,.nav .right{display:none}.brand strong{font-size:28px}.brand small{font-size:8px}.heroCopy{left:20px;bottom:150px;max-width:calc(100vw - 40px)}.headline{font-size:12vw}.meta{font-size:9px}.cards{left:20px;right:20px;bottom:20px;gap:10px}.card{flex:1;min-width:0;width:auto;min-height:92px;padding:9px;border-radius:15px;grid-template-columns:64px 1fr;gap:9px}.thumb{width:64px;height:52px;border-radius:9px}.card h3{font-size:12px;margin-top:3px}.card p{font-size:9px}.card .arrow{display:none}.eyebrow{font-size:8px}.hint{display:none}.pause{left:auto;right:20px;top:20px}.loaderBrand{font-size:32px}}
+@media(max-width:760px){.projectPop{left:20px;right:20px;top:auto;bottom:128px;width:auto;transform:translateY(18px) scale(.94)}.projectPop.show{transform:translateY(0) scale(1)}.projectPop img{height:145px}.popTitle{font-size:21px}.popInfo{padding:11px 6px 6px}.projectCount{right:20px;top:auto;bottom:238px;font-size:9px}.cards{opacity:.42}
+.nav{padding:20px}.nav .left,.nav .right{display:none}.brand strong{font-size:28px}.brand small{font-size:8px}.heroCopy{left:20px;bottom:150px;max-width:calc(100vw - 40px)}.headline{font-size:12vw}.meta{font-size:9px}.cards{left:20px;right:20px;bottom:20px;gap:10px}.card{flex:1;min-width:0;width:auto;min-height:92px;padding:9px;border-radius:15px;grid-template-columns:64px 1fr;gap:9px}.thumb{width:64px;height:52px;border-radius:9px}.card h3{font-size:12px;margin-top:3px}.card p{font-size:9px}.card .arrow{display:none}.eyebrow{font-size:8px}.hint{display:none}.pause{left:auto;right:20px;top:20px}.loaderBrand{font-size:32px}}
 @media(prefers-reduced-motion:reduce){.hint,.mouse:after{animation:none}.card{transition:none}}
 </style>
 </head>
@@ -57,12 +59,13 @@ button,a{font:inherit;color:inherit}.stage{position:fixed;inset:0;background:#0d
 <h1 class="headline"><span id="headline1">Design that</span><span id="headline2">moves inward.</span></h1>
 <div class="meta" id="meta">Design × Code × AI · Ahmedabad, India</div>
 </section>
+<div class="projectPop" id="projectPop"><img id="popImg" alt=""><div class="popInfo"><div><div class="popKicker" id="popKicker">PROJECT 01 / 07</div><div class="popTitle" id="popTitle">NOVA</div><div class="popLine" id="popLine">Digital experience</div></div><a class="popVisit" id="popVisit" href="#" target="_blank" rel="noopener">VISIT ↗</a></div></div><div class="projectCount" id="projectCount">01 / 07</div>
 <div class="cards">
 <article class="card" id="cardA" data-url=""><img class="thumb" id="thumbA" alt=""><div class="cardBody"><div class="eyebrow">NEXT PROJECT</div><h3 id="titleA">NOVA</h3><p id="lineA">Digital experience</p></div><button class="arrow" aria-label="Open project">↗</button></article>
 <article class="card" id="cardB" data-url=""><img class="thumb" id="thumbB" alt=""><div class="cardBody"><div class="eyebrow">CURRENT</div><h3 id="titleB">AI VISION STUDIO</h3><p id="lineB">Design, development & creative systems</p></div></article>
 </div>
 <div class="height"><div class="ruler" id="ruler"><div class="dot" id="dot"></div></div></div>
-<div class="hint" id="hint"><span class="mouse"></span>SCROLL TO DIVE IN</div>
+<div class="hint" id="hint"><span class="mouse"></span>SCROLL — PROJECTS POP UP</div>
 </div>
 
 <div class="loader" id="loader"><div class="loaderInner"><div class="loaderBrand">KAUSTUBH</div><div class="bar"><i id="bar"></i></div><small>LOADING THE WORK</small></div></div>
@@ -118,6 +121,7 @@ const projects=[
 const dive=document.getElementById('dive'),loader=document.getElementById('loader'),bar=document.getElementById('bar'),hint=document.getElementById('hint'),pause=document.getElementById('pause');
 const chapter=document.getElementById('chapter'),h1=document.getElementById('headline1'),h2=document.getElementById('headline2'),meta=document.getElementById('meta'),dot=document.getElementById('dot');
 const cardA=document.getElementById('cardA'),cardB=document.getElementById('cardB'),thumbA=document.getElementById('thumbA'),thumbB=document.getElementById('thumbB');
+const projectPop=document.getElementById('projectPop'),popImg=document.getElementById('popImg'),popTitle=document.getElementById('popTitle'),popLine=document.getElementById('popLine'),popVisit=document.getElementById('popVisit'),projectCount=document.getElementById('projectCount');
 const titleA=document.getElementById('titleA'),lineA=document.getElementById('lineA'),titleB=document.getElementById('titleB'),lineB=document.getElementById('lineB');
 
 let loaded=0;
@@ -125,7 +129,7 @@ const preloaded=[];
 images.forEach((src,i)=>{const im=new Image();im.onload=()=>{loaded++;bar.style.width=(loaded/images.length*100)+'%';if(loaded===images.length)setTimeout(()=>loader.classList.add('done'),350)};im.onerror=()=>{loaded++;bar.style.width=(loaded/images.length*100)+'%';if(loaded===images.length)setTimeout(()=>loader.classList.add('done'),350)};im.src=src;preloaded[i]=im});
 setTimeout(()=>loader.classList.add('done'),4500);
 
-let T=4.1,speed=.085,last=performance.now(),paused=false,dragging=false,lastY=0,userMoved=false,lastChapter=-1;
+let T=0,speed=0,last=performance.now(),paused=false,dragging=false,lastY=0,userMoved=false,lastChapter=-1,lastProject=-1;
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(reduce)speed=0;
 
@@ -137,6 +141,17 @@ function chapterData(k){
  return ['04 · EXPERIMENTS','Digital made','memorable.','Creative technology · AI · Experiments'];
 }
 function projectIndex(k){return ((k%projects.length)+projects.length)%projects.length}
+function updateProjectPop(){
+ const pi=Math.max(0,Math.min(projects.length-1,Math.floor(T/4.65)));
+ const p=projects[pi];
+ projectCount.textContent=String(pi+1).padStart(2,'0')+' / '+String(projects.length).padStart(2,'0');
+ if(pi!==lastProject){
+   popImg.src=p.img;popTitle.textContent=p.name;popLine.textContent=p.line;popVisit.href=p.url;
+   projectPop.classList.remove('show');
+   requestAnimationFrame(()=>projectPop.classList.add('show'));
+   lastProject=pi;
+ }
+}
 function render(now){
  const k=Math.floor(T),f=T-k,idx=((k%images.length)+images.length)%images.length;
  const scale=Math.pow(2,f);
@@ -149,24 +164,27 @@ function render(now){
  thumbB.src=b.img;titleB.textContent=b.name;lineB.textContent=b.line;cardB.dataset.url=b.url;
  const height=[3,14,46,150,234,212,212,212,212,212,212,212,212,212,212,212,212,204,168,96,44,42,42,42,42,42,42,42,30,4,3,3,3][idx]||3;
  dot.style.top=(4+Math.min(92,height/240*92))+'%';
+ updateProjectPop();
  requestAnimationFrame(render);
 }
 function tick(now){
- const dt=Math.min(.04,(now-last)/1000);last=now;
- if(!paused&&!dragging&&!reduce){T+=speed*dt}
- speed += (Math.sign(speed||.085)*.085-speed)*Math.min(1,dt*1.6);
- if(Math.abs(speed)<.012) speed=.085;
+ last=now;
  requestAnimationFrame(tick);
 }
-function push(v){speed=Math.max(-3.2,Math.min(3.2,speed+v));userMoved=true;hint.style.opacity=0}
+function push(v){
+ if(paused)return;
+ const next=Math.max(0,Math.min(images.length-1.01,T+v*1.15));
+ T += (next-T)*.92;
+ userMoved=true;hint.style.opacity=0;
+}
 function navigate(url){if(!url)return;document.getElementById('toast').classList.add('show');setTimeout(()=>location.href=url,180)}
 function cardOpen(e){e.stopPropagation();navigate(e.currentTarget.dataset.url)}
 cardA.addEventListener('click',cardOpen);cardB.addEventListener('click',cardOpen);
 pause.addEventListener('click',()=>{paused=!paused;pause.textContent=paused?'▶':'Ⅱ';});
-addEventListener('wheel',e=>{push(Math.max(-.528,Math.min(.528,e.deltaY*.0022)));},{passive:true});
-addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='PageDown'){push(.9)}else if(e.key==='ArrowUp'||e.key==='PageUp'){push(-.9)}else if(e.code==='Space'){e.preventDefault();paused=!paused;pause.textContent=paused?'▶':'Ⅱ'}});
+addEventListener('wheel',e=>{e.preventDefault();push(Math.max(-.9,Math.min(.9,e.deltaY*.004)));},{passive:false});
+addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='PageDown'){push(1.5)}else if(e.key==='ArrowUp'||e.key==='PageUp'){push(-1.5)}else if(e.code==='Space'){e.preventDefault();paused=!paused;pause.textContent=paused?'▶':'Ⅱ'}});
 addEventListener('pointerdown',e=>{if(e.target.closest('.card,.pause,a'))return;dragging=true;lastY=e.clientY;hint.style.opacity=0});
-addEventListener('pointermove',e=>{if(!dragging)return;const dy=e.clientY-lastY;lastY=e.clientY;T-=dy*.008;speed=-dy*.008;userMoved=true});
+addEventListener('pointermove',e=>{if(!dragging)return;const dy=e.clientY-lastY;lastY=e.clientY;T=Math.max(0,Math.min(images.length-1.01,T-dy*.012));userMoved=true});
 addEventListener('pointerup',()=>dragging=false);
 addEventListener('pointercancel',()=>dragging=false);
 addEventListener('touchmove',()=>{}, {passive:true});
