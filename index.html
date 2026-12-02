@@ -2,102 +2,59 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Kaustubh Shukla — Selected Work</title>
-<meta name="description" content="Kaustubh Shukla — graphic designer and creative developer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kaustubh Shukla — Designer & Creative Developer</title>
+<meta name="description" content="Portfolio of Kaustubh Shukla — graphic designer and creative developer.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000;color:#fff;font-family:"DM Sans",sans-serif}
-:root{--paper:#f3f1ec;--ink:#080808;--line:rgba(255,255,255,.14);--glass:rgba(255,255,255,.055)}
-button,a{font:inherit;color:inherit}.app{position:fixed;inset:0;overflow:hidden;background:#000}
-.noise{position:absolute;inset:-50%;z-index:50;pointer-events:none;opacity:.055;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-.header{position:fixed;z-index:60;top:0;left:0;right:0;height:82px;padding:25px 32px;display:flex;justify-content:space-between;align-items:center;border-bottom:0;mix-blend-mode:normal;background:linear-gradient(to bottom,rgba(0,0,0,.72),transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.logo{font:600 17px "Space Grotesk";letter-spacing:-.03em;display:flex;align-items:center;gap:9px}.logo:before{content:"";width:18px;height:18px;border:1px solid rgba(255,255,255,.8);border-radius:50%;box-shadow:inset 0 0 0 3px #000,inset 0 0 0 4px rgba(255,255,255,.35)}.logo span{color:#fff}.meta{font-size:9px;letter-spacing:.14em;text-transform:uppercase;display:flex;gap:7px;align-items:center}.meta a{padding:9px 13px;border:1px solid rgba(255,255,255,.16);border-radius:999px;background:rgba(255,255,255,.045);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:.25s}.meta a:hover{background:#fff;color:#000;border-color:#fff}.meta a{text-decoration:none}
-.scene{position:absolute;inset:0}
-.project{position:absolute;inset:0;visibility:hidden;overflow:hidden;background:#000}
-.project.on{visibility:visible}
-.project:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 40%,rgba(255,255,255,.06),transparent 42%),linear-gradient(180deg,rgba(0,0,0,.18),rgba(0,0,0,.72));z-index:3;pointer-events:none}
-.visual{position:absolute;z-index:1;left:13vw;top:13vh;width:74vw;height:72vh;overflow:hidden;transform:rotate(var(--rot,0deg));background:#111;box-shadow:0 40px 100px rgba(0,0,0,.7);border:1px solid rgba(255,255,255,.1);transition:transform 1s cubic-bezier(.2,.8,.2,1),clip-path 1s cubic-bezier(.2,.8,.2,1)}
-.visual:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 45%,rgba(255,255,255,.08),transparent 45%)}.visualTop,.visualBottom{position:absolute;left:22px;right:22px;display:flex;justify-content:space-between;font:500 8px "Space Grotesk";letter-spacing:.18em;color:rgba(255,255,255,.55);z-index:2}.visualTop{top:18px}.visualBottom{bottom:18px}.visualDot{width:6px;height:6px;border-radius:50%;background:#eee;box-shadow:0 0 18px rgba(255,255,255,.7)}.visualCore{position:absolute;inset:0;display:grid;place-content:center;text-align:center;z-index:2}.visualType{font:400 clamp(55px,10vw,150px)/.8 "Instrument Serif";font-style:italic;letter-spacing:-.06em;color:#f4efe7}.visualRule{height:1px;width:min(300px,42vw);background:rgba(255,255,255,.28);margin:28px auto 18px}.visualMini{font:9px "DM Sans";letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.55)}
-.project:not(.on) .visual{transform:translateY(16vh) scale(.82) rotate(var(--rot,0deg));clip-path:inset(18% 8% 18% 8%)}
-.project.on .visual{transform:translateY(0) scale(1) rotate(var(--rot,0deg));clip-path:inset(0)}
-.project:nth-child(odd) .visual{left:15vw;top:14vh;width:70vw;height:69vh}
-.project:nth-child(3n) .visual{left:11vw;top:18vh;width:78vw;height:64vh}
-.project:nth-child(4n) .visual{left:19vw;top:11vh;width:64vw;height:74vh}
-.project:nth-child(5n) .visual{left:10vw;top:16vh;width:76vw;height:68vh}
-.big{position:absolute;z-index:5;left:4vw;top:21vh;font:600 clamp(90px,15vw,230px)/.75 "Space Grotesk";letter-spacing:-.095em;pointer-events:none;white-space:nowrap;color:#f1ebe1}
-.big span{display:block}.big .ghost{color:transparent;-webkit-text-stroke:1px rgba(241,235,225,.65);margin-left:8vw}
-.project.on .big{animation:titleIn .9s cubic-bezier(.2,.8,.2,1) both}
-@keyframes titleIn{from{opacity:0;transform:translateX(-7vw)}to{opacity:1;transform:none}}
-.project:nth-child(even) .big{left:auto;right:4vw;text-align:right;top:64vh}
-.project:nth-child(even) .big .ghost{margin-left:0;margin-right:7vw}
-.caption{position:absolute;z-index:8;left:4vw;bottom:6vh;display:flex;align-items:flex-end;gap:35px}.index{font:500 12px "Space Grotesk";letter-spacing:.14em;color:#aaa}.caption h2{font:500 19px "Space Grotesk";letter-spacing:-.04em;margin:0 0 5px}.caption p{font-size:10px;color:#aaa;margin:0}.visit{display:inline-flex;padding:11px 15px;border:1px solid rgba(255,255,255,.3);border-radius:100px;text-decoration:none;font-size:9px;letter-spacing:.17em;text-transform:uppercase;transition:.25s}.visit:hover{background:#eee;color:#111}
-.marker{position:absolute;z-index:8;right:4vw;bottom:6vh;text-align:right}.marker strong{font:400 34px "Space Grotesk"}.marker small{display:block;font-size:8px;letter-spacing:.22em;color:#888;margin-top:3px}
-.intro{position:absolute;z-index:15;inset:0;display:grid;place-items:center;background:#000;transition:transform 1s cubic-bezier(.2,.8,.2,1)}.intro.hide{transform:translateY(-100%)}.introInner{width:min(90vw,1050px)}.eyebrow{font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:#777;margin-bottom:20px}.intro h1{font:500 clamp(70px,12vw,175px)/.77 "Space Grotesk";letter-spacing:-.095em;margin:0}.intro h1 em{font-family:"Instrument Serif";font-style:italic;font-weight:400;letter-spacing:-.04em}.intro h1 em{color:#777}.intro p{font-size:12px;line-height:1.7;color:#999;max-width:420px;margin:35px 0 0}.start{margin-top:25px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:12px 17px;cursor:pointer;font-size:9px;letter-spacing:.2em;text-transform:uppercase}
-.footer{position:absolute;z-index:70;left:32px;right:32px;bottom:22px;display:flex;justify-content:space-between;pointer-events:none}.hint,.scroll{font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#777}.scroll b{color:#eee;font-weight:400}
-.about{position:absolute;z-index:80;inset:0;background:#050505;color:#fff;transform:translateY(100%);transition:transform .8s cubic-bezier(.2,.8,.2,1);padding:13vh 8vw}.about.open{transform:none}.close{position:absolute;right:32px;top:25px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.2);color:#fff;border-radius:100px;padding:9px 14px;font-size:8px;letter-spacing:.2em;cursor:pointer}.about h2{font:500 clamp(55px,9vw,125px)/.82 "Space Grotesk";letter-spacing:-.08em;margin:0}.about p{max-width:600px;font-size:14px;line-height:1.8;color:#aaa;margin-top:35px}.facts{display:flex;gap:70px;border-top:1px solid rgba(255,255,255,.14);margin-top:45px;padding-top:18px}.facts small{display:block;font-size:8px;letter-spacing:.2em;color:#777;text-transform:uppercase}.facts strong{display:block;margin-top:8px;font:500 18px "Space Grotesk"}
-@media(max-width:800px){
-.header{height:66px;padding:20px}.meta{gap:0}.meta a:not(:last-child){display:none}.scene{top:0}.visual,.project:nth-child(n) .visual{left:6vw;top:20vh;width:88vw;height:52vh}.big,.project:nth-child(even) .big{left:5vw;right:auto;top:15vh;text-align:left;font-size:24vw;line-height:.72}.big .ghost,.project:nth-child(even) .big .ghost{margin:0 0 0 8vw}.project:nth-child(even) .big{top:67vh}.caption{left:5vw;bottom:7vh;gap:15px;display:block}.caption h2{font-size:18px}.caption p{font-size:9px;margin-bottom:10px}.visit{margin-top:12px}.marker{right:5vw;bottom:7vh}.marker strong{font-size:26px}.footer{left:20px;right:20px;bottom:16px}.introInner{padding:0 20px}.intro h1{font-size:19vw}.intro p{font-size:11px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:20px}.about{padding:100px 25px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important}}
-</style>
-
-<style>
-/* Mindloop-inspired layer: monochrome, liquid-glass navigation and editorial serif accents */
-.meta a:last-child{padding-left:15px;padding-right:15px}.caption .visit{background:rgba(255,255,255,.055);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
-.marker strong{font-family:"Instrument Serif";font-style:italic;font-size:42px}.eyebrow{font-family:"Space Grotesk"}.intro p{color:#aaa}.about h2{font-family:"Space Grotesk"}.about h2 br+*{font-family:"Instrument Serif";font-style:italic}
-@media(max-width:800px){.header{padding:16px 20px}.logo:before{width:15px;height:15px}.meta a{padding:8px 10px}.intro h1 em{font-size:1.04em}.visualType{font-size:24vw}.about h2{font-size:18vw}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0b0b0b;color:#f5f3ee;font-family:"DM Sans",sans-serif}
+:root{--muted:#92908b;--line:rgba(255,255,255,.14);--soft:#141414;--cream:#eee9df}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.035;z-index:100;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.nav{position:fixed;z-index:90;top:0;left:0;right:0;height:76px;padding:20px 4vw;display:flex;justify-content:space-between;align-items:center;background:linear-gradient(#0b0b0b,transparent)}
+.brand{font:600 16px "Space Grotesk";letter-spacing:-.04em}.brand span{font-size:10px;vertical-align:top;margin-left:3px}
+.navlinks{display:flex;gap:7px}.navlinks a{font-size:9px;letter-spacing:.15em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:10px 14px;background:rgba(255,255,255,.035);backdrop-filter:blur(12px);transition:.25s}.navlinks a:hover{background:#fff;color:#000}
+main{overflow:hidden}.hero{min-height:100svh;padding:170px 5vw 70px;display:flex;flex-direction:column;justify-content:space-between}
+.kicker{font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:#777}.heroTitle{font:500 clamp(70px,13.5vw,190px)/.78 "Space Grotesk";letter-spacing:-.095em;margin:70px 0 0;max-width:1200px}.heroTitle em{font:400 1.04em/1 "Instrument Serif";font-style:italic;letter-spacing:-.045em;color:#b9b5ad}
+.heroBottom{display:flex;justify-content:space-between;align-items:end;margin-top:80px}.heroBottom p{max-width:440px;font-size:13px;line-height:1.7;color:#999;margin:0}.scrollCue{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#777}
+.sectionHead{padding:30px 5vw 45px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:end}.sectionHead h2{font:500 clamp(45px,7vw,95px)/.8 "Space Grotesk";letter-spacing:-.08em;margin:0}.sectionHead p{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#777;margin:0}
+.work{padding-bottom:10vw}.projects{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);margin:0 3vw}
+.card{position:relative;min-height:68vh;background:#111;overflow:hidden;display:flex;align-items:end;padding:34px;transition:.5s}.card:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 55% 45%,rgba(255,255,255,.1),transparent 45%),linear-gradient(145deg,rgba(255,255,255,.035),transparent 60%)}.card:hover{background:#171717}.card:nth-child(3n){min-height:78vh}.card:nth-child(4n){min-height:58vh}
+.art{position:absolute;inset:11% 10%;border:1px solid rgba(255,255,255,.12);display:grid;place-items:center;overflow:hidden;transform:rotate(-1deg);transition:.7s}.card:nth-child(even) .art{transform:rotate(1deg);inset:14% 8% 10% 12%}.card:hover .art{transform:scale(.96) rotate(0deg)}
+.art:after{content:"";position:absolute;width:65%;height:65%;border:1px solid rgba(255,255,255,.08);border-radius:50%;box-shadow:0 0 100px rgba(255,255,255,.035)}
+.artName{font:400 clamp(55px,8vw,120px) "Instrument Serif";font-style:italic;letter-spacing:-.06em;position:relative;z-index:2}.artMeta{position:absolute;z-index:2;top:17px;left:18px;right:18px;display:flex;justify-content:space-between;font-size:8px;letter-spacing:.18em;color:#777;text-transform:uppercase}
+.cardInfo{position:relative;z-index:5;width:100%;display:flex;justify-content:space-between;align-items:end}.num{font:500 10px "Space Grotesk";color:#777;letter-spacing:.15em}.card h3{font:500 25px "Space Grotesk";letter-spacing:-.05em;margin:5px 0}.card p{font-size:10px;color:#888;margin:0}.open{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:11px 14px;font-size:8px;letter-spacing:.17em;text-transform:uppercase;transition:.25s}.open:hover{background:#fff;color:#000}
+.about{padding:11vw 5vw;border-top:1px solid var(--line);background:#eeeae2;color:#0c0c0c}.aboutGrid{display:grid;grid-template-columns:1.25fr .75fr;gap:8vw}.about h2{font:500 clamp(55px,8.5vw,125px)/.8 "Space Grotesk";letter-spacing:-.09em;margin:0}.about h2 em{font-family:"Instrument Serif";font-style:italic;font-weight:400}.aboutCopy{padding-top:10px}.aboutCopy p{font-size:15px;line-height:1.8;max-width:520px;color:#555}.services{margin-top:55px;border-top:1px solid rgba(0,0,0,.15)}.service{display:flex;justify-content:space-between;padding:17px 0;border-bottom:1px solid rgba(0,0,0,.15);font-size:11px}.service span:last-child{color:#888}
+.contact{min-height:82svh;padding:12vw 5vw 50px;display:flex;flex-direction:column;justify-content:space-between;border-top:1px solid var(--line)}.contactKicker{font-size:9px;letter-spacing:.28em;text-transform:uppercase;color:#777}.contact h2{font:500 clamp(65px,11vw,160px)/.76 "Space Grotesk";letter-spacing:-.095em;margin:45px 0}.contact h2 em{font:400 1.05em "Instrument Serif";font-style:italic;color:#aaa}.contactLinks{display:flex;gap:10px;flex-wrap:wrap}.contactLinks a{border:1px solid var(--line);border-radius:999px;padding:13px 17px;font-size:9px;letter-spacing:.14em;text-transform:uppercase}.contactLinks a:hover{background:#fff;color:#000}.signature{border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;font-size:9px;color:#777;letter-spacing:.12em;text-transform:uppercase}.signature strong{color:#fff;font-weight:500}
+@media(max-width:800px){.nav{padding:18px 20px}.navlinks a{padding:8px 10px}.hero{padding:135px 20px 45px}.heroTitle{font-size:20vw;margin-top:60px}.heroBottom{display:block}.scrollCue{margin-top:35px}.sectionHead{padding:25px 20px 35px;display:block}.sectionHead p{margin-top:20px}.projects{display:block;margin:0 12px;background:transparent}.card,.card:nth-child(3n),.card:nth-child(4n){min-height:65svh;margin-bottom:12px;padding:24px}.art{inset:12% 7%}.card:nth-child(even) .art{inset:14% 7%}.about{padding:90px 20px}.aboutGrid{display:block}.aboutCopy{margin-top:45px}.contact{min-height:90svh;padding:95px 20px 35px}.contact h2{font-size:19vw;margin:50px 0}.signature{display:block;line-height:2}.signature span{display:block}}
 </style>
 </head>
 <body>
-<div class="app">
-<div class="noise"></div>
-<header class="header"><div class="logo">KAUSTUBH<span>®</span></div><nav class="meta"><a href="#" id="work">Work</a><a href="#" id="aboutBtn">About</a><a href="mailto:aivisionstudio2821@gmail.com">Contact</a></nav></header>
+<header class="nav"><a class="brand" href="#top">KAUSTUBH<span>®</span></a><nav class="navlinks"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
 
-<section class="intro" id="intro"><div class="introInner"><div class="eyebrow">Graphic Designer / Creative Developer — India</div><h1>Things should<br><em>feel something.</em></h1><p>I build identities, websites and digital experiences with a graphic-design mindset and a developer's attention to detail.</p><button class="start" id="start">Enter selected work ↓</button></div></section>
+<main id="top">
+<section class="hero">
+<div class="kicker">Graphic Designer / Creative Developer — India</div>
+<div><h1 class="heroTitle">I make digital<br><em>things feel real.</em></h1><div class="heroBottom"><p>Brand identities, websites and digital experiences built with a graphic designer's eye and a developer's hands.</p><div class="scrollCue">Scroll to explore ↓</div></div></div>
+</section>
 
-<main class="scene" id="scene"></main>
-
-<div class="footer"><div class="hint">Scroll / swipe</div><div class="scroll">Project <b id="num">01</b> / 07</div><div class="scroll"><a href="mailto:aivisionstudio2821@gmail.com" style="color:inherit;text-decoration:none">Available for work ↗</a></div></div>
-
-<section class="about" id="about"><button class="close" id="close">CLOSE ×</button><div class="eyebrow">About / 2026</div><h2>Design first.<br>Technology close behind.</h2><p>I'm Kaustubh Shukla, a graphic designer and creative developer. I work across brand design, web design and interactive digital experiences — turning ideas into things people can see, use and remember.</p><div class="facts"><div><small>Focus</small><strong>Brand · Web · UI/UX</strong></div><div><small>Build</small><strong>React · Next.js · Creative Code</strong></div><div><small>Studio</small><strong>AI Vision Studio</strong></div><div><small>Contact</small><strong><a href="mailto:aivisionstudio2821@gmail.com" style="color:inherit;text-decoration:none">Email</a> · <a href="tel:+919925054448" style="color:inherit;text-decoration:none">+91 99250 54448</a></strong></div></div></section>
+<section class="work" id="work">
+<div class="sectionHead"><h2>Selected work</h2><p>07 projects / 2026</p></div>
+<div class="projects">
+<article class="card"><div class="art"><div class="artMeta"><span>Selected / 01</span><span>KAUSTUBH SHUKLA</span></div><div class="artName">NOVA</div></div><div class="cardInfo"><div><div class="num">01 / 07</div><h3>NOVA</h3><p>A digital product experience.</p></div><a class="open" href="https://nova-gilt-psi.vercel.app/" target="_blank" rel="noopener">Open site ↗</a></div></article><article class="card"><div class="art"><div class="artMeta"><span>Selected / 02</span><span>KAUSTUBH SHUKLA</span></div><div class="artName">EVENTBUDGET</div></div><div class="cardInfo"><div><div class="num">02 / 07</div><h3>EVENTBUDGET</h3><p>Event planning, made clearer.</p></div><a class="open" href="https://eventbudget-sooty.vercel.app/" target="_blank" rel="noopener">Open site ↗</a></div></article><article class="card"><div class="art"><div class="artMeta"><span>Selected / 03</span><span>KAUSTUBH SHUKLA</span></div><div class="artName">RADHE ARENA</div></div><div class="cardInfo"><div><div class="num">03 / 07</div><h3>RADHE ARENA</h3><p>A booking experience for box cricket.</p></div><a class="open" href="https://radhearena.vercel.app/" target="_blank" rel="noopener">Open site ↗</a></div></article><article class="card"><div class="art"><div class="artMeta"><span>Selected / 04</span><span>KAUSTUBH SHUKLA</span></div><div class="artName">CASA MIRA</div></div><div class="cardInfo"><div><div class="num">04 / 07</div><h3>CASA MIRA</h3><p>A hospitality-led visual experience.</p></div><a class="open" href="https://casa-mira-inky.vercel.app/" target="_blank" rel="noopener">Open site ↗</a></div></article><article class="card"><div class="art"><div class="artMeta"><span>Selected / 05</span><span>KAUSTUBH SHUKLA</span></div><div class="artName">NOIRÉ</div></div><div class="cardInfo"><div><div class="num">05 / 07</div><h3>NOIRÉ</h3><p>A fashion-led digital identity.</p></div><a class="open" href="https://noire-five-blond.vercel.app/" target="_blank" rel="noopener">Open site ↗</a></div></article><article class="card"><div class="art"><div class="artMeta"><span>Selected / 06</span><span>KAUSTUBH SHUKLA</span></div><div class="artName">FORMA</div></div><div class="cardInfo"><div><div class="num">06 / 07</div><h3>FORMA</h3><p>A modern creative studio experience.</p></div><a class="open" href="https://forma-ochre-nine.vercel.app/" target="_blank" rel="noopener">Open site ↗</a></div></article><article class="card"><div class="art"><div class="artMeta"><span>Selected / 07</span><span>KAUSTUBH SHUKLA</span></div><div class="artName">SAVORO</div></div><div class="cardInfo"><div><div class="num">07 / 07</div><h3>SAVORO</h3><p>A food and hospitality experience.</p></div><a class="open" href="https://savoro-puce.vercel.app/" target="_blank" rel="noopener">Open site ↗</a></div></article>
 </div>
-<script>
-const projects=[
-["NOVA","A digital product experience.","https://nova-gilt-psi.vercel.app/","#15211f","NOVA"],
-["EVENTBUDGET","Event planning, made clearer.","https://eventbudget-sooty.vercel.app/","#4a2d20","EVENT","BUDGET"],
-["RADHE ARENA","A booking experience for box cricket.","https://radhearena.vercel.app/","#17262d","RADHE","ARENA"],
-["CASA MIRA","A hospitality-led visual experience.","https://casa-mira-inky.vercel.app/","#303027","CASA","MIRA"],
-["NOIRÉ","A fashion-led digital identity.","https://noire-five-blond.vercel.app/","#171719","NOIRÉ"],
-["FORMA","A modern creative studio experience.","https://forma-ochre-nine.vercel.app/","#38291f","FORMA"],
-["SAVORO","A food and hospitality experience.","https://savoro-puce.vercel.app/","#293127","SAVORO"]
-];
-const scene=document.getElementById("scene"),num=document.getElementById("num"),intro=document.getElementById("intro");
-projects.forEach((p,i)=>{
- const el=document.createElement("article");el.className="project";el.style.setProperty("--bg",p[3]);el.style.setProperty("--rot",(i%2?-1:1)*.5+"deg");
- const words=p.slice(4).map((w,j)=>"<span class='"+(j?"ghost":"")+"'>"+w+"</span>").join("");
- el.innerHTML="<div class='visual'><div class='visualTop'><span>LIVE / SELECTED WORK</span><span class='visualDot'></span></div><div class='visualCore'><div class='visualType'>"+p[0]+"</div><div class='visualRule'></div><div class='visualMini'>"+p[1]+"</div></div><div class='visualBottom'><span>KAUSTUBH SHUKLA</span><span>2026</span></div></div><div class='big'>"+words+"</div><div class='caption'><div><div class='index'>0"+(i+1)+" / 07</div><h2>"+p[0]+"</h2><p>"+p[1]+"</p></div><a class='visit' href='"+p[2]+"' target='_blank' rel='noopener'>Open site ↗</a></div><div class='marker'><strong>0"+(i+1)+"</strong><small>SELECTED WORK</small></div>";
- scene.appendChild(el);
-});
-const els=[...document.querySelectorAll(".project")];let idx=0,busy=false,started=false;
-function show(n){
- if(busy||n<0||n>=els.length)return;
- busy=true;idx=n;
- els.forEach((e,i)=>e.classList.toggle("on",i===idx));
- 
- num.textContent=String(idx+1).padStart(2,"0");
- setTimeout(()=>busy=false,850);
-}
-function enter(){if(started)return;started=true;intro.classList.add("hide");setTimeout(()=>show(0),350)}
-document.getElementById("start").onclick=enter;
-document.getElementById("work").onclick=e=>{e.preventDefault();enter()};
-window.addEventListener("wheel",e=>{e.preventDefault();if(!started){if(e.deltaY>4)enter();return}if(Math.abs(e.deltaY)>5)show(idx+(e.deltaY>0?1:-1))},{passive:false});
-let sy=0;window.addEventListener("touchstart",e=>sy=e.touches[0].clientY,{passive:true});window.addEventListener("touchend",e=>{const d=sy-e.changedTouches[0].clientY;if(Math.abs(d)>35){if(!started){if(d>0)enter()}else show(idx+(d>0?1:-1))}},{passive:true});
-window.addEventListener("keydown",e=>{if(["ArrowDown","ArrowRight","PageDown"," "].includes(e.key)){e.preventDefault();started?show(idx+1):enter()}if(["ArrowUp","ArrowLeft","PageUp"].includes(e.key)){e.preventDefault();if(started)show(idx-1)}if(e.key==="Escape")document.getElementById("about").classList.remove("open")});
-document.getElementById("aboutBtn").onclick=e=>{e.preventDefault();document.getElementById("about").classList.add("open")};
-document.getElementById("close").onclick=()=>document.getElementById("about").classList.remove("open");
-show(0);
-</script>
+</section>
+
+<section class="about" id="about">
+<div class="aboutGrid"><h2>Design first.<br><em>Code when it matters.</em></h2><div class="aboutCopy"><p>I'm Kaustubh Shukla — a graphic designer and creative developer based in India. I like work that has a strong visual idea behind it, then use technology to make that idea interactive, useful and memorable.</p><div class="services"><div class="service"><span>Brand Identity</span><span>01</span></div><div class="service"><span>Web Design & Development</span><span>02</span></div><div class="service"><span>UI / UX</span><span>03</span></div><div class="service"><span>Creative Digital Experiences</span><span>04</span></div></div></div></div>
+</section>
+
+<section class="contact" id="contact">
+<div><div class="contactKicker">Have a project in mind?</div><h2>Let's make<br><em>something good.</em></h2><div class="contactLinks"><a href="mailto:aivisionstudio2821@gmail.com">Email me ↗</a><a href="tel:+919925054448">+91 99250 54448</a></div></div>
+<div class="signature"><span>© 2026 <strong>Kaustubh Shukla</strong></span><span>Graphic Designer · Creative Developer · AI Vision Studio</span></div>
+</section>
+</main>
 </body>
 </html>
