@@ -70,7 +70,7 @@ const scene=document.getElementById("scene"),num=document.getElementById("num"),
 projects.forEach((p,i)=>{
  const el=document.createElement("article");el.className="project";el.style.setProperty("--bg",p[3]);el.style.setProperty("--rot",(i%2?-1:1)*.5+"deg");
  const words=p.slice(4).map((w,j)=>"<span class='"+(j?"ghost":"")+"'>"+w+"</span>").join("");
- el.innerHTML="<div class='visual'><iframe title='"+p[0]+" live preview' loading='"+(i<2?"eager":"lazy")+"' referrerpolicy='no-referrer'></iframe></div><div class='big'>"+words+"</div><div class='caption'><div><div class='index'>0"+(i+1)+" / 07</div><h2>"+p[0]+"</h2><p>"+p[1]+"</p></div><a class='visit' href='"+p[2]+"' target='_blank' rel='noopener'>View project ↗</a></div><div class='marker'><strong>0"+(i+1)+"</strong><small>SELECTED WORK</small></div>";
+ el.innerHTML="<div class='visual'><iframe title='"+p[0]+" live preview' loading='"+(i<2?"eager":"lazy")+"' referrerpolicy='no-referrer'></iframe></div><div class='big'>"+words+"</div><div class='caption'><div><div class='index'>0"+(i+1)+" / 07</div><h2>"+p[0]+"</h2><p>"+p[1]+"</p></div><a class='visit' href='"+p[2]+"' target='_blank' rel='noopener'>Open site ↗</a></div><div class='marker'><strong>0"+(i+1)+"</strong><small>SELECTED WORK</small></div>";
  scene.appendChild(el);
 });
 const els=[...document.querySelectorAll(".project")];let idx=0,busy=false,started=false;
