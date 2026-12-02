@@ -77,11 +77,12 @@ let p=0,last=performance.now();function animate(now){const dt=Math.min(.05,(now-
 addEventListener('pointermove',e=>{mouse.x=e.clientX/innerWidth*2-1;mouse.y=e.clientY/innerHeight*2-1;target.set(mouse.x*.18,-mouse.y*.12,0)});
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio,2))});
 }else{progress(1);loader.classList.add('done')}
+</script>
 <script>
 const boxes=[...document.querySelectorAll('.box')],crane=document.getElementById('crane'),depot=document.getElementById('depot');let openBox=null;
 function selectBox(box){if(openBox===box){box.classList.remove('open');openBox=null;crane.style.left='50%';return}boxes.forEach(b=>b.classList.remove('open'));openBox=box;const r=box.getBoundingClientRect(),dr=depot.getBoundingClientRect();crane.style.left=((r.left+r.width/2-dr.left)/dr.width*100)+'%';setTimeout(()=>box.classList.add('open'),220)}
 boxes.forEach(b=>{b.addEventListener('click',e=>{if(e.target.closest('a'))return;selectBox(b)});b.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();selectBox(b)}})});
 addEventListener('resize',()=>{if(openBox){const r=openBox.getBoundingClientRect(),dr=depot.getBoundingClientRect();crane.style.left=((r.left+r.width/2-dr.left)/dr.width*100)+'%'}});
-</script></script>
+</script>
 </body>
 </html>
