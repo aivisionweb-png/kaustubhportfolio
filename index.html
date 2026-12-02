@@ -3,94 +3,146 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Kaustubh Shukla — Selected Work</title>
-<meta name="description" content="Kaustubh Shukla — graphic designer and creative developer.">
+<title>Kaustubh Shukla — Portfolio</title>
+<meta name="description" content="Kaustubh Shukla — graphic designer and creative developer. Selected digital work.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#111;color:#eee;font-family:"DM Sans",sans-serif}
-:root{--paper:#e8e0d4;--ink:#11110f;--orange:#b75e38;--line:rgba(255,255,255,.16)}
-button,a{font:inherit;color:inherit}.app{position:fixed;inset:0;overflow:hidden;background:#111}
-.noise{position:absolute;inset:-50%;z-index:50;pointer-events:none;opacity:.055;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-.header{position:absolute;z-index:60;top:0;left:0;right:0;height:82px;padding:25px 32px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);mix-blend-mode:difference}
-.logo{font:600 17px "Space Grotesk";letter-spacing:-.03em}.logo span{color:#ff8054}.meta{font-size:9px;letter-spacing:.2em;text-transform:uppercase;display:flex;gap:28px}.meta a{text-decoration:none}
-.scene{position:absolute;inset:0}
-.project{position:absolute;inset:0;visibility:hidden;overflow:hidden;background:var(--bg,#171512)}
-.project.on{visibility:visible}
-.project:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 65% 45%,rgba(255,255,255,.07),transparent 38%),linear-gradient(110deg,rgba(0,0,0,.58),transparent 55%,rgba(0,0,0,.28));z-index:3;pointer-events:none}
-.visual{position:absolute;z-index:1;left:13vw;top:13vh;width:74vw;height:72vh;overflow:hidden;transform:rotate(var(--rot,0deg));background:#eee;box-shadow:0 40px 100px rgba(0,0,0,.45);transition:transform 1s cubic-bezier(.2,.8,.2,1),clip-path 1s cubic-bezier(.2,.8,.2,1)}
-.visual iframe{width:100%;height:100%;border:0;background:#fff;display:block}
-.project:not(.on) .visual{transform:translateY(16vh) scale(.82) rotate(var(--rot,0deg));clip-path:inset(18% 8% 18% 8%)}
-.project.on .visual{transform:translateY(0) scale(1) rotate(var(--rot,0deg));clip-path:inset(0)}
-.project:nth-child(odd) .visual{left:15vw;top:14vh;width:70vw;height:69vh}
-.project:nth-child(3n) .visual{left:11vw;top:18vh;width:78vw;height:64vh}
-.project:nth-child(4n) .visual{left:19vw;top:11vh;width:64vw;height:74vh}
-.project:nth-child(5n) .visual{left:10vw;top:16vh;width:76vw;height:68vh}
-.big{position:absolute;z-index:5;left:4vw;top:21vh;font:600 clamp(90px,15vw,230px)/.75 "Space Grotesk";letter-spacing:-.095em;pointer-events:none;white-space:nowrap;color:#f1ebe1}
-.big span{display:block}.big .ghost{color:transparent;-webkit-text-stroke:1px rgba(241,235,225,.65);margin-left:8vw}
-.project.on .big{animation:titleIn .9s cubic-bezier(.2,.8,.2,1) both}
-@keyframes titleIn{from{opacity:0;transform:translateX(-7vw)}to{opacity:1;transform:none}}
-.project:nth-child(even) .big{left:auto;right:4vw;text-align:right;top:64vh}
-.project:nth-child(even) .big .ghost{margin-left:0;margin-right:7vw}
-.caption{position:absolute;z-index:8;left:4vw;bottom:6vh;display:flex;align-items:flex-end;gap:35px}.index{font:500 12px "Space Grotesk";letter-spacing:.14em;color:#aaa}.caption h2{font:500 19px "Space Grotesk";letter-spacing:-.04em;margin:0 0 5px}.caption p{font-size:10px;color:#aaa;margin:0}.visit{display:inline-flex;padding:11px 15px;border:1px solid rgba(255,255,255,.3);border-radius:100px;text-decoration:none;font-size:9px;letter-spacing:.17em;text-transform:uppercase;transition:.25s}.visit:hover{background:#eee;color:#111}
-.marker{position:absolute;z-index:8;right:4vw;bottom:6vh;text-align:right}.marker strong{font:400 34px "Space Grotesk"}.marker small{display:block;font-size:8px;letter-spacing:.22em;color:#888;margin-top:3px}
-.intro{position:absolute;z-index:15;inset:0;display:grid;place-items:center;background:#111;transition:transform 1s cubic-bezier(.2,.8,.2,1)}.intro.hide{transform:translateY(-100%)}.introInner{width:min(90vw,1050px)}.eyebrow{font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:#777;margin-bottom:20px}.intro h1{font:500 clamp(70px,12vw,175px)/.77 "Space Grotesk";letter-spacing:-.095em;margin:0}.intro h1 em{font-style:normal;color:#777}.intro p{font-size:12px;line-height:1.7;color:#999;max-width:420px;margin:35px 0 0}.start{margin-top:25px;background:none;border:0;border-bottom:1px solid #777;padding:0 0 8px;cursor:pointer;font-size:9px;letter-spacing:.2em;text-transform:uppercase}
-.footer{position:absolute;z-index:70;left:32px;right:32px;bottom:22px;display:flex;justify-content:space-between;pointer-events:none}.hint,.scroll{font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:#777}.scroll b{color:#eee;font-weight:400}
-.about{position:absolute;z-index:80;inset:0;background:var(--paper);color:#111;transform:translateY(100%);transition:transform .8s cubic-bezier(.2,.8,.2,1);padding:13vh 8vw}.about.open{transform:none}.close{position:absolute;right:32px;top:25px;background:none;border:1px solid rgba(0,0,0,.2);border-radius:100px;padding:9px 14px;font-size:8px;letter-spacing:.2em;cursor:pointer}.about h2{font:500 clamp(55px,9vw,125px)/.82 "Space Grotesk";letter-spacing:-.08em;margin:0}.about p{max-width:600px;font-size:14px;line-height:1.8;color:#555;margin-top:35px}.facts{display:flex;gap:70px;border-top:1px solid rgba(0,0,0,.16);margin-top:45px;padding-top:18px}.facts small{display:block;font-size:8px;letter-spacing:.2em;color:#888;text-transform:uppercase}.facts strong{display:block;margin-top:8px;font:500 18px "Space Grotesk"}
-@media(max-width:800px){
-.header{height:66px;padding:20px}.meta{gap:0}.meta a:not(:last-child){display:none}.scene{top:0}.visual,.project:nth-child(n) .visual{left:6vw;top:20vh;width:88vw;height:52vh}.big,.project:nth-child(even) .big{left:5vw;right:auto;top:15vh;text-align:left;font-size:24vw;line-height:.72}.big .ghost,.project:nth-child(even) .big .ghost{margin:0 0 0 8vw}.project:nth-child(even) .big{top:67vh}.caption{left:5vw;bottom:7vh;gap:15px;display:block}.caption h2{font-size:18px}.caption p{font-size:9px;margin-bottom:10px}.visit{margin-top:12px}.marker{right:5vw;bottom:7vh}.marker strong{font-size:26px}.footer{left:20px;right:20px;bottom:16px}.introInner{padding:0 20px}.intro h1{font-size:19vw}.intro p{font-size:11px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:20px}.about{padding:100px 25px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important}}
+*{box-sizing:border-box}html,body{margin:0;background:#0a0b0b;color:#eee;overflow:hidden;font-family:"DM Sans",sans-serif}
+:root{--cream:#eee9df;--muted:#898983;--line:rgba(238,233,223,.16);--orange:#c56a3e}
+a{color:inherit;text-decoration:none}button{font:inherit}
+.site{position:fixed;inset:0;background:#0a0b0b;overflow:hidden}
+.grain{position:absolute;inset:-50%;z-index:20;pointer-events:none;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E");transform:rotate(8deg)}
+.top{position:absolute;z-index:30;left:0;right:0;top:0;height:88px;padding:26px 34px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);pointer-events:none}
+.logo{font:600 17px "Space Grotesk";letter-spacing:.02em}.logo span{color:var(--orange)}
+.nav{display:flex;gap:30px;font-size:11px;text-transform:uppercase;letter-spacing:.16em;color:#aaa;pointer-events:auto}.nav a:hover{color:#fff}
+.status{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#777;display:flex;align-items:center;gap:8px}.status i{width:6px;height:6px;border-radius:50%;background:#8bc28d;box-shadow:0 0 12px #8bc28d}
+.intro{position:absolute;z-index:4;left:5vw;top:18vh;pointer-events:none;transition:opacity .6s,transform .7s}.intro.hide{opacity:.12;transform:translateY(-30px)}
+.kicker{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:#777;margin-bottom:18px}.intro h1{font:500 clamp(60px,9.8vw,165px)/.82 "Space Grotesk";letter-spacing:-.075em;margin:0;max-width:900px}.intro h1 em{font-style:normal;color:#777}.intro p{max-width:470px;color:#aaa;font-size:13px;line-height:1.7;margin:28px 0 0}
+.enter{display:inline-flex;align-items:center;gap:12px;margin-top:25px;padding:12px 17px;border:1px solid var(--line);border-radius:100px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;pointer-events:auto;cursor:pointer;background:#111;color:#eee}.enter b{font-size:16px;font-weight:400}
+.stage{position:absolute;inset:88px 0 0;perspective:1800px;overflow:hidden}
+.track{position:absolute;left:0;top:0;height:100%;display:flex;align-items:center;gap:7vw;padding:0 12vw;transform:translateX(0);will-change:transform}
+.work{width:min(72vw,1050px);height:min(62vh,590px);flex:0 0 auto;position:relative;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .8s,filter .8s;opacity:.22;filter:brightness(.45) saturate(.55);cursor:pointer}
+.work.active{opacity:1;filter:none;transform:scale(1.02)}
+.frame{position:absolute;inset:0;background:#111;border:1px solid rgba(255,255,255,.18);border-radius:4px;box-shadow:0 45px 100px rgba(0,0,0,.55);overflow:hidden}
+.chrome{height:38px;background:#171817;border-bottom:1px solid rgba(255,255,255,.1);display:flex;align-items:center;padding:0 13px;gap:7px}.chrome i{width:7px;height:7px;border-radius:50%;background:#555}.address{margin-left:12px;height:20px;flex:1;border-radius:4px;background:#101110;color:#666;font-size:9px;display:flex;align-items:center;padding:0 10px;letter-spacing:.04em;overflow:hidden;white-space:nowrap}.live{font-size:8px;letter-spacing:.16em;color:#777;margin-left:10px}
+.preview{position:absolute;left:0;right:0;top:38px;bottom:0;background:#171717;overflow:hidden}.preview iframe{width:100%;height:100%;border:0;background:white;display:block}.fallback{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(135deg,#191a18,#29231e);z-index:-1}.fallback strong{font:600 7vw "Space Grotesk";color:#ddd}.fallback span{position:absolute;bottom:20px;left:22px;font-size:10px;color:#777}
+.info{position:absolute;left:0;right:0;bottom:-78px;display:flex;align-items:end;justify-content:space-between;pointer-events:none}.number{font:10px "Space Grotesk";letter-spacing:.18em;color:#777}.title{font:500 30px "Space Grotesk";letter-spacing:-.04em}.desc{font-size:10px;color:#777;margin-top:3px}.visit{pointer-events:auto;border:1px solid var(--line);border-radius:100px;padding:10px 14px;font-size:9px;letter-spacing:.16em;text-transform:uppercase;background:#0d0e0d;transition:.25s}.visit:hover{background:#eee;color:#111}
+.side{position:absolute;z-index:25;right:32px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:12px}.side small{font-size:8px;letter-spacing:.2em;color:#666;writing-mode:vertical-rl}.line{height:120px;width:1px;background:var(--line);position:relative}.line b{position:absolute;left:0;top:0;width:1px;background:#eee;height:0;transition:height .5s}
+.bottom{position:absolute;z-index:30;left:34px;right:34px;bottom:25px;display:flex;justify-content:space-between;align-items:end;pointer-events:none}.hint{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:#777}.counter{font:500 12px "Space Grotesk";letter-spacing:.12em}.counter strong{font-size:28px;font-weight:400}
+.about{position:absolute;z-index:40;inset:0;background:#e9e3d8;color:#101110;transform:translateY(100%);transition:transform .85s cubic-bezier(.2,.8,.2,1);padding:130px 8vw}.about.open{transform:translateY(0)}.about .close{position:absolute;right:34px;top:27px;border:1px solid rgba(0,0,0,.18);background:transparent;border-radius:100px;padding:10px 15px;cursor:pointer;font-size:9px;letter-spacing:.18em}.about h2{font:500 clamp(45px,8vw,120px)/.86 "Space Grotesk";letter-spacing:-.07em;margin:0;max-width:1000px}.about p{font-size:14px;line-height:1.8;max-width:600px;margin-top:35px;color:#4c4b46}.aboutGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:35px;margin-top:50px;border-top:1px solid rgba(0,0,0,.16);padding-top:22px}.aboutGrid small{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#888}.aboutGrid strong{display:block;margin-top:10px;font:500 20px "Space Grotesk"}
+#workLink{cursor:pointer}
+
+@media(max-width:900px){
+.top{height:72px;padding:20px}.nav{display:none}.status{font-size:8px}.stage{inset:72px 0 0}.intro{left:20px;top:15vh}.intro h1{font-size:17vw;max-width:90vw}.intro p{font-size:11px;max-width:330px;margin-top:22px}.track{gap:14vw;padding:0 8vw}.work{width:84vw;height:55vh}.info{bottom:-70px}.title{font-size:24px}.side{right:14px}.bottom{left:20px;right:20px;bottom:18px}.about{padding:100px 25px}.aboutGrid{grid-template-columns:1fr;gap:20px;margin-top:35px}
+}
+@media(max-width:600px){
+.logo{font-size:15px}.status{display:none}.intro{top:13vh}.intro h1{font-size:20vw}.intro p{line-height:1.55}.enter{margin-top:20px}.track{padding:0 7vw;gap:15vw}.work{width:86vw;height:47vh}.chrome{height:30px;padding:0 9px}.chrome i{width:5px;height:5px}.address{height:17px;font-size:7px;margin-left:8px}.live{display:none}.preview{top:30px}.info{bottom:-92px;display:block}.visit{position:absolute;right:0;bottom:0}.title{font-size:22px}.side{display:none}.hint{font-size:8px}.counter strong{font-size:22px}.about{padding:85px 20px}.about h2{font-size:17vw}.about p{font-size:12px}.aboutGrid strong{font-size:17px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition-duration:.01ms!important}}
 </style>
 </head>
 <body>
-<div class="app">
-<div class="noise"></div>
-<header class="header"><div class="logo">KAUSTUBH<span>®</span></div><nav class="meta"><a href="#" id="work">Work</a><a href="#" id="aboutBtn">About</a><a href="mailto:aivisionweb@gmail.com">Contact</a></nav></header>
+<div class="site">
+<div class="grain"></div>
+<header class="top">
+<div class="logo">KAUSTUBH<span>®</span></div>
+<nav class="nav"><a id="workLink">Work</a><a id="aboutLink">About</a><a href="mailto:aivisionstudio2821@gmail.com">Contact</a></nav>
+<div class="status"><i></i> AVAILABLE FOR SELECTED WORK</div>
+</header>
 
-<section class="intro" id="intro"><div class="introInner"><div class="eyebrow">Graphic Designer / Creative Developer — India</div><h1>Things should<br><em>feel something.</em></h1><p>I build identities, websites and digital experiences with a graphic-design mindset and a developer's attention to detail.</p><button class="start" id="start">Enter selected work ↓</button></div></section>
+<section class="intro" id="intro">
+<div class="kicker">Graphic Designer / Creative Developer</div>
+<h1>Made to be<br><em>experienced.</em></h1>
+<p>I design and build websites, identities and digital experiences where visual thinking and technology meet.</p>
+<button class="enter" id="enter">Explore the work <b>↓</b></button>
+</section>
 
-<main class="scene" id="scene"></main>
+<main class="stage" id="stage">
+<div class="track" id="track"></div>
+</main>
 
-<div class="footer"><div class="hint">Scroll / swipe</div><div class="scroll">Project <b id="num">01</b> / 07</div></div>
+<div class="side"><small>SELECTED WORK</small><div class="line"><b id="progress"></b></div></div>
+<div class="bottom"><div class="hint">Scroll / drag — explore projects</div><div class="counter"><strong id="current">01</strong> / 07</div></div>
 
-<section class="about" id="about"><button class="close" id="close">CLOSE ×</button><div class="eyebrow">About / 2026</div><h2>Design first.<br>Technology close behind.</h2><p>I'm Kaustubh Shukla, a graphic designer and creative developer. I work across brand design, web design and interactive digital experiences — turning ideas into things people can see, use and remember.</p><div class="facts"><div><small>Focus</small><strong>Brand · Web · UI/UX</strong></div><div><small>Build</small><strong>React · Next.js · Creative Code</strong></div><div><small>Studio</small><strong>AI Vision Studio</strong></div></div></section>
+<section class="about" id="about">
+<button class="close" id="closeAbout">CLOSE ×</button>
+<div class="kicker">About / 2026</div>
+<h2>Design first.<br>Technology close behind.</h2>
+<p>I'm Kaustubh Shukla, a graphic designer and creative developer from India. I work across brand design, web design and interactive digital experiences — turning ideas into things people can actually see, use and remember.</p>
+<div class="aboutGrid">
+<div><small>Focus</small><strong>Brand · Web · UI/UX</strong></div>
+<div><small>Build</small><strong>Next.js · React · Creative Code</strong></div>
+<div><small>Studio</small><strong>AI Vision Studio</strong></div>
 </div>
+</section>
+</div>
+
 <script>
 const projects=[
-["NOVA","A digital product experience.","https://nova-gilt-psi.vercel.app/","#15211f","NOVA"],
-["EVENTBUDGET","Event planning, made clearer.","https://eventbudget-sooty.vercel.app/","#4a2d20","EVENT","BUDGET"],
-["RADHE ARENA","A booking experience for box cricket.","https://radhearena.vercel.app/","#17262d","RADHE","ARENA"],
-["CASA MIRA","A hospitality-led visual experience.","https://casa-mira-inky.vercel.app/","#303027","CASA","MIRA"],
-["NOIRÉ","A fashion-led digital identity.","https://noire-five-blond.vercel.app/","#171719","NOIRÉ"],
-["FORMA","A modern creative studio experience.","https://forma-ochre-nine.vercel.app/","#38291f","FORMA"],
-["SAVORO","A food and hospitality experience.","https://savoro-puce.vercel.app/","#293127","SAVORO"]
+{name:"NOVA",desc:"A polished digital product experience.",url:"https://nova-gilt-psi.vercel.app/"},
+{name:"EVENTBUDGET",desc:"An event planning and budgeting product.",url:"https://eventbudget-sooty.vercel.app/"},
+{name:"RADHE ARENA",desc:"A booking experience for box cricket.",url:"https://radhearena.vercel.app/"},
+{name:"CASA MIRA",desc:"A premium hospitality-focused website.",url:"https://casa-mira-inky.vercel.app/"},
+{name:"NOIRÉ",desc:"A fashion-led digital experience.",url:"https://noire-five-blond.vercel.app/"},
+{name:"FORMA",desc:"A modern creative studio experience.",url:"https://forma-ochre-nine.vercel.app/"},
+{name:"SAVORO",desc:"A food and hospitality digital experience.",url:"https://savoro-puce.vercel.app/"}
 ];
-const scene=document.getElementById("scene"),num=document.getElementById("num"),intro=document.getElementById("intro");
+
+const track=document.getElementById('track'),intro=document.getElementById('intro'),current=document.getElementById('current'),progress=document.getElementById('progress');
 projects.forEach((p,i)=>{
- const el=document.createElement("article");el.className="project";el.style.setProperty("--bg",p[3]);el.style.setProperty("--rot",(i%2?-1:1)*.5+"deg");
- const words=p.slice(4).map((w,j)=>"<span class='"+(j?"ghost":"")+"'>"+w+"</span>").join("");
- el.innerHTML="<div class='visual'><iframe title='"+p[0]+" live preview' loading='"+(i<2?"eager":"lazy")+"' referrerpolicy='no-referrer'></iframe></div><div class='big'>"+words+"</div><div class='caption'><div><div class='index'>0"+(i+1)+" / 07</div><h2>"+p[0]+"</h2><p>"+p[1]+"</p></div><a class='visit' href='"+p[2]+"' target='_blank' rel='noopener'>View project ↗</a></div><div class='marker'><strong>0"+(i+1)+"</strong><small>SELECTED WORK</small></div>";
- scene.appendChild(el);
+ const el=document.createElement('article');el.className='work';el.dataset.index=i;
+ el.innerHTML='<div class="frame"><div class="chrome"><i></i><i></i><i></i><div class="address">'+p.url.replace('https://','')+'</div><div class="live">LIVE</div></div><div class="preview"><div class="fallback"><strong>'+p.name+'</strong><span>'+p.desc+'</span></div><iframe title="'+p.name+' preview" loading="'+(i<2?'eager':'lazy')+'" referrerpolicy="no-referrer"></iframe></div></div><div class="info"><div><div class="number">0'+(i+1)+' / 07</div><div class="title">'+p.name+'</div><div class="desc">'+p.desc+'</div></div><a class="visit" href="'+p.url+'" target="_blank" rel="noopener">Visit live site ↗</a></div>';
+ track.appendChild(el);
 });
-const els=[...document.querySelectorAll(".project")];let idx=0,busy=false,started=false;
-function show(n){
- if(busy||n<0||n>=els.length)return;
- busy=true;idx=n;
- els.forEach((e,i)=>e.classList.toggle("on",i===idx));
- const frame=els[idx].querySelector("iframe");if(!frame.src)frame.src=projects[idx][2];
- num.textContent=String(idx+1).padStart(2,"0");
- setTimeout(()=>busy=false,850);
+
+const works=[...document.querySelectorAll('.work')];
+let index=0,targetX=0,currentX=0,drag=false,startX=0,startTarget=0,started=false;
+const gap=()=>window.innerWidth<600?window.innerWidth*.15:window.innerWidth*.07;
+function loadFrame(i){
+ const f=works[i]?.querySelector('iframe');
+ if(f && !f.src) f.src=projects[i].url;
 }
-function enter(){if(started)return;started=true;intro.classList.add("hide");setTimeout(()=>show(0),350)}
-document.getElementById("start").onclick=enter;
-document.getElementById("work").onclick=e=>{e.preventDefault();enter()};
-window.addEventListener("wheel",e=>{e.preventDefault();if(!started){if(e.deltaY>4)enter();return}if(Math.abs(e.deltaY)>5)show(idx+(e.deltaY>0?1:-1))},{passive:false});
-let sy=0;window.addEventListener("touchstart",e=>sy=e.touches[0].clientY,{passive:true});window.addEventListener("touchend",e=>{const d=sy-e.changedTouches[0].clientY;if(Math.abs(d)>35){if(!started){if(d>0)enter()}else show(idx+(d>0?1:-1))}},{passive:true});
-window.addEventListener("keydown",e=>{if(["ArrowDown","ArrowRight","PageDown"," "].includes(e.key)){e.preventDefault();started?show(idx+1):enter()}if(["ArrowUp","ArrowLeft","PageUp"].includes(e.key)){e.preventDefault();if(started)show(idx-1)}if(e.key==="Escape")document.getElementById("about").classList.remove("open")});
-document.getElementById("aboutBtn").onclick=e=>{e.preventDefault();document.getElementById("about").classList.add("open")};
-document.getElementById("close").onclick=()=>document.getElementById("about").classList.remove("open");
-show(0);
+function layout(){
+ const w=works[0]?.getBoundingClientRect().width||window.innerWidth*.72;
+ const step=w+gap();
+ targetX=-(index*step);
+ if(!started){currentX=targetX}
+}
+function select(i){
+ index=Math.max(0,Math.min(projects.length-1,i));
+ layout();loadFrame(index);
+ works.forEach((w,n)=>w.classList.toggle('active',n===index));
+ current.textContent=String(index+1).padStart(2,'0');
+ progress.style.height=((index/(projects.length-1))*100)+'%';
+ if(index>0) intro.classList.add('hide'); else intro.classList.remove('hide');
+}
+function animate(){
+ currentX+=(targetX-currentX)*.09;
+ track.style.transform='translate3d('+currentX+'px,0,0)';
+ requestAnimationFrame(animate);
+}
+function moveBy(n){select(index+n)}
+document.getElementById('enter').addEventListener('click',()=>select(1));
+document.getElementById('workLink').addEventListener('click',()=>select(0));
+works.forEach((w,i)=>w.addEventListener('click',e=>{if(e.target.closest('.visit'))return;select(i)}));
+window.addEventListener('wheel',e=>{if(document.getElementById('about').classList.contains('open'))return;e.preventDefault();if(Math.abs(e.deltaY)<4)return;moveBy(e.deltaY>0?1:-1)},{passive:false});
+window.addEventListener('keydown',e=>{
+ if(e.key==='ArrowRight'||e.key==='ArrowDown')moveBy(1);
+ if(e.key==='ArrowLeft'||e.key==='ArrowUp')moveBy(-1);
+ if(e.key==='Home')select(0);
+ if(e.key==='End')select(projects.length-1);
+ if(e.key==='Escape')document.getElementById('about').classList.remove('open');
+});
+window.addEventListener('pointerdown',e=>{if(e.target.closest('a,button'))return;drag=true;startX=e.clientX;startTarget=targetX});
+window.addEventListener('pointermove',e=>{if(!drag)return;targetX=startTarget+(e.clientX-startX);const w=works[0]?.getBoundingClientRect().width||window.innerWidth*.72;const step=w+gap();const approx=Math.round(-targetX/step);if(approx!==index)select(approx)});
+window.addEventListener('pointerup',()=>drag=false);
+window.addEventListener('pointercancel',()=>drag=false);
+window.addEventListener('resize',()=>{layout();select(index)});
+document.getElementById('aboutLink').addEventListener('click',()=>document.getElementById('about').classList.add('open'));
+document.getElementById('closeAbout').addEventListener('click',()=>document.getElementById('about').classList.remove('open'));
+layout();loadFrame(0);select(0);animate();
 </script>
 </body>
 </html>
