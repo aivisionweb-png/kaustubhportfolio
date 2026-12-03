@@ -3,123 +3,80 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>KAUSTUBH SHUKLA — Graphic Designer & Creative Developer</title>
-<meta name="description" content="Kaustubh Shukla — graphic designer and creative developer from Ahmedabad, India.">
+<title>KAUSTUBH — Graphic Designer</title>
+<meta name="description" content="Kaustubh Shukla — graphic designer and creative developer from Ahmedabad.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f7f6f2;--ink:#171715;--muted:#73736c;--line:#deddd6;--olive:#606c38;--gold:#dda15e;--orange:#bc6c25;--serif:"Instrument Serif",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;--mono:"DM Mono",monospace}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);overflow-x:hidden}a{color:inherit;text-decoration:none}::selection{background:var(--ink);color:#fff}
-.wrap{width:min(1220px,calc(100% - 44px));margin:auto}.mono{font:10px var(--mono);letter-spacing:.09em;text-transform:uppercase}.top{height:76px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;border-bottom:1px solid var(--line)}.brand{font-weight:600;letter-spacing:-.04em}.nav{display:flex;gap:32px}.nav a{font-size:12px;position:relative}.nav a:after{content:"";position:absolute;bottom:-8px;left:0;width:0;height:1px;background:var(--orange);transition:.3s}.nav a:hover:after{width:100%}.contact-top{justify-self:end;font-size:12px}
-.hero{min-height:calc(100vh - 76px);padding:35px 0 42px;display:flex;flex-direction:column;justify-content:space-between}.hero-top{display:flex;justify-content:space-between;color:var(--muted)}.hero-main{padding:10vh 0 8vh}.hero h1{font-size:clamp(70px,12.8vw,170px);line-height:.78;letter-spacing:-.09em;font-weight:600;margin:0}.hero h1 .serif{font-family:var(--serif);font-weight:400;font-style:italic;letter-spacing:-.045em}.hero h1 .spaced{letter-spacing:.02em}.line{display:block;overflow:hidden}.line span{display:block;transform:translateY(110%);animation:rise 1s cubic-bezier(.2,.8,.2,1) forwards}.line:nth-child(2) span{animation-delay:.12s}.line:nth-child(3) span{animation-delay:.24s}@keyframes rise{to{transform:none}}.hero-bottom{border-top:1px solid var(--line);padding-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:30px}.hero-bottom p{font-size:14px;line-height:1.7;max-width:470px;margin:0}.hero-bottom .right{text-align:right;color:var(--muted)}
-.band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;overflow:hidden;white-space:nowrap}.band-track{display:inline-flex;animation:marq 28s linear infinite}.band span{padding:0 34px;font:10px var(--mono);letter-spacing:.13em}.band i{color:var(--orange);font-style:normal}@keyframes marq{to{transform:translateX(-50%)}}
-.section{padding:120px 0}.section-head{display:grid;grid-template-columns:130px 1fr;gap:55px;margin-bottom:55px}.section-title{font-size:clamp(45px,6.7vw,82px);line-height:.86;letter-spacing:-.075em;margin:0}.section-title em{font-family:var(--serif);font-weight:400}.num{color:var(--muted)}
-.featured{border-top:1px solid var(--ink)}.card{display:grid;grid-template-columns:105px 1fr 1fr;gap:28px;padding:28px 0;border-bottom:1px solid var(--line);position:relative;overflow:hidden;transition:padding .5s}.card:before{content:"";position:absolute;inset:0;background:#eeece5;transform:scaleY(0);transform-origin:bottom;transition:.5s}.card:hover{padding:38px 20px}.card:hover:before{transform:scaleY(1)}.card>*{position:relative;z-index:1}.card-meta{color:var(--muted)}.card h3{font-size:clamp(34px,5vw,65px);line-height:.84;letter-spacing:-.075em;margin:0 0 12px}.card p{color:var(--muted);font-size:12px;line-height:1.5;max-width:300px;margin:0}.thumb{height:180px;background:#e9e7df;border:1px solid var(--line);overflow:hidden;position:relative}.thumb iframe{width:1260px;height:720px;border:0;transform:scale(.19);transform-origin:top left;pointer-events:none}.thumb:after{content:"VIEW ↗";position:absolute;right:10px;bottom:10px;background:rgba(247,246,242,.92);padding:6px 8px;font:9px var(--mono)}.thumb .ph{position:absolute;inset:0;display:grid;place-items:center;font-size:15px;font-weight:600;letter-spacing:-.04em;background:#f1efe7}.thumb.loaded .ph{opacity:0}
-.statement{display:grid;grid-template-columns:130px 1fr;gap:55px;border-top:1px solid var(--line);padding-top:20px}.statement p{font-size:clamp(48px,7.5vw,100px);line-height:.82;letter-spacing:-.085em;margin:0;max-width:1000px}.statement em{font-family:var(--serif);font-weight:400}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:120px}.about-lead{font-size:clamp(44px,5.5vw,70px);line-height:.88;letter-spacing:-.075em;margin:25px 0}.about-lead em{font-family:var(--serif);font-weight:400}.about-copy{font-size:14px;line-height:1.8;color:#5f5f58;margin:0 0 35px}.facts{border-top:1px solid var(--line)}.fact{display:grid;grid-template-columns:1fr 1.5fr;padding:14px 0;border-bottom:1px solid var(--line);font-size:12px}.fact span{color:var(--muted)}
-.experience{border-top:1px solid var(--ink)}.job{display:grid;grid-template-columns:130px 1fr auto;gap:35px;padding:30px 0;border-bottom:1px solid var(--line)}.job h3{font-size:27px;letter-spacing:-.05em;margin:0 0 6px}.job p{margin:0;color:var(--muted);font-size:12px;line-height:1.6}.job .date{color:var(--muted);text-align:right}
-.explore-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.explore{aspect-ratio:1/1;background:#ebe9e1;border:1px solid var(--line);display:flex;align-items:end;padding:15px;position:relative;overflow:hidden;transition:transform .45s,background .45s}.explore:nth-child(2n){background:#e4e5d9}.explore:hover{transform:translateY(-7px);background:#dedfcf}.explore b{font-size:18px;letter-spacing:-.05em}.explore span{display:block;color:var(--muted);font:9px var(--mono);margin-top:5px}
-.tools{display:grid;grid-template-columns:130px 1fr;gap:55px}.tool-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.tool{padding:25px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-height:120px;transition:.3s}.tool:hover{background:#eeece5}.tool b{font-size:16px}.tool p{font-size:10px;color:var(--muted);margin:8px 0 0}
-.connect{background:var(--ink);color:var(--bg);padding:110px 0 35px}.connect-top{display:flex;justify-content:space-between;color:#a8a99f}.connect h2{font-size:clamp(80px,14vw,180px);line-height:.73;letter-spacing:-.1em;font-weight:600;margin:80px 0 110px}.connect h2 em{font-family:var(--serif);font-weight:400;color:var(--gold)}.connect-bottom{border-top:1px solid #393a35;padding-top:18px;display:flex;justify-content:space-between;align-items:end}.mail{font-size:clamp(18px,2.5vw,32px)}.mail:hover{color:var(--gold)}.connect-meta{text-align:right;color:#9b9c94}
-footer{background:var(--ink);color:#73746d;border-top:1px solid #393a35;padding:18px 0;display:flex;justify-content:space-between}
-#progress{position:fixed;top:0;left:0;height:2px;background:var(--orange);width:0;z-index:20}
-.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}.reveal.show{opacity:1;transform:none}
-@media(max-width:800px){.wrap{width:calc(100% - 28px)}.top{grid-template-columns:1fr auto;height:64px}.nav{display:none}.hero{min-height:calc(100vh - 64px)}.hero-top .right{display:none}.hero-main{padding:17vh 0 10vh}.hero h1{font-size:18vw}.hero-bottom{grid-template-columns:1fr}.hero-bottom .right{text-align:left}.section{padding:85px 0}.section-head,.statement,.tools{grid-template-columns:70px 1fr;gap:15px}.card{grid-template-columns:42px 1fr;padding:23px 0}.card .thumb{grid-column:2;height:170px}.card:hover{padding:28px 10px}.card h3{font-size:11vw}.about{grid-template-columns:1fr;gap:55px}.job{grid-template-columns:55px 1fr}.job .date{grid-column:2;text-align:left}.explore-grid{grid-template-columns:repeat(2,1fr)}.tool-grid{grid-template-columns:repeat(2,1fr)}.connect{padding-top:85px}.connect h2{font-size:19vw;margin:70px 0 80px}.connect-bottom{display:block}.connect-meta{text-align:left;margin-top:28px}}
-@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}.band-track{animation:none}}
+:root{--cream:#f7f6ee;--ink:#151515;--lime:#c8f35a;--orange:#bc6c25;--muted:#77776f;--line:#d8d8cf;--serif:"Instrument Serif",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;--mono:"DM Mono",monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);overflow-x:hidden}a{color:inherit;text-decoration:none}::selection{background:var(--lime);color:var(--ink)}
+.wrap{width:min(1280px,calc(100% - 44px));margin:auto}.mono{font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase}.top{height:72px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}.brand{font-weight:800;font-size:14px;letter-spacing:-.04em}.nav{display:flex;gap:30px}.nav a{font-size:11px}.nav a:hover{opacity:.55}.top-right{justify-self:end}
+.hero{min-height:calc(100vh - 72px);display:flex;flex-direction:column;justify-content:space-between;padding:35px 0 28px}.hero-meta{display:flex;justify-content:space-between;color:var(--muted)}.hero-title{margin:10vh 0 7vh}.hero-title h1{font-size:clamp(78px,13.7vw,190px);line-height:.73;letter-spacing:-.105em;margin:0;font-weight:800}.hero-title .serif{font-family:var(--serif);font-weight:400;font-style:italic;letter-spacing:-.05em}.hero-title .outline{-webkit-text-stroke:2px var(--ink);color:transparent}.hero-sub{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--ink);padding-top:16px;gap:30px}.hero-sub p{font-size:13px;line-height:1.7;max-width:450px;margin:0}.hero-sub .right{text-align:right}.lime-band{background:var(--lime);min-height:86px;display:flex;align-items:center;overflow:hidden}.lime-track{display:flex;white-space:nowrap;animation:marquee 22s linear infinite}.lime-track span{font-size:clamp(25px,3.5vw,48px);font-weight:800;letter-spacing:-.06em;padding:0 24px}.lime-track i{font-style:normal;font-family:var(--serif);font-weight:400}@keyframes marquee{to{transform:translateX(-50%)}}
+.section{padding:120px 0}.head{display:grid;grid-template-columns:180px 1fr;gap:45px;margin-bottom:55px}.head h2{font-size:clamp(48px,7vw,92px);line-height:.8;letter-spacing:-.085em;margin:0}.head h2 em{font-family:var(--serif);font-weight:400}
+.work{border-top:2px solid var(--ink)}.work-item{display:grid;grid-template-columns:70px 1.1fr .8fr 70px;align-items:center;gap:30px;padding:27px 0;border-bottom:1px solid var(--line);position:relative;transition:.4s}.work-item:before{content:"";position:absolute;left:-22px;right:-22px;top:0;bottom:0;background:var(--lime);transform:scaleY(0);transform-origin:bottom;transition:.45s}.work-item:hover:before{transform:scaleY(1)}.work-item>*{position:relative;z-index:1}.work-no{color:var(--muted)}.work-name{font-size:clamp(34px,5.4vw,72px);font-weight:800;letter-spacing:-.085em;line-height:.8}.work-info{font-size:11px;color:var(--muted);line-height:1.5}.work-arrow{width:50px;height:50px;border:1px solid var(--ink);border-radius:50%;display:grid;place-items:center;justify-self:end;transition:.4s}.work-item:hover .work-arrow{transform:rotate(45deg);background:var(--ink);color:var(--lime)}
+.manifesto{padding:140px 0;border-top:1px solid var(--line)}.manifesto p{font-size:clamp(52px,8.5vw,115px);line-height:.78;letter-spacing:-.095em;margin:0;max-width:1150px}.manifesto em{font-family:var(--serif);font-weight:400}
+.about{display:grid;grid-template-columns:180px 1.2fr .8fr;gap:45px}.about-title{font-size:clamp(45px,6vw,80px);line-height:.82;letter-spacing:-.08em;margin:0}.about-title em{font-family:var(--serif);font-weight:400}.about-copy{font-size:14px;line-height:1.8;color:#5d5d56;margin:0}.facts{margin-top:40px;border-top:1px solid var(--line)}.fact{display:grid;grid-template-columns:1fr 1fr;padding:14px 0;border-bottom:1px solid var(--line);font-size:11px}.fact span{color:var(--muted)}
+.case-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.case{min-height:390px;background:#e7e7dc;padding:22px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .45s}.case:nth-child(2){background:#dfe6c7}.case:nth-child(3){background:#e9dfcc}.case:nth-child(4){background:#d9e0d4}.case:hover{transform:translateY(-8px)}.case-top{display:flex;justify-content:space-between}.case h3{font-size:clamp(40px,5vw,70px);letter-spacing:-.08em;line-height:.8;margin:0}.case-bottom{display:flex;justify-content:space-between;align-items:end}.case-bottom span{font:9px var(--mono);color:var(--muted)}
+.tools{display:grid;grid-template-columns:180px 1fr;gap:45px}.tool-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink);border-left:1px solid var(--line)}.tool{min-height:110px;padding:22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}.tool b{font-size:15px}.tool p{font-size:10px;color:var(--muted);margin:7px 0 0}
+.contact{background:var(--ink);color:var(--cream);padding:120px 0 25px}.contact-top{display:flex;justify-content:space-between;color:#8d8d86}.contact h2{font-size:clamp(80px,14vw,190px);line-height:.7;letter-spacing:-.11em;margin:100px 0 120px}.contact h2 em{font-family:var(--serif);font-weight:400;color:var(--lime)}.contact-bottom{border-top:1px solid #393939;padding-top:18px;display:flex;justify-content:space-between}.email{font-size:clamp(19px,2.5vw,32px)}.email:hover{color:var(--lime)}.contact-info{text-align:right;color:#888}.footer{background:var(--ink);color:#777;border-top:1px solid #393939;padding:18px 0;display:flex;justify-content:space-between}
+#progress{position:fixed;top:0;left:0;height:3px;background:var(--lime);z-index:50;width:0}.reveal{opacity:0;transform:translateY(28px);transition:.8s}.reveal.show{opacity:1;transform:none}
+@media(max-width:800px){.wrap{width:calc(100% - 28px)}.top{grid-template-columns:1fr auto;height:64px}.nav{display:none}.hero{min-height:calc(100vh - 64px)}.hero-meta .right{display:none}.hero-title{margin:18vh 0 10vh}.hero-title h1{font-size:20vw}.hero-title .outline{-webkit-text-stroke:1px var(--ink)}.hero-sub{grid-template-columns:1fr}.hero-sub .right{text-align:left}.section{padding:85px 0}.head{grid-template-columns:65px 1fr;gap:15px}.head h2{font-size:12vw}.work-item{grid-template-columns:42px 1fr 48px;gap:12px;padding:22px 0}.work-info{display:none}.work-name{font-size:11vw}.work-arrow{width:42px;height:42px}.manifesto{padding:95px 0}.manifesto p{font-size:13vw}.about{grid-template-columns:65px 1fr;gap:15px}.about>div:nth-child(3){grid-column:2}.about-title{font-size:12vw}.case-grid{grid-template-columns:1fr}.case{min-height:300px}.tools{grid-template-columns:65px 1fr;gap:15px}.tool-grid{grid-template-columns:repeat(2,1fr)}.contact{padding-top:85px}.contact h2{font-size:20vw;margin:75px 0 85px}.contact-bottom{display:block}.contact-info{text-align:left;margin-top:28px}.footer{display:block;line-height:1.9}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}.lime-track{animation:none}}
 </style>
 </head>
 <body>
 <div id="progress"></div>
-<header class="top wrap">
-<a class="brand" href="#">KAUSTUBH</a>
-<nav class="nav"><a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
-<a class="contact-top" href="mailto:aivisionstudio2821@gmail.com">Let's talk ↗</a>
-</header>
+<header class="top wrap"><a class="brand" href="#">KAUSTUBH SHUKLA</a><nav class="nav"><a href="#work">Work</a><a href="#about">About</a><a href="#ideas">Ideas</a><a href="#contact">Contact</a></nav><a class="top-right mono" href="mailto:aivisionstudio2821@gmail.com">Available · Let's talk ↗</a></header>
 
 <main>
 <section class="hero wrap">
-<div class="hero-top mono"><span>Graphic Designer · Creative Developer</span><span class="right">Ahmedabad, India · 2026</span></div>
-<div class="hero-main">
-<div class="mono" style="color:var(--muted);margin-bottom:24px">Independent designer / AI Vision Studio</div>
-<h1>
-<span class="line"><span>Hi, I'm <em class="serif">Kaustubh.</em></span></span>
-<span class="line"><span>a <b class="spaced">GRAPHIC</b></span></span>
-<span class="line"><span><em class="serif">designer.</em></span></span>
-</h1>
+<div class="hero-meta mono"><span>Graphic Designer / Creative Developer</span><span class="right">Ahmedabad, India · 2026</span></div>
+<div class="hero-title">
+<h1><span>KAUSTUBH</span><br><span class="outline">DESIGNS</span><br><span class="serif">things.</span></h1>
 </div>
-<div class="hero-bottom"><p>I turn ideas into brands, websites and visual experiences that feel intentional, memorable and actually useful.</p><div class="right mono">Scroll to explore<br>↓</div></div>
+<div class="hero-sub"><p>I make brands, websites and digital experiences for people who care about how their ideas are seen.</p><div class="right mono">Independent designer<br>AI Vision Studio · Scroll ↓</div></div>
 </section>
 
-<div class="band"><div class="band-track"><span>GRAPHIC DESIGN <i>✦</i></span><span>BRANDING <i>✦</i></span><span>WEB DESIGN <i>✦</i></span><span>UI / UX <i>✦</i></span><span>CREATIVE DEVELOPMENT <i>✦</i></span><span>AI VISION STUDIO <i>✦</i></span><span>GRAPHIC DESIGN <i>✦</i></span><span>BRANDING <i>✦</i></span><span>WEB DESIGN <i>✦</i></span><span>UI / UX <i>✦</i></span><span>CREATIVE DEVELOPMENT <i>✦</i></span><span>AI VISION STUDIO <i>✦</i></span></div></div>
+<div class="lime-band"><div class="lime-track"><span>DESIGNER</span><i>✳</i><span>CREATIVE DEVELOPER</span><i>✳</i><span>BRANDING</span><i>✳</i><span>WEB</span><i>✳</i><span>UI / UX</span><i>✳</i><span>DESIGNER</span><i>✳</i><span>CREATIVE DEVELOPER</span><i>✳</i><span>BRANDING</span><i>✳</i><span>WEB</span><i>✳</i><span>UI / UX</span><i>✳</i></div></div>
 
 <section class="section wrap" id="work">
-<div class="section-head reveal"><div class="num mono">01 / Featured</div><h2 class="section-title">Check out some of my<br><em>recent work.</em></h2></div>
-<div class="featured">
-<a class="card reveal" href="https://nova-gilt-psi.vercel.app/" target="_blank" rel="noopener"><div class="card-meta mono">01 · Web</div><div><h3>NOVA</h3><p>Digital product experience · Web design & development</p></div><div class="thumb" data-url="https://nova-gilt-psi.vercel.app/"><div class="ph">NOVA</div><iframe loading="lazy" title="NOVA preview"></iframe></div></a>
-<a class="card reveal" href="https://eventbudget-sooty.vercel.app/" target="_blank" rel="noopener"><div class="card-meta mono">02 · Product</div><div><h3>EventBudget</h3><p>Event planning platform · Product design & development</p></div><div class="thumb" data-url="https://eventbudget-sooty.vercel.app/"><div class="ph">EVENTBUDGET</div><iframe loading="lazy" title="EventBudget preview"></iframe></div></a>
-<a class="card reveal" href="https://radhearena.vercel.app/" target="_blank" rel="noopener"><div class="card-meta mono">03 · UI/UX</div><div><h3>Radhe Arena</h3><p>Sports booking experience · Interface & development</p></div><div class="thumb" data-url="https://radhearena.vercel.app/"><div class="ph">RADHE ARENA</div><iframe loading="lazy" title="Radhe Arena preview"></iframe></div></a>
-<a class="card reveal" href="https://casa-mira-inky.vercel.app/" target="_blank" rel="noopener"><div class="card-meta mono">04 · Brand</div><div><h3>CASA MIRA</h3><p>Hospitality direction · Brand-led digital experience</p></div><div class="thumb" data-url="https://casa-mira-inky.vercel.app/"><div class="ph">CASA MIRA</div><iframe loading="lazy" title="Casa Mira preview"></iframe></div></a>
-<a class="card reveal" href="https://noire-five-blond.vercel.app/" target="_blank" rel="noopener"><div class="card-meta mono">05 · Fashion</div><div><h3>NOIRÉ</h3><p>Fashion direction · Identity & web design</p></div><div class="thumb" data-url="https://noire-five-blond.vercel.app/"><div class="ph">NOIRÉ</div><iframe loading="lazy" title="Noiré preview"></iframe></div></a>
-<a class="card reveal" href="https://forma-ochre-nine.vercel.app/" target="_blank" rel="noopener"><div class="card-meta mono">06 · Studio</div><div><h3>FORMA</h3><p>Creative studio experience · Art direction & web</p></div><div class="thumb" data-url="https://forma-ochre-nine.vercel.app/"><div class="ph">FORMA</div><iframe loading="lazy" title="Forma preview"></iframe></div></a>
-<a class="card reveal" href="https://savoro-puce.vercel.app/" target="_blank" rel="noopener"><div class="card-meta mono">07 · Hospitality</div><div><h3>SAVORO</h3><p>Food & hospitality experience · Brand-led web design</p></div><div class="thumb" data-url="https://savoro-puce.vercel.app/"><div class="ph">SAVORO</div><iframe loading="lazy" title="Savoro preview"></iframe></div></a>
+<div class="head reveal"><div class="mono">01 / Selected work</div><h2>Things I've<br><em>built recently.</em></h2></div>
+<div class="work">
+<a class="work-item reveal" href="https://nova-gilt-psi.vercel.app/" target="_blank" rel="noopener"><span class="work-no mono">01</span><strong class="work-name">NOVA</strong><span class="work-info">Digital product experience<br>Web design + development</span><span class="work-arrow">↗</span></a>
+<a class="work-item reveal" href="https://eventbudget-sooty.vercel.app/" target="_blank" rel="noopener"><span class="work-no mono">02</span><strong class="work-name">EVENTBUDGET</strong><span class="work-info">Event planning platform<br>Product design + development</span><span class="work-arrow">↗</span></a>
+<a class="work-item reveal" href="https://radhearena.vercel.app/" target="_blank" rel="noopener"><span class="work-no mono">03</span><strong class="work-name">RADHE ARENA</strong><span class="work-info">Sports booking experience<br>UI/UX + development</span><span class="work-arrow">↗</span></a>
+<a class="work-item reveal" href="https://casa-mira-inky.vercel.app/" target="_blank" rel="noopener"><span class="work-no mono">04</span><strong class="work-name">CASA MIRA</strong><span class="work-info">Hospitality direction<br>Brand + digital experience</span><span class="work-arrow">↗</span></a>
+<a class="work-item reveal" href="https://noire-five-blond.vercel.app/" target="_blank" rel="noopener"><span class="work-no mono">05</span><strong class="work-name">NOIRÉ</strong><span class="work-info">Fashion direction<br>Identity + web design</span><span class="work-arrow">↗</span></a>
+<a class="work-item reveal" href="https://forma-ochre-nine.vercel.app/" target="_blank" rel="noopener"><span class="work-no mono">06</span><strong class="work-name">FORMA</strong><span class="work-info">Creative studio experience<br>Art direction + web</span><span class="work-arrow">↗</span></a>
+<a class="work-item reveal" href="https://savoro-puce.vercel.app/" target="_blank" rel="noopener"><span class="work-no mono">07</span><strong class="work-name">SAVORO</strong><span class="work-info">Food + hospitality experience<br>Brand-led web design</span><span class="work-arrow">↗</span></a>
 </div>
 </section>
 
-<section class="section wrap"><div class="statement reveal"><div class="mono">02 / Philosophy</div><p>Design is not about making things look good. It's about making the <em>right thing impossible to ignore.</em></p></div></section>
+<section class="manifesto wrap"><div class="head reveal"><div class="mono">02 / Point of view</div><div></div></div><p class="reveal">I don't want my work to look <em>generated.</em><br>I want it to look <em>designed.</em></p></section>
 
-<section class="section wrap" id="about">
-<div class="about">
-<div class="reveal"><div class="mono">03 / About me</div><p class="about-lead">A designer who likes to make ideas <em>real.</em></p></div>
-<div class="reveal"><p class="about-copy">I'm Kaustubh Shukla — a graphic designer and creative developer from Ahmedabad. I work across brand identity, posters, websites, UI/UX and creative technology. I care about typography, visual hierarchy, interaction and the small details that make a project feel finished.</p><div class="facts"><div class="fact"><span>Focus</span><b>Brand · Web · UI/UX</b></div><div class="fact"><span>Experience</span><b>4+ years of hands-on design</b></div><div class="fact"><span>Studio</span><b>AI Vision Studio</b></div><div class="fact"><span>Based</span><b>Ahmedabad, India</b></div></div></div>
-</div>
-</section>
+<section class="section wrap" id="about"><div class="about">
+<div class="mono reveal">03 / About</div>
+<div class="reveal"><h2 class="about-title">A graphic designer with a <em>developer brain.</em></h2></div>
+<div class="reveal"><p class="about-copy">I'm Kaustubh Shukla from Ahmedabad. I work across graphic design, brand identity, websites, UI/UX and creative development. My favourite projects sit between strong visual direction and something that actually works.</p><div class="facts"><div class="fact"><span>Focus</span><b>Brand · Web · UI/UX</b></div><div class="fact"><span>Studio</span><b>AI Vision Studio</b></div><div class="fact"><span>Experience</span><b>4+ years hands-on design</b></div><div class="fact"><span>Based</span><b>Ahmedabad, India</b></div></div></div>
+</div></section>
 
-<section class="section wrap" id="experience">
-<div class="section-head reveal"><div class="num mono">04 / Experience</div><h2 class="section-title">Building, learning,<br><em>shipping.</em></h2></div>
-<div class="experience">
-<div class="job reveal"><div class="mono">Now</div><div><h3>AI Vision Studio</h3><p>Designer / Creative Developer — branding, digital experiences, websites and client work.</p></div><div class="date mono">2024 — Present</div></div>
-<div class="job reveal"><div class="mono">01</div><div><h3>Independent Design</h3><p>Hand-to-hand design work across posters, social media, event branding, local businesses and digital products.</p></div><div class="date mono">4+ Years</div></div>
-<div class="job reveal"><div class="mono">Build</div><div><h3>Creative Development</h3><p>Building responsive web products with modern frontend tools, turning design concepts into working experiences.</p></div><div class="date mono">Ongoing</div></div>
-</div>
-</section>
+<section class="section wrap" id="ideas"><div class="head reveal"><div class="mono">04 / Ideas</div><h2>Side projects,<br><em>experiments & things.</em></h2></div>
+<div class="case-grid">
+<a class="case reveal" href="#"><div class="case-top"><span class="mono">01</span><span class="mono">Concept</span></div><div><h3>NO<br>SIGNAL</h3></div><div class="case-bottom"><span>EVENT / ART DIRECTION</span><span>↗</span></div></a>
+<a class="case reveal" href="#"><div class="case-top"><span class="mono">02</span><span class="mono">Product</span></div><div><h3>COMMERCE<br>X</h3></div><div class="case-bottom"><span>EDTECH / PRODUCT</span><span>↗</span></div></a>
+<a class="case reveal" href="#"><div class="case-top"><span class="mono">03</span><span class="mono">System</span></div><div><h3>DINE<br>FLOW</h3></div><div class="case-bottom"><span>QR / DIGITAL MENU</span><span>↗</span></div></a>
+<a class="case reveal" href="#"><div class="case-top"><span class="mono">04</span><span class="mono">Concept</span></div><div><h3>MIND<br>SPACE</h3></div><div class="case-bottom"><span>AI / PRODUCT IDEA</span><span>↗</span></div></a>
+</div></section>
 
-<section class="section wrap">
-<div class="section-head reveal"><div class="num mono">05 / Explorations</div><h2 class="section-title">Random ideas,<br><em>made visual.</em></h2></div>
-<div class="explore-grid">
-<div class="explore"><div><b>NO SIGNAL</b><span>EVENT / ART DIRECTION</span></div></div>
-<div class="explore"><div><b>COMMERCE X</b><span>PRODUCT CONCEPT</span></div></div>
-<div class="explore"><div><b>DINEFLOW</b><span>QR / DIGITAL MENU</span></div></div>
-<div class="explore"><div><b>MINDSPACE</b><span>AI / PRODUCT IDEA</span></div></div>
-<div class="explore"><div><b>EVENTBUDGET</b><span>PRODUCT BUILD</span></div></div>
-<div class="explore"><div><b>NOIRÉ</b><span>FASHION / WEB</span></div></div>
-<div class="explore"><div><b>RADHE ARENA</b><span>SPORTS / UI</span></div></div>
-<div class="explore"><div><b>AI VISION</b><span>STUDIO SYSTEM</span></div></div>
-</div>
-</section>
+<section class="section wrap"><div class="tools"><div class="mono">05 / Tools</div><div class="tool-grid"><div class="tool"><b>Figma</b><p>UI / Prototyping</p></div><div class="tool"><b>Canva</b><p>Graphic Design</p></div><div class="tool"><b>Photoshop</b><p>Visual Editing</p></div><div class="tool"><b>Illustrator</b><p>Brand Systems</p></div><div class="tool"><b>React</b><p>Interactive UI</p></div><div class="tool"><b>Next.js</b><p>Web Development</p></div><div class="tool"><b>Tailwind</b><p>Design Systems</p></div><div class="tool"><b>Vercel</b><p>Deployment</p></div></div></div></section>
 
-<section class="section wrap">
-<div class="tools"><div class="num mono">06 / Tools</div><div class="tool-grid">
-<div class="tool"><b>Figma</b><p>UI / Prototyping</p></div><div class="tool"><b>Canva</b><p>Graphic Design</p></div><div class="tool"><b>Photoshop</b><p>Visual Editing</p></div><div class="tool"><b>Illustrator</b><p>Brand Graphics</p></div>
-<div class="tool"><b>Next.js</b><p>Web Development</p></div><div class="tool"><b>React</b><p>Interactive UI</p></div><div class="tool"><b>Tailwind</b><p>Responsive Systems</p></div><div class="tool"><b>Vercel</b><p>Deployment</p></div>
-</div></div>
-</section>
-
-<section class="connect" id="contact"><div class="wrap"><div class="connect-top mono"><span>07 / Let's connect</span><span>Available for selected projects</span></div><h2>Let's<br><em>work together.</em></h2><div class="connect-bottom"><a class="mail" href="mailto:aivisionstudio2821@gmail.com">aivisionstudio2821@gmail.com ↗</a><div class="connect-meta mono">Kaustubh Shukla · AI Vision Studio<br>+91 99250 54448 · Ahmedabad, India</div></div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="contact-top mono"><span>06 / Contact</span><span>Available for selected work</span></div><h2>Let's make<br><em>something.</em></h2><div class="contact-bottom"><a class="email" href="mailto:aivisionstudio2821@gmail.com">aivisionstudio2821@gmail.com ↗</a><div class="contact-info mono">Kaustubh Shukla · AI Vision Studio<br>+91 99250 54448 · Ahmedabad, India</div></div></div></section>
 </main>
-<footer class="wrap"><span class="mono">© 2026 Kaustubh Shukla</span><span class="mono">Designed & built with intent.</span></footer>
-
+<footer class="footer wrap"><span class="mono">© 2026 KAUSTUBH SHUKLA</span><span class="mono">Designed with intent.</span></footer>
 <script>
-const progress=document.querySelector('#progress');
-addEventListener('scroll',()=>{const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(scrollY/max*100)+'%'});
-const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.1});
-document.querySelectorAll('.reveal').forEach(e=>obs.observe(e));
-document.querySelectorAll('.card').forEach(card=>{
- const thumb=card.querySelector('.thumb'),frame=thumb.querySelector('iframe');let loaded=false;
- const load=()=>{if(loaded)return;loaded=true;frame.src=thumb.dataset.url;frame.addEventListener('load',()=>thumb.classList.add('loaded'),{once:true})};
- const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){load();io.disconnect()}},{rootMargin:'250px'});
- io.observe(thumb);
-});
+const bar=document.querySelector('#progress');addEventListener('scroll',()=>{const m=document.documentElement.scrollHeight-innerHeight;bar.style.width=(scrollY/m*100)+'%'});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.08});document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
 </script>
 </body>
 </html>
