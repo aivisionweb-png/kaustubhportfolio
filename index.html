@@ -3,235 +3,113 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Kaustubh Shukla — Designer & Creative Developer</title>
+<title>KAUSTUBH — Designer / Creative Developer</title>
 <meta name="description" content="Kaustubh Shukla — graphic designer and creative developer from Ahmedabad.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
-:root{
-  --paper:#f3f0e9;
-  --ink:#151515;
-  --soft:#ded9cf;
-  --muted:#706d66;
-  --rust:#a65332;
-  --white:#faf8f3;
-  --line:rgba(21,21,21,.16);
-  --serif:"Instrument Serif",Georgia,serif;
-  --sans:"DM Sans",Arial,sans-serif;
-  --mono:"DM Mono",monospace;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-::selection{background:var(--ink);color:var(--paper)}
-.container{width:min(1320px,calc(100% - 48px));margin:auto}
-.mono{font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase}
-.top{height:78px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:-.04em}
-.brand-mark{width:27px;height:27px;border:1.5px solid var(--ink);display:grid;place-items:center;font:700 10px var(--mono);position:relative}
-.brand-mark:after{content:"";position:absolute;width:6px;height:6px;background:var(--rust);right:-3px;top:-3px}
-.nav{display:flex;gap:28px;justify-content:center}
-.nav a{font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase;position:relative}
-.nav a:after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1px;background:var(--rust);transition:width .3s}
-.nav a:hover:after{width:100%}
-.status{justify-self:end;display:flex;gap:8px;align-items:center}
-.status i{width:6px;height:6px;border-radius:50%;background:var(--rust)}
-.hero{min-height:calc(100vh - 78px);padding:42px 0 34px;display:flex;flex-direction:column;justify-content:space-between}
-.hero-meta{display:flex;justify-content:space-between;color:var(--muted)}
-.hero-main{padding:9vh 0 5vh}
-.kicker{margin-bottom:22px}
-.hero h1{font-size:clamp(76px,13.2vw,182px);line-height:.78;letter-spacing:-.09em;font-weight:600;margin:0;max-width:1120px}
-.hero h1 .serif{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.055em}
-.hero h1 .rust{color:var(--rust)}
-.hero-foot{display:grid;grid-template-columns:1fr 1fr;gap:40px;border-top:1px solid var(--line);padding-top:18px}
-.hero-foot p{margin:0;max-width:440px;font-size:14px;line-height:1.7}
-.hero-foot .right{justify-self:end;text-align:right;color:var(--muted)}
-.scroll{display:inline-flex;gap:10px;align-items:center;margin-top:22px}
-.scroll b{width:30px;height:1px;background:var(--ink);display:block;animation:line 1.6s ease-in-out infinite}
-@keyframes line{50%{width:50px}}
-.section{border-top:1px solid var(--line);padding:110px 0}
-.section-head{display:grid;grid-template-columns:120px 1fr;gap:40px;margin-bottom:55px}
-.section-number{color:var(--muted)}
-.section-title{font-size:clamp(42px,6vw,78px);line-height:.92;letter-spacing:-.065em;margin:0;max-width:820px;font-weight:600}
-.section-title em{font-family:var(--serif);font-weight:400}
-.work-list{border-top:1px solid var(--ink)}
-.project{display:grid;grid-template-columns:80px 1.15fr 1fr 70px;gap:25px;align-items:center;min-height:154px;border-bottom:1px solid var(--line);position:relative;overflow:hidden;transition:color .35s,padding .45s}
-.project:before{content:"";position:absolute;inset:0;background:var(--ink);transform:translateY(101%);transition:transform .5s cubic-bezier(.2,.75,.2,1);z-index:0}
-.project>*{position:relative;z-index:1}
-.project:hover{color:var(--paper);padding:0 22px}
-.project:hover:before{transform:translateY(0)}
-.project-no{color:var(--muted);transition:color .35s}
-.project:hover .project-no{color:#aaa}
-.project-name{font-size:clamp(34px,5vw,68px);font-weight:600;letter-spacing:-.075em;line-height:.85}
-.project-type{font-size:12px;line-height:1.5;color:var(--muted);max-width:260px;transition:color .35s}
-.project:hover .project-type{color:#aaa}
-.project-arrow{width:42px;height:42px;border:1px solid currentColor;border-radius:50%;display:grid;place-items:center;font-size:17px;justify-self:end;transition:transform .35s}
-.project:hover .project-arrow{transform:rotate(45deg)}
-.note{margin-top:20px;color:var(--muted)}
-.services-grid{display:grid;grid-template-columns:1fr 2fr}
-.services-intro{padding-right:70px}
-.services-intro p{font-size:14px;line-height:1.75;color:var(--muted);max-width:350px;margin-top:25px}
-.service-list{border-top:1px solid var(--ink)}
-.service{display:grid;grid-template-columns:55px 1fr auto;gap:20px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);transition:padding .35s}
-.service:hover{padding-left:16px;padding-right:16px}
-.service h3{margin:0;font-size:25px;letter-spacing:-.045em}
-.service p{margin:7px 0 0;font-size:11px;color:var(--muted)}
-.service-arrow{font-size:19px;transition:transform .35s}
-.service:hover .service-arrow{transform:rotate(45deg)}
-.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:110px}
-.about-statement{font-size:clamp(40px,5.5vw,75px);line-height:.93;letter-spacing:-.065em;margin:0}
-.about-statement em{font-family:var(--serif);font-weight:400}
-.about-copy{font-size:14px;line-height:1.8;color:#4f4d47;margin:0}
-.facts{display:grid;grid-template-columns:1fr 1fr;margin-top:45px;border-top:1px solid var(--line)}
-.fact{padding:16px 0;border-bottom:1px solid var(--line)}
-.fact span{display:block;color:var(--muted);margin-bottom:8px}
-.fact strong{font-size:15px;font-weight:500}
-.contact{background:var(--ink);color:var(--paper);padding:105px 0 38px}
-.contact-top{display:flex;justify-content:space-between;align-items:flex-start}
-.contact-title{font-size:clamp(68px,12vw,165px);line-height:.76;letter-spacing:-.095em;margin:70px 0 100px;font-weight:600}
-.contact-title em{font-family:var(--serif);font-weight:400;color:#aaa69c}
-.contact-bottom{display:flex;justify-content:space-between;align-items:end;border-top:1px solid rgba(243,240,233,.18);padding-top:20px}
-.email{font-size:clamp(18px,2.2vw,28px);letter-spacing:-.035em;position:relative}
-.email:after{content:"";position:absolute;left:0;bottom:-8px;width:0;height:1px;background:var(--rust);transition:width .4s}
-.email:hover:after{width:100%}
-.contact-meta{text-align:right;color:#9b9890}
+:root{--paper:#f3f0e9;--ink:#121212;--muted:#77736b;--rust:#a65332;--line:rgba(18,18,18,.15);--dark:#121212;--serif:"Instrument Serif",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;--mono:"DM Mono",monospace;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);overflow-x:hidden;cursor:none}a{color:inherit;text-decoration:none}::selection{background:var(--ink);color:var(--paper)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:900;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");opacity:.025}
+#loader{position:fixed;inset:0;background:var(--ink);color:var(--paper);z-index:2000;display:flex;align-items:flex-end;padding:30px;clip-path:inset(0);transition:clip-path 1.2s var(--ease)}#loader.done{clip-path:inset(0 0 100% 0);pointer-events:none}.loader-num{font:10px var(--mono);letter-spacing:.1em}.loader-word{position:absolute;left:30px;bottom:55px;font-size:clamp(70px,16vw,220px);line-height:.72;letter-spacing:-.09em;font-weight:600}.loader-line{position:absolute;left:30px;right:30px;bottom:30px;height:1px;background:#333}.loader-line i{display:block;width:0;height:100%;background:var(--paper);transition:width .1s}
+#cursor{position:fixed;z-index:2100;width:8px;height:8px;background:var(--ink);border-radius:50%;pointer-events:none;transform:translate(-50%,-50%);mix-blend-mode:difference}.cursor-ring{position:fixed;z-index:2099;width:42px;height:42px;border:1px solid var(--ink);border-radius:50%;pointer-events:none;transform:translate(-50%,-50%);transition:width .35s var(--ease),height .35s var(--ease),background .35s,border .35s;mix-blend-mode:difference}.hovering .cursor-ring{width:78px;height:78px;background:var(--paper);border-color:transparent}.cursor-label{position:fixed;z-index:2101;pointer-events:none;font:9px var(--mono);letter-spacing:.08em;text-transform:uppercase;opacity:0;transform:translate(16px,16px);transition:opacity .2s}.hovering .cursor-label{opacity:1}
+.container{width:min(1340px,calc(100% - 52px));margin:auto}.mono{font:10px var(--mono);letter-spacing:.09em;text-transform:uppercase}.top{height:80px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;position:relative;z-index:50}.brand{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:700;letter-spacing:-.04em}.brand-mark{width:28px;height:28px;border:1.5px solid var(--ink);display:grid;place-items:center;font:500 9px var(--mono);position:relative;transition:transform .5s var(--ease)}.brand:hover .brand-mark{transform:rotate(45deg)}.brand-mark:after{content:"";width:6px;height:6px;background:var(--rust);position:absolute;right:-3px;top:-3px}.nav{display:flex;gap:30px}.nav a{position:relative}.nav a:after{content:"";position:absolute;left:0;bottom:-7px;width:0;height:1px;background:var(--rust);transition:.35s}.nav a:hover:after{width:100%}.status{justify-self:end;display:flex;align-items:center;gap:8px}.status i{width:6px;height:6px;background:var(--rust);border-radius:50%;animation:blink 2s infinite}@keyframes blink{50%{opacity:.25;transform:scale(.6)}}
+.hero{min-height:calc(100vh - 80px);padding:40px 0 30px;display:flex;flex-direction:column;justify-content:space-between;position:relative}.hero:after{content:"";position:absolute;width:1px;height:80px;background:var(--ink);right:0;bottom:0;transform-origin:bottom;animation:scan 2s infinite}@keyframes scan{50%{transform:scaleY(.15)}}.hero-meta{display:flex;justify-content:space-between;color:var(--muted)}.hero-main{padding:8vh 0 5vh;position:relative}.kicker{margin-bottom:22px}.hero h1{font-size:clamp(80px,13.8vw,190px);line-height:.76;letter-spacing:-.095em;font-weight:600;margin:0;max-width:1180px}.hero h1 .serif{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.05em}.rust{color:var(--rust)}.hero-line{display:block;overflow:hidden}.hero-line span{display:inline-block;transform:translateY(110%);animation:rise 1.1s var(--ease) forwards}.hero-line:nth-child(2) span{animation-delay:.1s}.hero-line:nth-child(3) span{animation-delay:.2s}.hero-line:nth-child(4) span{animation-delay:.3s}@keyframes rise{to{transform:translateY(0)}}.hero-foot{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);padding-top:18px;animation:up .9s .65s both}.hero-foot p{margin:0;max-width:470px;font-size:14px;line-height:1.75}.hero-foot .right{text-align:right;justify-self:end;color:var(--muted)}.scroll{display:inline-flex;align-items:center;gap:10px;margin-top:20px}.scroll b{width:32px;height:1px;background:var(--ink);animation:stretch 1.5s ease-in-out infinite}@keyframes stretch{50%{width:65px}}
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;white-space:nowrap}.track{display:inline-flex;animation:marquee 24s linear infinite}.track span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:0 28px}.track i{font-style:normal;color:var(--rust)}@keyframes marquee{to{transform:translateX(-50%)}}
+.section{border-top:0;padding:125px 0}.section-head{display:grid;grid-template-columns:120px 1fr;gap:45px;margin-bottom:55px}.section-number{color:var(--muted)}.section-title{font-size:clamp(45px,6.4vw,84px);line-height:.88;letter-spacing:-.07em;margin:0;max-width:900px}.section-title em{font-family:var(--serif);font-weight:400}
+.work-list{border-top:1px solid var(--ink)}.project{display:grid;grid-template-columns:75px 1.2fr 1fr 70px;gap:25px;align-items:center;min-height:170px;border-bottom:1px solid var(--line);position:relative;overflow:hidden;transition:color .4s,padding .55s var(--ease)}.project:before{content:"";position:absolute;inset:0;background:var(--ink);transform:translateY(102%);transition:transform .65s var(--ease);z-index:0}.project:after{content:"";position:absolute;width:160px;height:160px;border:1px solid rgba(243,240,233,.25);border-radius:50%;right:16%;top:50%;transform:translateY(-50%) scale(.2);opacity:0;transition:transform .7s var(--ease),opacity .5s}.project>*{position:relative;z-index:2}.project:hover{color:var(--paper);padding:0 24px}.project:hover:before{transform:translateY(0)}.project:hover:after{transform:translateY(-50%) scale(1.8);opacity:1}.project-no{color:var(--muted);transition:.4s}.project:hover .project-no{color:#999}.project-name{font-size:clamp(36px,5.5vw,74px);line-height:.82;letter-spacing:-.08em;font-weight:600;display:inline-block;transition:transform .55s var(--ease)}.project:hover .project-name{transform:translateX(12px)}.project-type{font-size:12px;line-height:1.5;color:var(--muted);max-width:280px;transition:.4s}.project:hover .project-type{color:#aaa}.project-arrow{width:43px;height:43px;border:1px solid currentColor;border-radius:50%;display:grid;place-items:center;justify-self:end;font-size:17px;transition:.5s var(--ease)}.project:hover .project-arrow{transform:rotate(45deg) scale(1.1)}.note{margin-top:20px;color:var(--muted)}
+.statement{border-top:1px solid var(--line);padding-top:22px;display:grid;grid-template-columns:120px 1fr}.statement p{font-size:clamp(50px,8vw,115px);line-height:.83;letter-spacing:-.085em;margin:0;max-width:1100px}.statement em{font-family:var(--serif);font-weight:400}
+.services-grid{display:grid;grid-template-columns:1fr 2fr;gap:70px}.services-intro p{max-width:360px;color:var(--muted);font-size:14px;line-height:1.75;margin-top:25px}.service-list{border-top:1px solid var(--ink)}.service{display:grid;grid-template-columns:55px 1fr auto;gap:20px;align-items:center;padding:28px 0;border-bottom:1px solid var(--line);transition:padding .4s var(--ease),background .4s}.service:hover{padding-left:18px;padding-right:18px;background:rgba(18,18,18,.035)}.service h3{font-size:27px;letter-spacing:-.05em;margin:0}.service p{font-size:11px;color:var(--muted);margin:7px 0 0}.service-arrow{transition:.4s;font-size:20px}.service:hover .service-arrow{transform:rotate(45deg)}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:110px}.about-statement{font-size:clamp(43px,5.8vw,78px);line-height:.9;letter-spacing:-.07em;margin:28px 0 0}.about-statement em{font-family:var(--serif);font-weight:400}.about-copy{font-size:14px;line-height:1.85;color:#4f4d47;margin:0}.facts{display:grid;grid-template-columns:1fr 1fr;margin-top:45px;border-top:1px solid var(--line)}.fact{padding:17px 0;border-bottom:1px solid var(--line);transition:transform .35s}.fact:hover{transform:translateX(8px)}.fact span{display:block;color:var(--muted);margin-bottom:8px}.fact strong{font-size:15px;font-weight:500}
+.contact{background:var(--ink);color:var(--paper);padding:120px 0 35px;position:relative;overflow:hidden}.contact:before{content:"";position:absolute;width:55vw;height:55vw;border:1px solid rgba(243,240,233,.08);border-radius:50%;right:-28vw;top:-28vw;animation:rotate 30s linear infinite}@keyframes rotate{to{transform:rotate(360deg)}}.contact-top{display:flex;justify-content:space-between}.contact-title{font-size:clamp(75px,13vw,180px);line-height:.74;letter-spacing:-.1em;margin:75px 0 110px;position:relative}.contact-title em{font-family:var(--serif);font-weight:400;color:#aaa69c}.contact-bottom{display:flex;justify-content:space-between;align-items:end;border-top:1px solid rgba(243,240,233,.18);padding-top:20px;position:relative}.email{font-size:clamp(18px,2.4vw,31px);position:relative}.email:after{content:"";position:absolute;left:0;bottom:-8px;width:0;height:1px;background:var(--rust);transition:.4s}.email:hover:after{width:100%}.contact-meta{text-align:right;color:#9a9790}
 footer{background:var(--ink);color:#777;border-top:1px solid rgba(243,240,233,.12);padding:20px 0;display:flex;justify-content:space-between}
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
-.reveal.show{opacity:1;transform:none}
-.hero-main>*{animation:heroIn .9s cubic-bezier(.2,.8,.2,1) both}
-.hero-main .kicker{animation-delay:.1s}
-.hero-main h1{animation-delay:.18s}
-.hero-foot{animation:heroIn .9s .3s both}
-@keyframes heroIn{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
-@media(max-width:850px){
- .container{width:calc(100% - 30px)}
- .top{height:68px;grid-template-columns:1fr auto}
- .nav{display:none}
- .hero{min-height:calc(100vh - 68px);padding:30px 0 25px}
- .hero-meta{display:block}.hero-meta .right{display:none}
- .hero-main{padding:15vh 0 7vh}
- .hero h1{font-size:18.5vw}
- .hero-foot{grid-template-columns:1fr;gap:25px}
- .hero-foot .right{text-align:left;justify-self:start}
- .section{padding:80px 0}
- .section-head{grid-template-columns:70px 1fr;gap:15px;margin-bottom:38px}
- .work-list{margin-left:-15px;margin-right:-15px}
- .project{grid-template-columns:45px 1fr 45px;gap:12px;padding:22px 15px;min-height:125px}
- .project-type{display:none}
- .project:hover{padding-left:25px;padding-right:25px}
- .project-name{font-size:12vw}
- .services-grid{grid-template-columns:1fr}
- .services-intro{padding:0 0 45px}
- .about-grid{grid-template-columns:1fr;gap:55px}
- .contact{padding-top:80px}
- .contact-title{margin:60px 0 75px;font-size:18vw}
- .contact-bottom{display:block}
- .contact-meta{text-align:left;margin-top:30px}
-}
-@media(max-width:520px){
- .status{display:none}
- .brand{font-size:14px}
- .hero h1{font-size:21vw}
- .section-title{font-size:12vw}
- .service{grid-template-columns:35px 1fr 20px}
- .service h3{font-size:21px}
- .service p{font-size:10px}
- .facts{grid-template-columns:1fr}
- footer{display:block;line-height:1.7}
- footer span{display:block}
-}
-@media(prefers-reduced-motion:reduce){
- *,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
-}
+.reveal{opacity:0;transform:translateY(35px);transition:opacity .9s var(--ease),transform .9s var(--ease)}.reveal.show{opacity:1;transform:none}
+#progress{position:fixed;top:0;left:0;height:2px;background:var(--rust);width:0;z-index:2500;transform-origin:left}
+#backtop{position:fixed;right:24px;bottom:24px;width:44px;height:44px;border:1px solid var(--ink);border-radius:50%;background:var(--paper);z-index:100;display:grid;place-items:center;opacity:0;transform:translateY(15px);transition:.4s;cursor:none}#backtop.show{opacity:1;transform:none}#backtop:hover{background:var(--ink);color:var(--paper)}
+@keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@media(max-width:850px){body{cursor:auto}.cursor-ring,#cursor,.cursor-label{display:none}.container{width:calc(100% - 30px)}.top{height:68px;grid-template-columns:1fr auto}.nav{display:none}.hero{min-height:calc(100vh - 68px);padding:30px 0 25px}.hero-meta{display:block}.hero-meta .right{display:none}.hero-main{padding:15vh 0 8vh}.hero h1{font-size:18.5vw}.hero-foot{grid-template-columns:1fr;gap:25px}.hero-foot .right{text-align:left;justify-self:start}.section{padding:90px 0}.section-head{grid-template-columns:70px 1fr;gap:15px;margin-bottom:38px}.work-list{margin-left:-15px;margin-right:-15px}.project{grid-template-columns:45px 1fr 45px;gap:12px;padding:22px 15px;min-height:130px}.project-type{display:none}.project:hover{padding-left:24px;padding-right:24px}.project-name{font-size:12vw}.services-grid{grid-template-columns:1fr;gap:45px}.about-grid{grid-template-columns:1fr;gap:55px}.statement{grid-template-columns:70px 1fr}.statement p{font-size:12vw}.contact{padding-top:90px}.contact-title{font-size:18vw;margin:65px 0 80px}.contact-bottom{display:block}.contact-meta{text-align:left;margin-top:30px}}
+@media(max-width:520px){.status{display:none}.hero h1{font-size:21vw}.section-title{font-size:12vw}.service{grid-template-columns:35px 1fr 20px}.service h3{font-size:21px}.service p{font-size:10px}.facts{grid-template-columns:1fr}footer{display:block;line-height:1.8}#backtop{right:15px;bottom:15px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
+<div id="progress"></div>
+<div id="loader"><div class="loader-word">KAUSTUBH.</div><div class="loader-num">00%</div><div class="loader-line"><i></i></div></div>
+<div id="cursor"></div><div class="cursor-ring"></div><div class="cursor-label">View</div>
+<button id="backtop" aria-label="Back to top">↑</button>
+
 <header class="top container">
-  <a class="brand" href="#"><span class="brand-mark">AI</span><span>KAUSTUBH</span></a>
-  <nav class="nav">
-    <a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a>
-  </nav>
-  <div class="status mono"><i></i>Available for selected work</div>
+<a class="brand magnetic" href="#"><span class="brand-mark">AI</span><span>KAUSTUBH</span></a>
+<nav class="nav"><a class="magnetic" href="#work">Work</a><a class="magnetic" href="#services">Services</a><a class="magnetic" href="#about">About</a><a class="magnetic" href="#contact">Contact</a></nav>
+<div class="status mono"><i></i> Available for selected work</div>
 </header>
 
 <main>
 <section class="hero container">
-  <div class="hero-meta mono"><span>Graphic Designer / Creative Developer</span><span class="right">Ahmedabad, India — 2026</span></div>
-  <div class="hero-main">
-    <div class="kicker mono">Independent designer · AI Vision Studio</div>
-    <h1>Ideas made <span class="serif">visible.</span><br><span class="rust">Built</span> to <span class="serif">matter.</span></h1>
-  </div>
-  <div class="hero-foot">
-    <p>I design brands, websites and digital experiences with a sharp graphic-design eye and enough code to make the idea actually work.</p>
-    <div class="right"><span class="mono">Selected work ↓</span><br><span class="scroll"><b></b> Scroll to explore</span></div>
-  </div>
+<div class="hero-meta mono"><span>Graphic Designer / Creative Developer</span><span class="right">Ahmedabad, India — 2026</span></div>
+<div class="hero-main">
+<div class="kicker mono">Independent designer · AI Vision Studio</div>
+<h1>
+<span class="hero-line"><span>Ideas made <em class="serif">visible.</em></span></span>
+<span class="hero-line"><span><b class="rust">Built</b> to</span></span>
+<span class="hero-line"><span><em class="serif">matter.</em></span></span>
+</h1>
+</div>
+<div class="hero-foot"><p>I design brands, websites and digital experiences with a graphic-design eye and enough code to make the idea actually work.</p><div class="right"><span class="mono">Selected work ↓</span><br><span class="scroll"><b></b> Scroll to explore</span></div></div>
 </section>
 
+<div class="marquee"><div class="track"><span>DESIGN WITH INTENT <i>✳</i></span><span>NO TEMPLATE ENERGY <i>✳</i></span><span>BUILT BY KAUSTUBH <i>✳</i></span><span>AI VISION STUDIO <i>✳</i></span><span>DESIGN WITH INTENT <i>✳</i></span><span>NO TEMPLATE ENERGY <i>✳</i></span><span>BUILT BY KAUSTUBH <i>✳</i></span><span>AI VISION STUDIO <i>✳</i></span></div></div>
+
 <section class="section container" id="work">
-  <div class="section-head reveal"><div class="section-number mono">01 / Work</div><h2 class="section-title">Seven projects.<br><em>Different problems.</em></h2></div>
-  <div class="work-list">
-    <a class="project reveal" href="https://nova-gilt-psi.vercel.app/" target="_blank" rel="noopener"><span class="project-no mono">01</span><strong class="project-name">NOVA</strong><span class="project-type">Digital product experience · Web design & development</span><span class="project-arrow">↗</span></a>
-    <a class="project reveal" href="https://eventbudget-sooty.vercel.app/" target="_blank" rel="noopener"><span class="project-no mono">02</span><strong class="project-name">EVENTBUDGET</strong><span class="project-type">Event planning platform · Product design & development</span><span class="project-arrow">↗</span></a>
-    <a class="project reveal" href="https://radhearena.vercel.app/" target="_blank" rel="noopener"><span class="project-no mono">03</span><strong class="project-name">RADHE ARENA</strong><span class="project-type">Sports booking experience · UI/UX & development</span><span class="project-arrow">↗</span></a>
-    <a class="project reveal" href="https://casa-mira-inky.vercel.app/" target="_blank" rel="noopener"><span class="project-no mono">04</span><strong class="project-name">CASA MIRA</strong><span class="project-type">Hospitality direction · Brand & digital experience</span><span class="project-arrow">↗</span></a>
-    <a class="project reveal" href="https://noire-five-blond.vercel.app/" target="_blank" rel="noopener"><span class="project-no mono">05</span><strong class="project-name">NOIRÉ</strong><span class="project-type">Fashion direction · Identity & web design</span><span class="project-arrow">↗</span></a>
-    <a class="project reveal" href="https://forma-ochre-nine.vercel.app/" target="_blank" rel="noopener"><span class="project-no mono">06</span><strong class="project-name">FORMA</strong><span class="project-type">Creative studio experience · Art direction & web</span><span class="project-arrow">↗</span></a>
-    <a class="project reveal" href="https://savoro-puce.vercel.app/" target="_blank" rel="noopener"><span class="project-no mono">07</span><strong class="project-name">SAVORO</strong><span class="project-type">Food & hospitality experience · Brand-led web design</span><span class="project-arrow">↗</span></a>
-  </div>
-  <p class="note mono">All projects open in a new tab ↗</p>
+<div class="section-head reveal"><div class="section-number mono">01 / Work</div><h2 class="section-title">Seven projects.<br><em>Different problems.</em></h2></div>
+<div class="work-list">
+<a class="project reveal magnetic-hover" data-cursor="Open" href="https://nova-gilt-psi.vercel.app/" target="_blank" rel="noopener"><span class="project-no mono">01</span><strong class="project-name">NOVA</strong><span class="project-type">Digital product experience · Web design & development</span><span class="project-arrow">↗</span></a>
+<a class="project reveal magnetic-hover" data-cursor="Open" href="https://eventbudget-sooty.vercel.app/" target="_blank" rel="noopener"><span class="project-no mono">02</span><strong class="project-name">EVENTBUDGET</strong><span class="project-type">Event planning platform · Product design & development</span><span class="project-arrow">↗</span></a>
+<a class="project reveal magnetic-hover" data-cursor="Open" href="https://radhearena.vercel.app/" target="_blank" rel="noopener"><span class="project-no mono">03</span><strong class="project-name">RADHE ARENA</strong><span class="project-type">Sports booking experience · UI/UX & development</span><span class="project-arrow">↗</span></a>
+<a class="project reveal magnetic-hover" data-cursor="Open" href="https://casa-mira-inky.vercel.app/" target="_blank" rel="noopener"><span class="project-no mono">04</span><strong class="project-name">CASA MIRA</strong><span class="project-type">Hospitality direction · Brand & digital experience</span><span class="project-arrow">↗</span></a>
+<a class="project reveal magnetic-hover" data-cursor="Open" href="https://noire-five-blond.vercel.app/" target="_blank" rel="noopener"><span class="project-no mono">05</span><strong class="project-name">NOIRÉ</strong><span class="project-type">Fashion direction · Identity & web design</span><span class="project-arrow">↗</span></a>
+<a class="project reveal magnetic-hover" data-cursor="Open" href="https://forma-ochre-nine.vercel.app/" target="_blank" rel="noopener"><span class="project-no mono">06</span><strong class="project-name">FORMA</strong><span class="project-type">Creative studio experience · Art direction & web</span><span class="project-arrow">↗</span></a>
+<a class="project reveal magnetic-hover" data-cursor="Open" href="https://savoro-puce.vercel.app/" target="_blank" rel="noopener"><span class="project-no mono">07</span><strong class="project-name">SAVORO</strong><span class="project-type">Food & hospitality experience · Brand-led web design</span><span class="project-arrow">↗</span></a>
+</div><p class="note mono">All projects open in a new tab ↗</p>
+</section>
+
+<section class="section container">
+<div class="statement reveal"><div class="mono">01.5 / Point of view</div><p>Good design should make you stop. <em>Great design makes you remember.</em></p></div>
 </section>
 
 <section class="section container" id="services">
-  <div class="services-grid">
-    <div class="services-intro reveal"><div class="mono">02 / Services</div><h2 class="section-title" style="margin-top:22px">Less decoration.<br><em>More direction.</em></h2><p>From the first visual idea to the final responsive screen, I like work that has a reason behind every decision.</p></div>
-    <div class="service-list">
-      <div class="service reveal"><span class="mono">01</span><div><h3>Brand & Visual Design</h3><p>Identities, posters, campaigns and visual systems.</p></div><span class="service-arrow">↗</span></div>
-      <div class="service reveal"><span class="mono">02</span><div><h3>Web Design</h3><p>Editorial, product and marketing websites.</p></div><span class="service-arrow">↗</span></div>
-      <div class="service reveal"><span class="mono">03</span><div><h3>UI / UX</h3><p>Interfaces, flows and product direction.</p></div><span class="service-arrow">↗</span></div>
-      <div class="service reveal"><span class="mono">04</span><div><h3>Creative Development</h3><p>Responsive experiences built with modern web technology.</p></div><span class="service-arrow">↗</span></div>
-    </div>
-  </div>
+<div class="services-grid"><div class="services-intro reveal"><div class="mono">02 / Services</div><h2 class="section-title" style="margin-top:22px">Less decoration.<br><em>More direction.</em></h2><p>From the first visual idea to the final responsive screen, every decision should have a reason.</p></div>
+<div class="service-list">
+<div class="service reveal"><span class="mono">01</span><div><h3>Brand & Visual Design</h3><p>Identities, posters, campaigns and visual systems.</p></div><span class="service-arrow">↗</span></div>
+<div class="service reveal"><span class="mono">02</span><div><h3>Web Design</h3><p>Editorial, product and marketing websites.</p></div><span class="service-arrow">↗</span></div>
+<div class="service reveal"><span class="mono">03</span><div><h3>UI / UX</h3><p>Interfaces, flows and product direction.</p></div><span class="service-arrow">↗</span></div>
+<div class="service reveal"><span class="mono">04</span><div><h3>Creative Development</h3><p>Responsive experiences built with modern web technology.</p></div><span class="service-arrow">↗</span></div>
+</div></div>
 </section>
 
 <section class="section container" id="about">
-  <div class="about-grid">
-    <div class="reveal"><div class="mono">03 / About</div><p class="about-statement" style="margin-top:28px">I want the work to feel <em>designed</em>, not generated.</p></div>
-    <div class="reveal">
-      <p class="about-copy">I'm Kaustubh Shukla, a graphic designer and creative developer from India. I work across branding, web design, UI/UX and creative technology. My approach is simple: strong typography, clear hierarchy, useful interaction and a visual point of view.</p>
-      <div class="facts">
-        <div class="fact"><span class="mono">Focus</span><strong>Brand · Web · UI/UX</strong></div>
-        <div class="fact"><span class="mono">Build</span><strong>React · Next.js · Creative Code</strong></div>
-        <div class="fact"><span class="mono">Studio</span><strong>AI Vision Studio</strong></div>
-        <div class="fact"><span class="mono">Based</span><strong>Ahmedabad, India</strong></div>
-      </div>
-    </div>
-  </div>
+<div class="about-grid"><div class="reveal"><div class="mono">03 / About</div><p class="about-statement">I want the work to feel <em>designed</em>, not generated.</p></div><div class="reveal"><p class="about-copy">I'm Kaustubh Shukla, a graphic designer and creative developer from India. I work across branding, web design, UI/UX and creative technology. My approach is simple: strong typography, clear hierarchy, useful interaction and a visual point of view.</p><div class="facts"><div class="fact"><span class="mono">Focus</span><strong>Brand · Web · UI/UX</strong></div><div class="fact"><span class="mono">Build</span><strong>React · Next.js · Creative Code</strong></div><div class="fact"><span class="mono">Studio</span><strong>AI Vision Studio</strong></div><div class="fact"><span class="mono">Based</span><strong>Ahmedabad, India</strong></div></div></div></div>
 </section>
 
-<section class="contact" id="contact">
-  <div class="container">
-    <div class="contact-top"><span class="mono">04 / Contact</span><span class="mono" style="color:#888">Let's make something worth showing.</span></div>
-    <h2 class="contact-title">Have an idea?<br><em>Let's build it.</em></h2>
-    <div class="contact-bottom">
-      <a class="email" href="mailto:aivisionstudio2821@gmail.com">aivisionstudio2821@gmail.com ↗</a>
-      <div class="contact-meta mono">Kaustubh Shukla · AI Vision Studio<br>+91 99250 54448 · Ahmedabad, India</div>
-    </div>
-  </div>
-</section>
+<section class="contact" id="contact"><div class="container"><div class="contact-top"><span class="mono">04 / Contact</span><span class="mono" style="color:#888">Let's make something worth showing.</span></div><h2 class="contact-title reveal">Have an idea?<br><em>Let's build it.</em></h2><div class="contact-bottom"><a class="email magnetic" href="mailto:aivisionstudio2821@gmail.com">aivisionstudio2821@gmail.com ↗</a><div class="contact-meta mono">Kaustubh Shukla · AI Vision Studio<br>+91 99250 54448 · Ahmedabad, India</div></div></div></section>
 </main>
-
-<footer class="container">
-  <span class="mono">© 2026 Kaustubh Shukla</span>
-  <span class="mono">Designed & built with intent.</span>
-</footer>
+<footer class="container"><span class="mono">© 2026 Kaustubh Shukla</span><span class="mono">Designed & built with intent.</span></footer>
 
 <script>
-const observer=new IntersectionObserver(entries=>{
-  entries.forEach(entry=>{if(entry.isIntersecting)entry.target.classList.add('show')})
-},{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const loader=document.querySelector('#loader'),bar=loader.querySelector('i'),num=loader.querySelector('.loader-num');let n=0;
+const load=setInterval(()=>{n=Math.min(100,n+Math.ceil(Math.random()*9));bar.style.width=n+'%';num.textContent=String(n).padStart(2,'0')+'%';if(n>=100){clearInterval(load);setTimeout(()=>loader.classList.add('done'),350)}},55);
+
+const cursor=document.querySelector('#cursor'),ring=document.querySelector('.cursor-ring'),label=document.querySelector('.cursor-label');let mx=innerWidth/2,my=innerHeight/2,rx=mx,ry=my;
+addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;cursor.style.left=mx+'px';cursor.style.top=my+'px';label.style.left=mx+'px';label.style.top=my+'px'});
+(function follow(){rx+=(mx-rx)*.13;ry+=(my-ry)*.13;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(follow)})();
+document.querySelectorAll('a,button,.magnetic-hover').forEach(el=>{el.addEventListener('mouseenter',()=>document.body.classList.add('hovering'));el.addEventListener('mouseleave',()=>document.body.classList.remove('hovering'))});
+document.querySelectorAll('.magnetic').forEach(el=>{el.addEventListener('pointermove',e=>{if(innerWidth<851)return;const r=el.getBoundingClientRect(),x=(e.clientX-r.left-r.width/2)*.12,y=(e.clientY-r.top-r.height/2)*.12;el.style.transform='translate('+x+'px,'+y+'px)'});el.addEventListener('pointerleave',()=>el.style.transform='')});
+document.querySelectorAll('.magnetic-hover').forEach(el=>{el.addEventListener('mouseenter',()=>label.textContent=el.dataset.cursor||'View');el.addEventListener('pointermove',e=>{if(innerWidth<851)return;const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform='perspective(1000px) rotateX('+(-y*2.5)+'deg) rotateY('+(x*2.5)+'deg) translateY(-2px)'});el.addEventListener('pointerleave',()=>el.style.transform='')});
+const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.1});document.querySelectorAll('.reveal').forEach(e=>obs.observe(e));
+const progress=document.querySelector('#progress'),back=document.querySelector('#backtop');addEventListener('scroll',()=>{const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(scrollY/max*100)+'%';back.classList.toggle('show',scrollY>700)});
+back.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+document.querySelectorAll('.project').forEach((p,i)=>p.style.transitionDelay=(i*.025)+'s');
 </script>
 </body>
 </html>
