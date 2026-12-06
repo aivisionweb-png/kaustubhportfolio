@@ -4,7 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AI VISION STUDIO — Kaustubh Shukla</title>
-<meta name="description" content="AI Vision Studio — digital experiences, brands and websites by Kaustubh Shukla.">
+<meta name="description" content="Kaustubh Shukla — graphic designer and creative developer at AI Vision Studio, Ahmedabad. Explore brand identity, packaging, campaigns and digital experiences.">
+<meta name="theme-color" content="#f4f1e8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kaustubh Shukla — AI Vision Studio">
+<meta property="og:description" content="Brand identity, graphic design and digital experiences by Kaustubh Shukla.">
+<meta property="og:url" content="https://kaustubhportfolio-two.vercel.app/">
 <meta name="google-site-verification" content="o1vdFMuX5DfrAUeHCU17qlKgLfY2D9Wob0zzSVl5zas" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -118,9 +123,69 @@ body.loaded #scroll-world{opacity:.5}
 .project-bottom .project-title{will-change:transform}
 @media(max-width:850px){#scroll-world{display:none}#intro-loader .loader-orbit{width:38vw;height:38vw;right:-8vw}.loader-square{width:18vw;height:18vw;left:8vw}.loader-corner{left:18px;top:18px}.loader-word{right:18px}}
 @media(prefers-reduced-motion:reduce){#scroll-world{display:none}#intro-loader .loader-orbit,.loader-square{animation:none}}
+
+/* ===== PORTFOLIO UPGRADE: ARCHIVE, NAV & ACCESSIBILITY ===== */
+body.menu-open,body.modal-open{overflow:hidden}
+.skip-link{position:fixed;top:10px;left:10px;z-index:6000;background:var(--acid);color:var(--ink);padding:12px 16px;transform:translateY(-150%);font:10px var(--mono)}.skip-link:focus{transform:none}
+.header-right{justify-self:end;display:flex;align-items:center;gap:18px}
+.menu-toggle{display:none;border:1px solid var(--line);background:transparent;padding:11px 14px;font:10px var(--mono);letter-spacing:.08em;cursor:pointer}
+.menu-toggle span{color:var(--orange);margin-left:10px}
+.mobile-nav{position:fixed;inset:0;z-index:1200;background:var(--ink);color:var(--white);display:flex;flex-direction:column;justify-content:center;gap:12px;padding:8vw;transform:translateY(-105%);transition:transform .7s cubic-bezier(.76,0,.24,1)}
+.mobile-nav.open{transform:translateY(0)}
+.mobile-nav a{font-size:clamp(44px,12vw,88px);font-weight:900;letter-spacing:-.09em;line-height:.95}
+.mobile-nav .mobile-nav-meta{font:10px var(--mono);letter-spacing:.12em;color:#999;margin-top:35px}
+.mobile-nav-close{position:absolute;right:7vw;top:28px;background:none;border:1px solid #555;color:white;padding:12px 15px;font:10px var(--mono)}
+.archive-section{padding:120px 0 130px;background:#eae6da;color:var(--ink);position:relative}
+.archive-head{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:30px;border-bottom:1px solid var(--ink);padding-bottom:22px;margin-bottom:30px}
+.archive-head h2{font-size:clamp(54px,9vw,122px);line-height:.78;letter-spacing:-.105em;margin:12px 0 0}
+.archive-head p{max-width:440px;font-size:14px;line-height:1.7;color:#68665e;margin:0 0 4px}
+.archive-filters{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 32px}
+.archive-filters button{border:1px solid #aaa69b;background:transparent;padding:11px 15px;border-radius:99px;font:9px var(--mono);letter-spacing:.07em;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.archive-filters button:hover,.archive-filters button.active{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.archive-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:22px}
+.archive-card{grid-column:span 4;border:0;background:var(--white);padding:0;text-align:left;cursor:pointer;min-width:0;overflow:hidden;transition:transform .4s cubic-bezier(.2,.75,.2,1)}
+.archive-card:nth-child(3n+2){transform:translateY(32px)}
+.archive-card:hover{transform:translateY(-7px)}
+.archive-card:nth-child(3n+2):hover{transform:translateY(25px)}
+.archive-card img{display:block;width:100%;aspect-ratio:1.08/1;object-fit:cover;background:#d5d1c6;transition:transform .7s}
+.archive-card:hover img{transform:scale(1.035)}
+.archive-card-copy{padding:17px 18px 20px;border-top:1px solid #d5d1c6}
+.archive-card-copy small{font:9px var(--mono);color:#77756e;letter-spacing:.1em}
+.archive-card-copy strong{display:block;font-size:clamp(19px,2.4vw,30px);letter-spacing:-.06em;margin:9px 0 4px}
+.archive-card-copy span{font:9px var(--mono);color:#77756e}
+.archive-footer{display:flex;justify-content:space-between;align-items:center;margin-top:60px;padding-top:18px;border-top:1px solid #bcb8ad}
+.archive-more{background:var(--ink);color:white;border:0;padding:15px 20px;font:10px var(--mono);cursor:pointer}
+.archive-count{font:10px var(--mono);color:#77756e}
+.archive-modal{position:fixed;inset:0;z-index:1500;background:#101010;color:#f4f1e8;overflow:auto;padding:24px 4vw 70px;display:none}
+.archive-modal.open{display:block}
+.archive-modal-top{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:12px 0 22px;background:rgba(16,16,16,.94);backdrop-filter:blur(12px);z-index:2;border-bottom:1px solid #444}
+.archive-modal-top span{font:10px var(--mono);letter-spacing:.1em;color:#aaa}
+.archive-modal-top button{background:transparent;border:1px solid #666;color:white;padding:12px 16px;font:10px var(--mono);cursor:pointer}
+.archive-modal h2{font-size:clamp(48px,9vw,110px);letter-spacing:-.1em;line-height:.8;margin:55px 0 16px}
+.archive-modal p{font:11px var(--mono);color:#aaa;margin-bottom:35px}
+.archive-modal-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.archive-modal-gallery img{width:100%;height:auto;display:block;background:#222;cursor:zoom-in}
+.archive-modal-gallery img.zoomed{grid-column:1/-1;max-height:88vh;object-fit:contain;cursor:zoom-out;background:#080808}
+.studio-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;border-top:1px solid rgba(255,255,255,.22);margin-top:45px;padding-top:20px}
+.studio-stat strong{display:block;font-size:clamp(38px,6vw,72px);letter-spacing:-.09em;line-height:1}
+.studio-stat span{font:9px var(--mono);letter-spacing:.1em;color:#999}
+.contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.contact-action{display:inline-flex;align-items:center;gap:10px;border:1px solid #555;padding:12px 15px;font:10px var(--mono);transition:background .25s,color .25s}
+.contact-action:hover{background:var(--acid);color:var(--ink);border-color:var(--acid)}
+@media(max-width:850px){
+ .header{grid-template-columns:1fr auto}.header-right{gap:0}.header-right .availability{display:none}.menu-toggle{display:block}
+ .mobile-nav{padding:24px}.archive-section{padding:85px 0}.archive-head{grid-template-columns:1fr;gap:22px}.archive-head h2{font-size:16vw}
+ .archive-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.archive-card{grid-column:span 1}.archive-card:nth-child(3n+2){transform:none}.archive-card:nth-child(3n+2):hover{transform:translateY(-5px)}
+ .archive-card-copy{padding:13px}.archive-card-copy strong{font-size:20px}.archive-footer{margin-top:35px}.archive-modal-gallery{grid-template-columns:1fr}
+ .studio-stats{gap:12px}.studio-stat strong{font-size:42px}.studio-stat span{font-size:8px}
+}
+@media(max-width:480px){.archive-grid{grid-template-columns:1fr}.archive-card img{aspect-ratio:1.2/1}.studio-stats{grid-template-columns:1fr 1fr}.archive-footer{align-items:flex-start;gap:15px;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){.mobile-nav{transition:none}.archive-card,.archive-card img{transition:none}}
+
 </style>
 </head>
 <body class="loading">
+<a class="skip-link" href="#main-content">SKIP TO CONTENT</a>
 <div id="intro-loader"><div class="loader-corner">AI VISION STUDIO® / 2026</div><div class="loader-square"></div><div class="loader-orbit"></div><div class="loader-word">CREATIVE TECHNOLOGY / DIGITAL EXPERIENCE</div><div class="loader-inner"><div><div class="loader-name">AI VISION<br><span>STUDIO®</span></div></div><div class="loader-meta"><div class="loader-count" id="loader-count">00</div><div>KAUSTUBH SHUKLA<br>DESIGN · DEVELOPMENT<br>AHMEDABAD / INDIA</div></div></div><div class="loader-line"><i id="loader-line"></i></div></div>
 
 <div id="scroll-world" aria-hidden="true">
@@ -133,12 +198,13 @@ body.loaded #scroll-world{opacity:.5}
 <div class="progress" id="progress"></div><div class="cursor" id="cursor"></div>
 
 <header class="header wrap">
-<a class="logo" href="#">AI VISION STUDIO®</a>
-<nav class="nav"><a href="#work">Work</a><a href="#studio">Studio</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
-<a class="availability mono" href="#contact"><span class="dot"></span> Available for work ↗</a>
+<a class="logo" href="#" aria-label="AI Vision Studio home">AI VISION STUDIO®</a>
+<nav class="nav" aria-label="Main navigation"><a href="#work">Work</a><a href="#archive">Design archive</a><a href="#studio">Studio</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+<div class="header-right"><a class="availability mono" href="#contact"><span class="dot"></span> Available for work ↗</a><button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">MENU <span>+</span></button></div>
 </header>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" aria-hidden="true"><button class="mobile-nav-close" id="mobile-nav-close" type="button">CLOSE ×</button><a href="#work">Selected work</a><a href="#archive">Design archive</a><a href="#studio">Studio</a><a href="#services">Services</a><a href="#contact">Contact</a><div class="mobile-nav-meta">KAUSTUBH SHUKLA / AHMEDABAD, INDIA</div></nav>
 
-<main>
+<main id="main-content">
 <section class="hero wrap">
 <div class="hero-kicker mono"><span>KAUSTUBH SHUKLA / FOUNDER + DESIGNER</span><span class="hide">AHMEDABAD · INDIA · 2026</span></div>
 <h1><span>WE MAKE</span><span class="outline">DIGITAL</span><span class="accent">THINGS.</span></h1>
@@ -169,6 +235,17 @@ body.loaded #scroll-world{opacity:.5}
 <article class="project reveal" data-url="https://savoro-puce.vercel.app/" data-color="#e1a95f"><div class="project-index mono">07</div><div class="project-main"><div class="project-meta mono"><span>SAVORO</span><span>FOOD · HOSPITALITY</span></div><div class="project-stage"><div class="glow"></div><div class="preview"><iframe title="Savoro live preview" loading="lazy"></iframe><div class="preview-cover"><span>SAVORO</span></div></div></div><div class="project-bottom"><div><h3 class="project-title">SAVORO</h3><a class="project-link" href="https://savoro-puce.vercel.app/" target="_blank" rel="noopener">Launch project <span>↗</span></a></div><p class="project-description">A brand-led food experience designed to make the product feel as good digitally as it does on the table.</p></div></div></article>
 </section>
 
+<section class="archive-section" id="archive">
+<div class="wrap">
+<div class="archive-head reveal"><div><span class="mono">03 / Graphic design archive</span><h2>MADE TO<br>BE SEEN.</h2></div><p>Beyond websites: brand identities, packaging, food and menu systems, character work, event creatives and visual campaigns. A closer look at the design work behind the studio.</p></div>
+<div class="archive-filters" id="archive-filters" aria-label="Filter design archive">
+<button class="active" type="button" data-filter="all">ALL WORK</button><button type="button" data-filter="brand">BRANDING</button><button type="button" data-filter="food">FOOD / MENU</button><button type="button" data-filter="funwave">FUNWAVE</button><button type="button" data-filter="event">EVENTS</button>
+</div>
+<div class="archive-grid" id="archive-grid" aria-live="polite"><p class="mono">LOADING SELECTED DESIGN WORK…</p></div>
+<div class="archive-footer"><button class="archive-more" id="archive-more" type="button">LOAD MORE WORK ↗</button><span class="archive-count" id="archive-count">—</span></div>
+</div></section>
+<div class="archive-modal" id="archive-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="archive-modal-title"><div class="archive-modal-top"><span id="archive-modal-label">PROJECT / DESIGN ARCHIVE</span><button id="archive-modal-close" type="button">CLOSE ×</button></div><h2 id="archive-modal-title"></h2><p id="archive-modal-description"></p><div class="archive-modal-gallery" id="archive-modal-gallery"></div></div>
+
 <section class="statement"><div class="wrap statement-grid reveal"><div class="mono">03 / Philosophy</div><h2>WE DON'T BUILD<br><em>WEBSITES.</em><br>WE BUILD <em>ATTENTION.</em></h2></div></section>
 
 <section class="services wrap" id="services"><div class="service-head reveal"><div class="mono">04 / Expertise</div><h2>WHAT WE<br>DO.</h2></div><div class="service-list">
@@ -179,9 +256,9 @@ body.loaded #scroll-world{opacity:.5}
 <div class="service reveal"><span class="mono">05</span><b>Campaign & Social</b><p>Digital-first visuals, launch concepts and content systems for brands.</p><span class="service-arrow">↗</span></div>
 </div></section>
 
-<section class="studio" id="studio"><div class="wrap studio-grid"><div class="reveal"><span class="mono">05 / AI Vision Studio</span><h2>SMALL<br>TEAM.<br>BIG<br>ENERGY.</h2></div><div class="reveal"><p class="studio-copy">AI Vision Studio is Kaustubh Shukla's independent creative studio. We sit at the intersection of graphic design, branding and technology — designing the idea and building the thing.</p><div class="studio-list"><div><span>Based</span><b>Ahmedabad, India</b></div><div><span>Founder</span><b>Kaustubh Shukla</b></div><div><span>Studio mode</span><b>Independent / Remote</b></div><div><span>Best at</span><b>Design + Development</b></div></div></div></div></section>
+<section class="studio" id="studio"><div class="wrap studio-grid"><div class="reveal"><span class="mono">05 / AI Vision Studio</span><h2>SMALL<br>TEAM.<br>BIG<br>ENERGY.</h2></div><div class="reveal"><p class="studio-copy">AI Vision Studio is Kaustubh Shukla's independent creative studio. We sit at the intersection of graphic design, branding and technology — designing the idea and building the thing.</p><div class="studio-list"><div><span>Based</span><b>Ahmedabad, India</b></div><div><span>Founder</span><b>Kaustubh Shukla</b></div><div><span>Studio mode</span><b>Independent / Remote</b></div><div><span>Best at</span><b>Design + Development</b></div></div></div><div class="studio-stats reveal"><div class="studio-stat"><strong>04+</strong><span>YEARS HANDS-ON DESIGN</span></div><div class="studio-stat"><strong>51</strong><span>DESIGN ARCHIVE PAGES</span></div><div class="studio-stat"><strong>07</strong><span>LIVE DIGITAL PROJECTS</span></div></div></div></section>
 
-<section class="contact" id="contact"><div class="wrap"><div class="contact-kicker mono"><span>06 / Start something</span><span>AI VISION STUDIO®</span></div><h2>HAVE AN<br><span>IDEA?</span><br>LET'S GO.</h2><div class="contact-bottom"><a class="email" href="mailto:aivisionstudio2821@gmail.com">aivisionstudio2821@gmail.com ↗</a><div class="contact-meta mono">Kaustubh Shukla<br>+91 99250 54448<br>Ahmedabad, India</div></div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="contact-kicker mono"><span>06 / Start something</span><span>AI VISION STUDIO®</span></div><h2>HAVE AN<br><span>IDEA?</span><br>LET'S GO.</h2><div class="contact-bottom"><div><a class="email" href="mailto:aivisionstudio2821@gmail.com">aivisionstudio2821@gmail.com ↗</a><div class="contact-actions"><a class="contact-action" href="https://wa.me/919925054448" target="_blank" rel="noopener">WHATSAPP ↗</a><a class="contact-action" href="tel:+919925054448">CALL DIRECT ↗</a></div></div><div class="contact-meta mono">Kaustubh Shukla<br>Graphic Designer · Creative Developer<br>AI Vision Studio<br>Ahmedabad, India</div></div></div></section>
 </main>
 <footer class="footer"><span class="mono">© 2026 AI VISION STUDIO</span><span class="mono">Designed + built by Kaustubh.</span></footer>
 
@@ -254,6 +331,57 @@ if(firstProject && !reduce){
   }),{threshold:[.35,.65]});
   pio.observe(firstProject);
 }
+
+/* ===== ARCHIVE + MOBILE NAV INTERACTIONS ===== */
+const menuToggle=document.querySelector('#menu-toggle');
+const mobileNav=document.querySelector('#mobile-nav');
+const mobileNavClose=document.querySelector('#mobile-nav-close');
+function closeMobileNav(){mobileNav?.classList.remove('open');mobileNav?.setAttribute('aria-hidden','true');menuToggle?.setAttribute('aria-expanded','false');document.body.classList.remove('menu-open')}
+menuToggle?.addEventListener('click',()=>{const open=!mobileNav.classList.contains('open');mobileNav.classList.toggle('open',open);mobileNav.setAttribute('aria-hidden',String(!open));menuToggle.setAttribute('aria-expanded',String(open));document.body.classList.toggle('menu-open',open)});
+mobileNavClose?.addEventListener('click',closeMobileNav);
+mobileNav?.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMobileNav));
+addEventListener('keydown',e=>{if(e.key==='Escape'){closeMobileNav();closeArchiveModal()}});
+
+const archiveGrid=document.querySelector('#archive-grid');
+const archiveFilters=document.querySelector('#archive-filters');
+const archiveMore=document.querySelector('#archive-more');
+const archiveCount=document.querySelector('#archive-count');
+const archiveModal=document.querySelector('#archive-modal');
+const archiveModalClose=document.querySelector('#archive-modal-close');
+const archiveModalTitle=document.querySelector('#archive-modal-title');
+const archiveModalLabel=document.querySelector('#archive-modal-label');
+const archiveModalDescription=document.querySelector('#archive-modal-description');
+const archiveModalGallery=document.querySelector('#archive-modal-gallery');
+let archiveItems=[];
+let archiveFilter='all';
+let archiveLimit=6;
+const archiveCategoryNames={brand:'BRANDING',food:'FOOD / MENU',funwave:'CHARACTER / PACKAGING',event:'EVENT / INVITATION'};
+function renderArchive(){
+ if(!archiveGrid)return;
+ const filtered=archiveItems.filter(item=>archiveFilter==='all'||item.category===archiveFilter);
+ const visible=filtered.slice(0,archiveLimit);
+ archiveGrid.innerHTML=visible.map((item,index)=>{const cover=item.images?.[0]||'';const count=item.images?.length||0;return '<button class="archive-card" type="button" data-archive-index="'+archiveItems.indexOf(item)+'" aria-label="Open '+item.title+' design gallery"><img src="'+cover+'" alt="'+item.title+' design work" loading="lazy" decoding="async"><span class="archive-card-copy"><small>'+((item.label||archiveCategoryNames[item.category]||'DESIGN').toUpperCase())+'</small><strong>'+item.title+'</strong><span>'+count+' '+(count===1?'piece':'pieces')+' / VIEW GALLERY ↗</span></span></button>'}).join('');
+ if(!visible.length)archiveGrid.innerHTML='<p class="mono">NO PROJECTS IN THIS FILTER.</p>';
+ if(archiveCount)archiveCount.textContent='SHOWING '+visible.length+' / '+filtered.length+' PROJECTS';
+ if(archiveMore){archiveMore.hidden=visible.length>=filtered.length;archiveMore.textContent='LOAD MORE WORK  /  '+Math.min(6,filtered.length-visible.length)+'+'}
+}
+fetch('./archive.json').then(r=>{if(!r.ok)throw new Error('Archive unavailable');return r.json()}).then(data=>{archiveItems=Array.isArray(data)?data:[];renderArchive()}).catch(()=>{if(archiveGrid)archiveGrid.innerHTML='<p class="mono">DESIGN ARCHIVE COULD NOT LOAD. THE SELECTED LIVE PROJECTS ARE STILL AVAILABLE ABOVE.</p>';if(archiveMore)archiveMore.hidden=true});
+archiveFilters?.addEventListener('click',e=>{const btn=e.target.closest('button[data-filter]');if(!btn)return;archiveFilter=btn.dataset.filter;archiveLimit=6;archiveFilters.querySelectorAll('button').forEach(b=>b.classList.toggle('active',b===btn));renderArchive()});
+archiveMore?.addEventListener('click',()=>{archiveLimit+=6;renderArchive()});
+function closeArchiveModal(){if(!archiveModal)return;archiveModal.classList.remove('open');archiveModal.setAttribute('aria-hidden','true');document.body.classList.remove('modal-open');archiveModalGallery.innerHTML=''}
+function openArchiveModal(item){
+ archiveModalTitle.textContent=item.title||'Selected work';
+ archiveModalLabel.textContent=(item.label||archiveCategoryNames[item.category]||'DESIGN ARCHIVE')+' / '+(item.images?.length||0)+' VISUALS';
+ archiveModalDescription.textContent=item.desc||'Selected design work by Kaustubh Shukla.';
+ archiveModalGallery.innerHTML=(item.images||[]).map(src=>'<img src="'+src+'" alt="'+item.title+' — design visual" loading="lazy" decoding="async">').join('');
+ archiveModal.classList.add('open');archiveModal.setAttribute('aria-hidden','false');document.body.classList.add('modal-open');archiveModal.scrollTop=0;
+ archiveModal.querySelector('#archive-modal-close')?.focus();
+}
+archiveGrid?.addEventListener('click',e=>{const card=e.target.closest('[data-archive-index]');if(!card)return;const item=archiveItems[Number(card.dataset.archiveIndex)];if(item)openArchiveModal(item)});
+archiveModalClose?.addEventListener('click',closeArchiveModal);
+archiveModal?.addEventListener('click',e=>{if(e.target===archiveModal)closeArchiveModal()});
+archiveModalGallery?.addEventListener('click',e=>{if(e.target.tagName==='IMG')e.target.classList.toggle('zoomed')});
+
 </script>
 </body>
 </html>
