@@ -4,7 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AI VISION STUDIO — Kaustubh Shukla</title>
-<meta name="description" content="AI Vision Studio — digital experiences, brands and websites by Kaustubh Shukla.">
+<meta name="description" content="Kaustubh Shukla — graphic designer and creative developer at AI Vision Studio, Ahmedabad. Explore brand identity, packaging, campaigns and digital experiences.">
+<meta name="theme-color" content="#f4f1e8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kaustubh Shukla — AI Vision Studio">
+<meta property="og:description" content="Brand identity, graphic design and digital experiences by Kaustubh Shukla.">
+<meta property="og:url" content="https://kaustubhportfolio-two.vercel.app/">
 <meta name="google-site-verification" content="o1vdFMuX5DfrAUeHCU17qlKgLfY2D9Wob0zzSVl5zas" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -120,6 +125,8 @@ body.loaded #scroll-world{opacity:.5}
 @media(prefers-reduced-motion:reduce){#scroll-world{display:none}#intro-loader .loader-orbit,.loader-square{animation:none}}
 
 /* ===== PORTFOLIO UPGRADE: ARCHIVE, NAV & ACCESSIBILITY ===== */
+body.menu-open,body.modal-open{overflow:hidden}
+.skip-link{position:fixed;top:10px;left:10px;z-index:6000;background:var(--acid);color:var(--ink);padding:12px 16px;transform:translateY(-150%);font:10px var(--mono)}.skip-link:focus{transform:none}
 .header-right{justify-self:end;display:flex;align-items:center;gap:18px}
 .menu-toggle{display:none;border:1px solid var(--line);background:transparent;padding:11px 14px;font:10px var(--mono);letter-spacing:.08em;cursor:pointer}
 .menu-toggle span{color:var(--orange);margin-left:10px}
@@ -178,6 +185,7 @@ body.loaded #scroll-world{opacity:.5}
 </style>
 </head>
 <body class="loading">
+<a class="skip-link" href="#main-content">SKIP TO CONTENT</a>
 <div id="intro-loader"><div class="loader-corner">AI VISION STUDIO® / 2026</div><div class="loader-square"></div><div class="loader-orbit"></div><div class="loader-word">CREATIVE TECHNOLOGY / DIGITAL EXPERIENCE</div><div class="loader-inner"><div><div class="loader-name">AI VISION<br><span>STUDIO®</span></div></div><div class="loader-meta"><div class="loader-count" id="loader-count">00</div><div>KAUSTUBH SHUKLA<br>DESIGN · DEVELOPMENT<br>AHMEDABAD / INDIA</div></div></div><div class="loader-line"><i id="loader-line"></i></div></div>
 
 <div id="scroll-world" aria-hidden="true">
@@ -196,7 +204,7 @@ body.loaded #scroll-world{opacity:.5}
 </header>
 <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" aria-hidden="true"><button class="mobile-nav-close" id="mobile-nav-close" type="button">CLOSE ×</button><a href="#work">Selected work</a><a href="#archive">Design archive</a><a href="#studio">Studio</a><a href="#services">Services</a><a href="#contact">Contact</a><div class="mobile-nav-meta">KAUSTUBH SHUKLA / AHMEDABAD, INDIA</div></nav>
 
-<main>
+<main id="main-content">
 <section class="hero wrap">
 <div class="hero-kicker mono"><span>KAUSTUBH SHUKLA / FOUNDER + DESIGNER</span><span class="hide">AHMEDABAD · INDIA · 2026</span></div>
 <h1><span>WE MAKE</span><span class="outline">DIGITAL</span><span class="accent">THINGS.</span></h1>
@@ -339,6 +347,7 @@ const archiveFilters=document.querySelector('#archive-filters');
 const archiveMore=document.querySelector('#archive-more');
 const archiveCount=document.querySelector('#archive-count');
 const archiveModal=document.querySelector('#archive-modal');
+const archiveModalClose=document.querySelector('#archive-modal-close');
 const archiveModalTitle=document.querySelector('#archive-modal-title');
 const archiveModalLabel=document.querySelector('#archive-modal-label');
 const archiveModalDescription=document.querySelector('#archive-modal-description');
