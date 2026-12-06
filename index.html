@@ -195,7 +195,7 @@ $('#modal-close').addEventListener('click',closeModal);modal.addEventListener('c
    ring.classList.toggle('active',!!hot);
    const now=performance.now();
    if(now-lastPhoto>115 && Math.hypot(tx-sx,ty-sy)>24){
-    const pool=(window.items||[]).flatMap(x=>x.images||[]);
+    const pool=(items||[]).flatMap(x=>x.images||[]);
     const imgs=pool.length?pool:[];
     if(imgs.length){
      const img=document.createElement('img');
