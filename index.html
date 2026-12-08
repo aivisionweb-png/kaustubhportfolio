@@ -31,6 +31,14 @@ header{position:fixed;z-index:500;inset:0 0 auto;padding:23px var(--g);display:f
 @media(max-width:760px){header{padding-block:17px}.navlinks,.nav-cta{display:none}.menu-toggle{display:block}.mobile-nav{position:fixed;z-index:490;inset:0;background:var(--bg);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:20px;padding:var(--g);transform:translateY(-105%);transition:transform .65s var(--ease)}.mobile-nav.open{transform:none}.mobile-nav a{font:800 clamp(38px,10vw,68px) var(--sans);letter-spacing:-.08em}.mobile-nav .mono{font:10px var(--mono);color:var(--lime);margin-bottom:20px}.mobile-nav button{position:absolute;top:22px;right:var(--g);background:none;border:1px solid var(--line);padding:10px 14px;font:10px var(--mono)}.hero{padding-top:120px;min-height:94svh}.hero h1{font-size:19vw}.hero-orbit{right:3%;top:28%;width:27vw;opacity:.75}.hero-bottom{align-items:flex-end;flex-wrap:wrap}.hero-bottom p{max-width:78%;font-size:12px}.hero-index{margin-left:auto}.intro-grid{grid-template-columns:1fr;gap:34px;margin-top:48px}.intro-label{font-size:9px}.intro-bottom{justify-content:flex-start}.work-head,.archive-head{display:block}.work-head p,.archive-head p{margin-top:26px}.project-grid{display:block}.project{margin:0 0 55px!important}.project-visual{aspect-ratio:1.06}.project-word{font-size:clamp(52px,13vw,100px)}.archive-toolbar{display:block}.archive-count{display:block;margin-top:16px}.archive-grid{grid-template-columns:repeat(2,1fr);gap:18px 11px}.archive-meta h3{font-size:15px}.about-grid{grid-template-columns:1fr;gap:50px}.about-title{font-size:20vw}.contact h2{margin:55px 0 40px}.contact-bottom{display:block;padding-bottom:55px}.contact-meta{text-align:left;margin-top:40px}.services-head{display:block}.services-head>span{display:block;margin-top:20px}footer{flex-direction:column;gap:12px}#modalGallery{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:430px){.hero h1{font-size:20vw}.hero-top .mono{font-size:8px}.hero-bottom p{max-width:100%}.hero-index{display:none}.section-top{font-size:8px}.archive-grid{grid-template-columns:1fr 1fr}.archive-meta h3{font-size:13px}.fact{grid-template-columns:95px 1fr}.service{grid-template-columns:40px 1fr 20px}.contact-email{font-size:19px}#modalGallery{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}.reveal{opacity:1;transform:none}#cursor{display:none}}
+
+/* Antigravity particle field */
+.hero{isolation:isolate}
+#antigravity-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;opacity:.76}
+.hero:before{z-index:0}
+.hero-top,.hero-bottom,.hero-center{z-index:2}
+@media(prefers-reduced-motion:reduce){#antigravity-canvas{display:none}}
+
 </style>
 </head>
 <body>
@@ -38,7 +46,7 @@ header{position:fixed;z-index:500;inset:0 0 auto;padding:23px var(--g);display:f
 <header id="header"><a class="brand" href="#top" aria-label="Kaustubh Shukla home">KS<sup>®</sup></a><nav class="navlinks" aria-label="Main navigation"><a href="#work">Work</a><a href="#archive">Archive</a><a href="#about">About</a><a href="#services">Capabilities</a></nav><a class="nav-cta" href="#contact">Start a project ↗</a><button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav">Menu +</button></header>
 <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation"><span class="mono">NAVIGATE / KS®</span><button id="menuClose">CLOSE ×</button><a href="#work">Selected work ↗</a><a href="#archive">Archive ↗</a><a href="#about">About ↗</a><a href="#services">Capabilities ↗</a><a href="#contact">Contact ↗</a></nav>
 <main id="top">
-<section class="hero"><div class="hero-top"><span class="mono">INDEPENDENT DESIGNER / AHMEDABAD, IN</span><span class="availability mono"><i></i> OPEN FOR SELECT PROJECTS</span></div>
+<section class="hero"><canvas id="antigravity-canvas" aria-hidden="true"></canvas><div class="hero-top"><span class="mono">INDEPENDENT DESIGNER / AHMEDABAD, IN</span><span class="availability mono"><i></i> OPEN FOR SELECT PROJECTS</span></div>
 <div class="hero-center"><div class="hero-kicker mono">DESIGN THAT THINKS. DIGITAL THAT FEELS.</div><h1><span class="line"><span>KAUSTUBH</span></span><span class="line indent"><span><em>SHUKLA.</em></span></span></h1><div class="hero-orbit" aria-hidden="true"><b>IDEAS<br>INTO<br>IMPACT</b></div></div>
 <div class="hero-bottom"><p>I build identities and digital experiences with clarity, character and intent — from the first visual idea to the final interaction.</p><div class="scroll-cue mono">SCROLL TO EXPLORE <i></i></div><div class="hero-index mono">BASED IN INDIA<br>WORKING EVERYWHERE / 2026</div></div></section>
 <div class="ticker"><div class="ticker-track"><span>BRAND IDENTITY <b>✳</b></span><span>DIGITAL EXPERIENCES <b>✳</b></span><span>ART DIRECTION <b>✳</b></span><span>VISUAL SYSTEMS <b>✳</b></span><span>CREATIVE DEVELOPMENT <b>✳</b></span><span>BRAND IDENTITY <b>✳</b></span><span>DIGITAL EXPERIENCES <b>✳</b></span><span>ART DIRECTION <b>✳</b></span><span>VISUAL SYSTEMS <b>✳</b></span><span>CREATIVE DEVELOPMENT <b>✳</b></span></div></div>
@@ -76,4 +84,62 @@ function renderBatch(){const pages=(currentSeries.images||[]).slice(galleryIndex
 function openModal(item){currentSeries=item;galleryIndex=0;$('#modalTitle').textContent=item.title||'Selected work';$('#modalLabel').textContent='DESIGN ARCHIVE / '+(item.images?.length||0)+' VISUALS';$('#modalKind').textContent=(item.label||categories[item.category]||'DESIGN').toUpperCase();$('#modalDescription').textContent=item.desc||'Selected design work by Kaustubh Shukla.';$('#modalLink').style.display=item.url?'inline-block':'none';if(item.url)$('#modalLink').href=item.url;$('#modalGallery').innerHTML='';renderBatch();modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.classList.add('lock');$('#modalClose').focus()}
 grid.addEventListener('click',e=>{const card=e.target.closest('[data-index]');if(card)openModal(items[Number(card.dataset.index)])});$('#modalClose').addEventListener('click',closeModal);modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
 })();</script>
+
+<script>
+/* Antigravity — lightweight canvas adaptation for this static portfolio */
+(()=> {
+  const canvas=document.getElementById('antigravity-canvas');
+  const hero=canvas&&canvas.closest('.hero');
+  if(!canvas||!hero||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const ctx=canvas.getContext('2d',{alpha:true});if(!ctx)return;
+  const palette=['#5227FF','#FF9FFC','#B497CF'];
+  const count=matchMedia('(max-width:760px)').matches?650:1500;
+  const particles=[];let w=0,h=0,dpr=1,raf=0,last=0,time=0,burst=0;
+  const pointer={x:0,y:0,tx:0,ty:0,active:false};
+  const rand=(a,b)=>a+Math.random()*(b-a);
+  const colorAt=t=>{
+    const n=palette.length,scaled=((t%1)+1)%1*n,i=Math.floor(scaled),f=scaled-i;
+    const parse=s=>[parseInt(s.slice(1,3),16),parseInt(s.slice(3,5),16),parseInt(s.slice(5,7),16)];
+    const A=parse(palette[i]),B=parse(palette[(i+1)%n]);
+    return 'rgb('+A.map((v,k)=>Math.round(v+(B[k]-v)*f)).join(',')+')';
+  };
+  function resize(){
+    const r=hero.getBoundingClientRect();w=r.width;h=r.height;dpr=Math.min(devicePixelRatio||1,1.6);
+    canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);
+    if(!particles.length)for(let i=0;i<count;i++){
+      const a=rand(0,Math.PI*2),rad=Math.sqrt(Math.random())*Math.min(w,h)*.48;
+      particles.push({a,r:rad,base:rad,phase:rand(0,Math.PI*2),speed:rand(-.18,.18),size:rand(.7,1.7),depth:rand(.35,1),hue:Math.random(),vx:0,vy:0,x:w/2+Math.cos(a)*rad,y:h/2+Math.sin(a)*rad});
+    }else particles.forEach(p=>{p.base=Math.min(p.base,Math.min(w,h)*.5)});
+  }
+  const local=e=>{const r=hero.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}};
+  hero.addEventListener('pointermove',e=>{const p=local(e);pointer.tx=p.x;pointer.ty=p.y;pointer.active=true},{passive:true});
+  hero.addEventListener('pointerleave',()=>{pointer.active=false},{passive:true});
+  hero.addEventListener('pointerdown',e=>{
+    const p=local(e);pointer.tx=p.x;pointer.ty=p.y;pointer.active=true;burst=1;
+    particles.forEach(q=>{const dx=q.x-p.x,dy=q.y-p.y,d=Math.hypot(dx,dy)||1;if(d<Math.min(w,h)*.42){q.vx+=(dx/d)*rand(2,7);q.vy+=(dy/d)*rand(2,7)}});
+  },{passive:true});
+  const observer=new ResizeObserver(resize);observer.observe(hero);resize();
+  function draw(now){
+    raf=requestAnimationFrame(draw);const dt=Math.min((now-last)/1000||.016,.04);last=now;time+=dt;
+    pointer.x+=(pointer.tx-pointer.x)*.08;pointer.y+=(pointer.ty-pointer.y)*.08;burst*=.91;
+    ctx.clearRect(0,0,w,h);const cx=w*.53,cy=h*.53,scale=Math.min(w,h)/700;ctx.save();ctx.globalCompositeOperation='lighter';
+    for(let i=0;i<particles.length;i++){
+      const p=particles[i];p.a+=p.speed*dt*(1+burst*.8);
+      const wave=Math.sin(time*.88+p.phase)*Math.min(w,h)*.012,target=p.base+wave;p.r+=(target-p.r)*.018;
+      let tx=cx+Math.cos(p.a)*p.r,ty=cy+Math.sin(p.a)*p.r*.72;
+      if(pointer.active){const dx=tx-pointer.x,dy=ty-pointer.y,dist=Math.hypot(dx,dy)||1,reach=9*Math.min(w,h)/31.5;if(dist<reach){const force=(1-dist/reach)*Math.min(w,h)*.11;tx+=dx/dist*force;ty+=dy/dist*force}}
+      p.vx+=(tx-p.x)*.025;p.vy+=(ty-p.y)*.025;p.vx*=.91;p.vy*=.91;p.x+=p.vx;p.y+=p.vy;
+      const angle=Math.atan2((p.y-cy)/.72,p.x-cx),hue=(angle/(Math.PI*2)+time*.05+p.hue*.08+1)%1;
+      ctx.fillStyle=colorAt(hue);ctx.globalAlpha=.28+p.depth*.58;
+      const size=p.size*scale*(.7+Math.sin(time*3+p.phase)*.18);
+      ctx.save();ctx.translate(p.x,p.y);ctx.rotate(Math.atan2(p.vy,p.vx)||p.a);
+      ctx.beginPath();ctx.roundRect(-size*1.8,-size*.55,size*3.6,size*1.1,size);ctx.fill();ctx.restore();
+    }
+    ctx.restore();
+  }
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelAnimationFrame(raf);else{last=0;raf=requestAnimationFrame(draw)}});
+  raf=requestAnimationFrame(draw);window.addEventListener('pagehide',()=>{cancelAnimationFrame(raf);observer.disconnect()},{once:true});
+})();
+</script>
+
 </body></html>
