@@ -81,3 +81,30 @@ projectFilters.forEach(button=>button.addEventListener('click',()=>{
 }));
 
 })();
+
+/* Premium interaction layer — scroll progress, reveal choreography and pointer light. */
+(() => {
+ const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const progress=document.createElement('div');
+ progress.className='reading-progress';progress.setAttribute('aria-hidden','true');
+ progress.innerHTML='<span></span>';document.body.appendChild(progress);
+ const fill=progress.firstElementChild;
+ let ticking=false;
+ const updateProgress=()=>{const max=document.documentElement.scrollHeight-window.innerHeight;fill.style.transform='scaleX('+(max>0?window.scrollY/max:0)+')';ticking=false};
+ window.addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(updateProgress);ticking=true}},{passive:true});
+ updateProgress();
+ const revealTargets=document.querySelectorAll('.portal-intro,.realm-choice,.realm-hero > *, .realm-section-head,.creative-featured > *, .archive-title,.archive-tile,.type-lab,.realm-about > *, .realm-contact > *, .digital-project,.digital-process > *, .digital-contact > *');
+ if(!reduce&&'IntersectionObserver'in window){
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target)}}),{threshold:.12,rootMargin:'0px 0px -35px 0px'});
+  revealTargets.forEach((el,index)=>{el.classList.add('reveal-item');el.style.setProperty('--reveal-delay',Math.min(index%4,3)*75+'ms');observer.observe(el)});
+ }else revealTargets.forEach(el=>el.classList.add('is-visible'));
+ if(window.matchMedia('(pointer:fine)').matches&&!reduce){
+  const cursor=document.createElement('div');cursor.className='studio-cursor';cursor.innerHTML='<span></span>';cursor.setAttribute('aria-hidden','true');document.body.appendChild(cursor);
+  let x=-100,y=-100,raf=0;
+  window.addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY;if(!raf)raf=requestAnimationFrame(()=>{cursor.style.transform='translate3d('+x+'px,'+y+'px,0)';raf=0})},{passive:true});
+  document.querySelectorAll('a,button,.realm-toggle').forEach(el=>{el.addEventListener('pointerenter',()=>cursor.classList.add('is-hover'));el.addEventListener('pointerleave',()=>cursor.classList.remove('is-hover'))});
+ }
+ document.querySelectorAll('.realm-choice,.digital-project,.archive-tile').forEach(el=>{
+  el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();el.style.setProperty('--spot-x',(e.clientX-r.left)+'px');el.style.setProperty('--spot-y',(e.clientY-r.top)+'px')},{passive:true});
+ });
+})();
