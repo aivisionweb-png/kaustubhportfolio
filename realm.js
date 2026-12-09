@@ -21,3 +21,17 @@ dialog?.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
 })();
 // The switch navigates between the two independent portfolio realms.
 document.querySelectorAll('[data-realm-toggle]').forEach(input=>input.addEventListener('change',()=>{window.location.href=input.checked?'digital.html':'creative.html'}));
+
+// Creative Universe — live type specimen inspired by interactive type testers.
+const specimen=$('#type-lab-specimen'), specimenText=$('#type-lab-text'), specimenWeight=$('#type-lab-weight'), weightValue=$('#type-lab-weight-value');
+if(specimen&&specimenText&&specimenWeight){
+ const updateSpecimen=()=>{specimen.textContent=specimenText.value.trim()||'Ideas into identity.';specimen.style.fontWeight=specimenWeight.value;if(weightValue)weightValue.value=specimenWeight.value};
+ specimenText.addEventListener('input',updateSpecimen);specimenWeight.addEventListener('input',updateSpecimen);updateSpecimen();
+}
+// Digital Dimension — quick filters keep the project index easy to scan.
+const projectFilters=$$('[data-project-filter]'), digitalProjects=$$('[data-project-kind]');
+projectFilters.forEach(button=>button.addEventListener('click',()=>{
+ const filter=button.dataset.projectFilter;
+ projectFilters.forEach(item=>{const active=item===button;item.classList.toggle('active',active);item.setAttribute('aria-pressed',String(active))});
+ digitalProjects.forEach(card=>{card.hidden=filter!=='all'&&card.dataset.projectKind!==filter});
+}));
