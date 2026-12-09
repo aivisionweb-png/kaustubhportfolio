@@ -417,3 +417,17 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
  .work-dialog-body>button{width:30px;height:30px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Keep section navigation available on compact screens. */
+@media(max-width:800px){
+ .realm-header{gap:12px}
+ .realm-header nav{display:flex;gap:clamp(8px,2vw,16px);margin-left:auto}
+ .realm-header nav a{font-size:7px;letter-spacing:.08em}
+ .realm-toggle{margin-left:2px}
+}
+@media(max-width:560px){
+ .realm-header{gap:8px}
+ .realm-header nav{gap:8px}
+ .realm-header nav a{font-size:6.5px;letter-spacing:.04em}
+ .realm-toggle{transform:scale(.78);transform-origin:right center;margin-left:-5px}
+}
