@@ -19,8 +19,50 @@ $('#prev-work')?.addEventListener('click',()=>{current=(current-1+images.length)
 $('#next-work')?.addEventListener('click',()=>{current=(current+1)%images.length;show()});
 dialog?.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
 })();
-// The switch navigates between the two independent portfolio realms.
-document.querySelectorAll('[data-realm-toggle]').forEach(input=>input.addEventListener('change',()=>{window.location.href=input.checked?'digital.html':'creative.html'}));
+
+/* Cinematic page transitions — original implementation for the two-realm system. */
+(() => {
+ const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const overlay=document.createElement('div');
+ overlay.className='realm-transition';
+ overlay.setAttribute('aria-hidden','true');
+ overlay.innerHTML='<div class="realm-transition-mark">K<span>/</span>S<sup>®</sup></div><div class="realm-transition-line"></div><div class="realm-transition-caption">CHANGING WORLDS / PLEASE WAIT</div>';
+ document.body.appendChild(overlay);
+ const go=(url)=>{
+  if(reduce){window.location.href=url;return}
+  overlay.classList.add('is-active');
+  document.body.classList.add('is-leaving');
+  window.setTimeout(()=>{window.location.href=url},620);
+ };
+ document.querySelectorAll('a[href]').forEach(link=>{
+  const href=link.getAttribute('href');
+  if(!href||href.startsWith('#')||link.target==='_blank'||link.hasAttribute('download'))return;
+  if(/^(index|creative|digital)\.html(?:[?#].*)?$/.test(href)){
+   link.addEventListener('click',event=>{event.preventDefault();go(href)});
+  }
+ });
+ document.querySelectorAll('[data-realm-toggle]').forEach(input=>input.addEventListener('change',()=>go(input.checked?'digital.html':'creative.html')));
+ window.addEventListener('pageshow',()=>{overlay.classList.remove('is-active');document.body.classList.remove('is-leaving')});
+})();
+
+/* Digital case-study panels — populated only from the project cards' existing facts. */
+(() => {
+ const dialog=document.querySelector('#case-study-dialog');
+ if(!dialog)return;
+ const title=dialog.querySelector('#case-study-title'),category=dialog.querySelector('#case-study-category'),desc=dialog.querySelector('#case-study-description'),type=dialog.querySelector('#case-study-type'),link=dialog.querySelector('#case-study-link');
+ document.querySelectorAll('[data-case-title]').forEach(button=>button.addEventListener('click',()=>{
+  title.textContent=button.dataset.caseTitle;
+  category.textContent=button.dataset.caseCategory;
+  desc.textContent=button.dataset.caseDescription;
+  type.textContent=button.dataset.caseCategory;
+  link.href=button.dataset.caseLink;
+  link.textContent=button.dataset.caseAction+' ↗';
+  dialog.showModal();
+ }));
+ dialog.querySelector('#close-case-study')?.addEventListener('click',()=>dialog.close());
+ dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close()});
+})();
+
 
 (() => {
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
