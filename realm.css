@@ -43,3 +43,35 @@
 .digital-project{transition:opacity .25s,transform .25s}
 @media(max-width:700px){.type-lab{padding:65px 6vw}.type-lab-controls{grid-template-columns:1fr 1fr}.type-lab-controls input[type=text]{grid-column:1/-1}.type-lab-foot{display:block}.type-lab-foot p{margin-top:18px}.type-lab-note{font-size:7px}.digital-project-filters{margin-top:-10px}}
 @media(prefers-reduced-motion:reduce){.digital-project{transition:none}}
+
+/* Cinematic realm transitions: editorial wipe, kinetic mark and reduced-motion fallback. */
+.realm-transition{position:fixed;inset:0;z-index:9999;pointer-events:none;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:22px;background:var(--bg,#10130e);color:var(--fg,#f1f0e8);clip-path:inset(100% 0 0 0);transition:clip-path .62s cubic-bezier(.76,0,.24,1)}
+.realm-transition-mark{font:800 clamp(42px,8vw,88px)/.9 var(--sans);letter-spacing:-.1em;transform:translateY(24px);opacity:0;transition:transform .5s .12s var(--ease),opacity .35s .12s}
+.realm-transition-mark span{color:var(--accent,#a5ed54)}
+.realm-transition-mark sup{font:10px var(--mono);vertical-align:top;letter-spacing:0}
+.realm-transition-line{width:min(220px,40vw);height:1px;background:var(--accent,#a5ed54);transform:scaleX(0);transform-origin:left;transition:transform .45s .18s var(--ease)}
+.realm-transition-caption{font:9px var(--mono);letter-spacing:.16em;color:var(--muted,#9b9e91);opacity:0;transition:opacity .3s .24s}
+.realm-transition.is-active{clip-path:inset(0 0 0 0);pointer-events:all}
+.realm-transition.is-active .realm-transition-mark{transform:translateY(0);opacity:1}
+.realm-transition.is-active .realm-transition-line{transform:scaleX(1)}
+.realm-transition.is-active .realm-transition-caption{opacity:1}
+.realm-page.is-leaving main,.realm-page.is-leaving .realm-header,.realm-page.is-leaving .realm-footer{transform:translateY(-12px);opacity:.35;transition:transform .35s,opacity .35s}
+.case-study-trigger{border:0;border-bottom:1px solid #75a2ff66;background:transparent;color:var(--accent);padding:0 0 8px;white-space:nowrap;font:8px var(--mono);letter-spacing:.08em;cursor:pointer;transition:color .2s,border-color .2s}
+.case-study-trigger:hover{color:var(--fg);border-color:var(--accent)}
+.digital-project-info{flex-wrap:wrap}
+.case-study-dialog{width:min(780px,calc(100% - 28px));max-width:none;padding:0;border:1px solid #8baee855;background:#0b1220;color:#e8efff;box-shadow:0 35px 120px #000b}
+.case-study-dialog::backdrop{background:#020611d9;backdrop-filter:blur(12px)}
+.case-study-top{height:58px;padding:0 24px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff20;font:9px var(--mono);letter-spacing:.1em;color:#91a8d1}
+.case-study-top button{border:0;background:none;color:#d9e5ff;font:9px var(--mono);cursor:pointer}
+.case-study-body{padding:clamp(28px,6vw,64px)}
+.case-study-eyebrow{font:9px var(--mono);letter-spacing:.14em;color:#75a2ff}
+.case-study-body h2{font:700 clamp(48px,9vw,92px)/.9 "Space Grotesk",sans-serif;letter-spacing:-.09em;margin:25px 0}
+.case-study-body>p{max-width:560px;font-size:14px;line-height:1.9;color:#aab8d0}
+.case-study-meta{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:42px 0 24px;padding:22px 0;border-top:1px solid #ffffff24;border-bottom:1px solid #ffffff24}
+.case-study-meta div{display:flex;flex-direction:column;gap:12px}
+.case-study-meta span{font:8px var(--mono);letter-spacing:.12em;color:#75a2ff}
+.case-study-meta b{font:600 11px/1.6 "Space Grotesk";color:#e5edff}
+.case-study-body .case-study-note{font-size:11px;color:#8291ad}
+.case-study-body>a{display:inline-block;margin-top:16px;color:#75a2ff;font:10px var(--mono);letter-spacing:.08em;border-bottom:1px solid #75a2ff66;padding-bottom:10px}
+@media(max-width:520px){.case-study-meta{grid-template-columns:1fr}.case-study-top{padding:0 16px}.case-study-body{padding:28px 20px}.case-study-trigger{margin-top:12px}}
+@media(prefers-reduced-motion:reduce){.realm-transition,.realm-transition *{transition:none!important}.realm-page.is-leaving main,.realm-page.is-leaving .realm-header,.realm-page.is-leaving .realm-footer{transform:none;opacity:1}}
