@@ -10,7 +10,7 @@
 .realm-toggle{font-size:17px;position:relative;display:inline-block;width:4em;height:2em;flex:0 0 auto;cursor:pointer;vertical-align:middle}
 .realm-toggle input{opacity:1;width:0;height:0;position:absolute}
 .realm-toggle__track{position:absolute;cursor:pointer;inset:0;background-color:#ccc;transition:.4s}
-.realm-toggle__off,.realm-toggle__on{position:absolute;content:"";height:2em;width:2em;background-color:#fff;transition:.4s;image-rendering:pixelated;opacity:1;pointer-events:none}
+.realm-toggle__off,.realm-toggle__on{position:absolute;top:0;left:0;content:"";height:2em;width:2em;background-color:#fff;transition:.4s;image-rendering:pixelated;opacity:1;pointer-events:none}
 .realm-toggle__on{opacity:0}
 .realm-toggle input:checked+.realm-toggle__track{background-color:#ccc}
 .realm-toggle input:focus-visible+.realm-toggle__track{box-shadow:0 0 1px #ccc;outline:2px solid var(--accent);outline-offset:3px}
