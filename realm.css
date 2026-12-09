@@ -96,3 +96,98 @@
 .creative-featured button:hover img{filter:saturate(1.12)}
 @media(hover:none),(pointer:coarse){.studio-cursor{display:none}}
 @media(prefers-reduced-motion:reduce){.reveal-item{opacity:1;transform:none;transition:none}.realm-choice::after,.digital-project::after,.archive-tile::after{display:none}.project-preview{transition:none}}
+
+
+/* Digital Dimension — restrained editorial palette, no synthetic neon gradients. */
+.digital-realm{
+ --bg:#e9e5da;--fg:#171d19;--muted:#68716a;--accent:#315d50;
+ background:#e9e5da;color:#171d19;
+}
+.digital-realm .realm-header{border-color:#171d1926;background:#e9e5da}
+.digital-realm .realm-logo{color:#171d19}
+.digital-realm .realm-logo span{color:#9a674b}
+.digital-realm .realm-name,.digital-realm .realm-header nav a{color:#68716a}
+.digital-realm .realm-header nav a:hover{color:#315d50}
+.digital-realm .realm-toggle__track{background:#c9c5b9}
+.digital-realm .realm-toggle input:checked+.realm-toggle__track{background:#315d50}
+.digital-realm .realm-toggle-caption{color:#68716a}
+.digital-realm .digital-hero{background:#e9e5da}
+.digital-realm .digital-hero h1{color:#171d19}
+.digital-realm .digital-hero h1 em{color:#315d50;text-shadow:none}
+.digital-realm .digital-hero-note{color:#68716a}
+.digital-realm .digital-cta{border-color:#315d50;color:#171d19}
+.digital-realm .digital-cta b{color:#9a674b}
+.digital-realm .digital-visual{background:#d8d3c6;border:1px solid #171d1918}
+.digital-realm .digital-visual-grid{background-image:linear-gradient(#315d5010 1px,transparent 1px),linear-gradient(90deg,#315d5010 1px,transparent 1px)}
+.digital-realm .digital-planet{width:250px;height:250px;background:#9a674b;box-shadow:inset -22px -18px 38px #171d1928}
+.digital-realm .digital-card-ui{background:#f2efe7;border:1px solid #171d192b;box-shadow:0 22px 55px #171d1917;backdrop-filter:none}
+.digital-realm .ui-top,.digital-realm .ui-bottom{color:#68716a}
+.digital-realm .ui-top span:last-child{color:#315d50}
+.digital-realm .ui-hero-text{color:#171d19}
+.digital-realm .ui-hero-text em{color:#315d50}
+.digital-realm .digital-orbit-label{color:#68716a}
+.digital-realm .digital-stats{color:#68716a;border-color:#171d1926}
+.digital-realm .digital-projects{background:#f2efe7}
+.digital-realm .digital-projects .realm-section-head h2,
+.digital-realm .digital-process h2,
+.digital-realm .digital-contact h2{color:#171d19}
+.digital-realm .digital-projects .realm-section-head h2 em,
+.digital-realm .digital-process h2 em{color:#315d50}
+.digital-realm .realm-index,.digital-realm .digital-project-info>div>span{color:#315d50}
+.digital-realm .digital-project-filters button{border-color:#171d1930;color:#68716a}
+.digital-realm .digital-project-filters button span{color:#9a674b}
+.digital-realm .digital-project-filters button.active,
+.digital-realm .digital-project-filters button:hover{background:#315d50;border-color:#315d50;color:#f2efe7}
+.digital-realm .digital-project-filters button.active span{color:#f2efe7}
+.digital-realm .project-preview{background:#ded9cd;border:1px solid #171d1918}
+.digital-realm .preview-browser{border-color:#171d1920}
+.digital-realm .preview-browser>span{background:#9a674b}
+.digital-realm .preview-browser b{color:#68716a}
+.digital-realm .generic-project-preview{background:#ded9cd}
+.digital-realm .generic-screen{background:#d8d3c6;color:#171d19}
+.digital-realm .generic-screen small,.digital-realm .generic-screen i{color:#68716a}
+.digital-realm .generic-orbit{border-color:#315d5040;box-shadow:0 0 0 22px #315d5008,0 0 0 50px #315d5005}
+.digital-realm .tone-mira .generic-screen,.digital-realm .tone-noire .generic-screen,
+.digital-realm .tone-forma .generic-screen,.digital-realm .tone-savoro .generic-screen,
+.digital-realm .tone-menuflow .generic-screen,.digital-realm .tone-lastalive .generic-screen,
+.digital-realm .tone-latenight .generic-screen,.digital-realm .tone-localyzee .generic-screen,
+.digital-realm .tone-hisaab .generic-screen,.digital-realm .tone-roastrai .generic-screen,
+.digital-realm .tone-studyoss .generic-screen,.digital-realm .tone-chapri .generic-screen,
+.digital-realm .tone-nova .generic-screen{background:#d8d3c6;color:#171d19}
+.digital-realm .tone-mira .generic-screen small,.digital-realm .tone-mira .generic-screen i,
+.digital-realm .tone-noire .generic-screen small,.digital-realm .tone-noire .generic-screen i,
+.digital-realm .tone-forma .generic-screen small,.digital-realm .tone-forma .generic-screen i,
+.digital-realm .tone-savoro .generic-screen small,.digital-realm .tone-savoro .generic-screen i,
+.digital-realm .tone-menuflow .generic-screen small,.digital-realm .tone-menuflow .generic-screen i,
+.digital-realm .tone-lastalive .generic-screen small,.digital-realm .tone-lastalive .generic-screen i,
+.digital-realm .tone-latenight .generic-screen small,.digital-realm .tone-latenight .generic-screen i,
+.digital-realm .tone-localyzee .generic-screen small,.digital-realm .tone-localyzee .generic-screen i,
+.digital-realm .tone-hisaab .generic-screen small,.digital-realm .tone-hisaab .generic-screen i,
+.digital-realm .tone-roastrai .generic-screen small,.digital-realm .tone-roastrai .generic-screen i,
+.digital-realm .tone-studyoss .generic-screen small,.digital-realm .tone-studyoss .generic-screen i,
+.digital-realm .tone-chapri .generic-screen small,.digital-realm .tone-chapri .generic-screen i,
+.digital-realm .tone-nova .generic-screen small,.digital-realm .tone-nova .generic-screen i{color:#68716a}
+.digital-realm .digital-project-info h3{color:#171d19}
+.digital-realm .digital-project-info p{color:#68716a}
+.digital-realm .digital-project-info>a,.digital-realm .case-study-trigger{color:#315d50;border-color:#315d5055}
+.digital-realm .digital-process{background:#ded9cd}
+.digital-realm .process-steps{border-color:#171d1926}
+.digital-realm .process-steps b{color:#171d19}
+.digital-realm .process-steps p{color:#68716a}
+.digital-realm .digital-contact{background:#315d50;color:#f2efe7}
+.digital-realm .digital-contact h2,.digital-realm .digital-contact h2 em{color:#f2efe7}
+.digital-realm .digital-contact .realm-index{color:#d9c2a4}
+.digital-realm .digital-contact>a{border-color:#f2efe780;color:#f2efe7}
+.digital-realm .case-study-dialog{background:#f2efe7;color:#171d19;border-color:#171d1928}
+.digital-realm .case-study-top{border-color:#171d1920;color:#68716a}
+.digital-realm .case-study-top button{color:#171d19}
+.digital-realm .case-study-eyebrow,.digital-realm .case-study-meta span{color:#315d50}
+.digital-realm .case-study-body>p{color:#68716a}
+.digital-realm .case-study-meta{border-color:#171d1920}
+.digital-realm .case-study-meta b{color:#171d19}
+.digital-realm .case-study-body .case-study-note{color:#68716a}
+.digital-realm .case-study-body>a{color:#315d50;border-color:#315d5055}
+.digital-realm .studio-cursor{--accent:#315d50}
+.digital-realm .reading-progress span{background:#9a674b;box-shadow:none}
+@media(prefers-reduced-motion:reduce){.digital-realm *{scroll-behavior:auto}}
+@media(max-width:800px){.digital-realm .digital-visual{background:#d8d3c6}}
