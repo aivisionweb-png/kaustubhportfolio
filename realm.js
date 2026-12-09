@@ -1,3 +1,4 @@
+/* Uiverse.io switch by csozidev — https://uiverse.io/csozidev/weak-cheetah-44 */
 (() => {
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const archive=$('#realm-archive'), count=$('#archive-count'), dialog=$('#work-dialog');
@@ -17,4 +18,66 @@ $('#close-work')?.addEventListener('click',()=>dialog.close());
 $('#prev-work')?.addEventListener('click',()=>{current=(current-1+images.length)%images.length;show()});
 $('#next-work')?.addEventListener('click',()=>{current=(current+1)%images.length;show()});
 dialog?.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+})();
+
+/* Cinematic page transitions — original implementation for the two-realm system. */
+(() => {
+ const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const overlay=document.createElement('div');
+ overlay.className='realm-transition';
+ overlay.setAttribute('aria-hidden','true');
+ overlay.innerHTML='<div class="realm-transition-mark">K<span>/</span>S<sup>®</sup></div><div class="realm-transition-line"></div><div class="realm-transition-caption">CHANGING WORLDS / PLEASE WAIT</div>';
+ document.body.appendChild(overlay);
+ const go=(url)=>{
+  if(reduce){window.location.href=url;return}
+  overlay.classList.add('is-active');
+  document.body.classList.add('is-leaving');
+  window.setTimeout(()=>{window.location.href=url},620);
+ };
+ document.querySelectorAll('a[href]').forEach(link=>{
+  const href=link.getAttribute('href');
+  if(!href||href.startsWith('#')||link.target==='_blank'||link.hasAttribute('download'))return;
+  if(/^(index|creative|digital)\.html(?:[?#].*)?$/.test(href)){
+   link.addEventListener('click',event=>{event.preventDefault();go(href)});
+  }
+ });
+ document.querySelectorAll('[data-realm-toggle]').forEach(input=>input.addEventListener('change',()=>go(input.checked?'digital.html':'creative.html')));
+ window.addEventListener('pageshow',()=>{overlay.classList.remove('is-active');document.body.classList.remove('is-leaving')});
+})();
+
+/* Digital case-study panels — populated only from the project cards' existing facts. */
+(() => {
+ const dialog=document.querySelector('#case-study-dialog');
+ if(!dialog)return;
+ const title=dialog.querySelector('#case-study-title'),category=dialog.querySelector('#case-study-category'),desc=dialog.querySelector('#case-study-description'),type=dialog.querySelector('#case-study-type'),link=dialog.querySelector('#case-study-link');
+ document.querySelectorAll('[data-case-title]').forEach(button=>button.addEventListener('click',()=>{
+  title.textContent=button.dataset.caseTitle;
+  category.textContent=button.dataset.caseCategory;
+  desc.textContent=button.dataset.caseDescription;
+  type.textContent=button.dataset.caseCategory;
+  link.href=button.dataset.caseLink;
+  link.textContent=button.dataset.caseAction+' ↗';
+  dialog.showModal();
+ }));
+ dialog.querySelector('#close-case-study')?.addEventListener('click',()=>dialog.close());
+ dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close()});
+})();
+
+
+(() => {
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+// Creative Universe — live type specimen inspired by interactive type testers.
+const specimen=$('#type-lab-specimen'), specimenText=$('#type-lab-text'), specimenWeight=$('#type-lab-weight'), weightValue=$('#type-lab-weight-value');
+if(specimen&&specimenText&&specimenWeight){
+ const updateSpecimen=()=>{specimen.textContent=specimenText.value.trim()||'Ideas into identity.';specimen.style.fontWeight=specimenWeight.value;if(weightValue)weightValue.value=specimenWeight.value};
+ specimenText.addEventListener('input',updateSpecimen);specimenWeight.addEventListener('input',updateSpecimen);updateSpecimen();
+}
+// Digital Dimension — quick filters keep the project index easy to scan.
+const projectFilters=$$('[data-project-filter]'), digitalProjects=$$('[data-project-kind]');
+projectFilters.forEach(button=>button.addEventListener('click',()=>{
+ const filter=button.dataset.projectFilter;
+ projectFilters.forEach(item=>{const active=item===button;item.classList.toggle('active',active);item.setAttribute('aria-pressed',String(active))});
+ digitalProjects.forEach(card=>{card.hidden=filter!=='all'&&card.dataset.projectKind!==filter});
+}));
+
 })();
