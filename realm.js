@@ -1,3 +1,4 @@
+/* Uiverse.io switch by csozidev — https://uiverse.io/csozidev/weak-cheetah-44 */
 (() => {
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const archive=$('#realm-archive'), count=$('#archive-count'), dialog=$('#work-dialog');
@@ -18,3 +19,5 @@ $('#prev-work')?.addEventListener('click',()=>{current=(current-1+images.length)
 $('#next-work')?.addEventListener('click',()=>{current=(current+1)%images.length;show()});
 dialog?.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
 })();
+// The switch navigates between the two independent portfolio realms.
+document.querySelectorAll('[data-realm-toggle]').forEach(input=>input.addEventListener('change',()=>{window.location.href=input.checked?'digital.html':'creative.html'}));
